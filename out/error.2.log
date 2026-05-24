@@ -1,7 +1,0 @@
-FAILED: including bootable/recovery/Android.mk ...
-Error: makefile error
-Output:
-In file included from bionic/tests/libs/Android.mk:25:
-In file included from bootable/recovery/Android.mk:148:
-[1mbootable/recovery/orangefox.mk:704: [31merror: [0m[1m'TW_MAX_BRIGHTNESS' is not set! You must provide a value for 'TW_MAX_BRIGHTNESS' in your device tree.[0m
-

@@ -1,7 +1,0 @@
-2026/05/23 20:49:48.797688 build/soong/cmd/soong_ui/main.go:240: Detected 25.3 GB total RAM
-2026/05/23 20:49:48.797715 build/soong/cmd/soong_ui/main.go:241: Parallelism (local/remote/highmem): 10/0/2
-2026/05/23 20:49:48.797733 build/soong/cmd/soong_ui/main.go:267: Took 438ms to start up.
-2026/05/23 20:49:49.212488 build/soong/ui/build/sandbox_linux.go:120: [prebuilts/build-tools/linux-x86/bin/nsjail -H android-build -e -u nobody -g nogroup -R / -B /home/sato/fox_14.1 -B /tmp -B /home/sato/fox_14.1/out --disable_clone_newcgroup -- /bin/bash -c if [ $(hostname) == "android-build" ]; then echo "Android" "Success"; else echo Failure; fi]
-2026/05/23 20:49:49.237217 build/soong/ui/build/exec.go:64: "dumpvars" executing "prebuilts/build-tools/linux-x86/bin/nsjail" [-x prebuilts/build-tools/linux-x86/bin/ckati -H android-build --cwd /home/sato/fox_14.1 -t 0 -e --proc_rw -u nobody -g nogroup --rlimit_as soft --rlimit_core soft --rlimit_cpu soft --rlimit_fsize soft --rlimit_nofile soft -R / -B /tmp -B /home/sato/fox_14.1 -B /home/sato/fox_14.1/out --disable_clone_newcgroup -q -- -f build/make/core/config.mk --color_warnings --kati_stats dump-many-vars MAKECMDGOALS=]
-2026/05/23 20:49:49.386125 build/soong/ui/build/exec.go:74: "dumpvars" finished with exit code 1 (149ms real, 113ms user, 23ms system, 121MB maxrss)
-2026/05/23 20:49:49.386164 build/soong/ui/build/exec.go:127: dumpvars failed with: exit status 1
