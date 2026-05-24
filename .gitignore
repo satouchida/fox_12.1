@@ -1,3 +1,4 @@
+*.log
 
 # files exceeding 100MB
 .git/objects/0f/446f5a3da46d0ef850a7dfd706274ed788afee
