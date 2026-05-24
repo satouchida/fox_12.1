@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"vendor.qti.hardware.perf@2.0::IPerf"
-	],
-	"interface" : "vendor.qti.hardware.perf@2.1::IPerf"
-}

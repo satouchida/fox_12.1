@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.configstore@1.0::ISurfaceFlingerConfigs"
-	],
-	"interface" : "android.hardware.configstore@1.1::ISurfaceFlingerConfigs"
-}

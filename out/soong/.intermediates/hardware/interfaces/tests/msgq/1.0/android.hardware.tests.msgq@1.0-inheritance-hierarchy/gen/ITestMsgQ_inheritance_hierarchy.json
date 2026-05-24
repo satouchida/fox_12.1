@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.tests.msgq@1.0::ITestMsgQ"
-}

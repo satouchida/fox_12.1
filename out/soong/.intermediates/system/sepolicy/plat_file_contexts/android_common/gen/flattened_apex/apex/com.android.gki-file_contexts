@@ -1,2 +1,0 @@
-/system/apex/com\.android\.gki(/.*)?       u:object_r:system_file:s0
-/system/apex/com\.android\.gki/bin/(.*)?   u:object_r:gki_apex_prepostinstall_exec:s0

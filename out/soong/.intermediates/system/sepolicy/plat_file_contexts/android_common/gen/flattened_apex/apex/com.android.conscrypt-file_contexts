@@ -1,3 +1,0 @@
-/system/apex/com\.android\.conscrypt(/.*)?                          u:object_r:system_file:s0
-/system/apex/com\.android\.conscrypt/lib(64)?(/.*)?                 u:object_r:system_lib_file:s0
-/system/apex/com\.android\.conscrypt/bin/boringssl_self_test(32|64) u:object_r:boringssl_self_test_exec:s0

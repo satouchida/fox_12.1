@@ -1,2 +1,0 @@
-     2937512  /ramdisk/init
-         911  /ramdisk/system/etc/ramdisk/build.prop

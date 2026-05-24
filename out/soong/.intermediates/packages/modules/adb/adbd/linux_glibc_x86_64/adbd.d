@@ -1,2 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/packages/modules/adb/adbd/linux_glibc_x86_64/adbd:   /home/sato/fox_14.1/out/soong/.intermediates/packages/modules/adb/adbd/linux_glibc_x86_64/unstripped/adbd   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
-

@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.nfc@1.0::INfcClientCallback"
-	],
-	"interface" : "android.hardware.nfc@1.1::INfcClientCallback"
-}

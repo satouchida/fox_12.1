@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.frameworks.schedulerservice@1.0::ISchedulingPolicyService"
-}

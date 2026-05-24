@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.usb.gadget@1.0::IUsbGadget"
-}

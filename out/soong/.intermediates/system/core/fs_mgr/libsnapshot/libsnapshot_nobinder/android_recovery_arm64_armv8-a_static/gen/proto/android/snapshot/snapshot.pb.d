@@ -1,1 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/system/core/fs_mgr/libsnapshot/libsnapshot_nobinder/android_recovery_arm64_armv8-a_static/gen/proto/android/snapshot/snapshot.pb.cc: system/core/fs_mgr/libsnapshot//android/snapshot/snapshot.proto

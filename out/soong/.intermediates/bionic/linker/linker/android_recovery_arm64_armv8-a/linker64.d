@@ -1,2 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/bionic/linker/linker/android_recovery_arm64_armv8-a/linker64:   /home/sato/fox_14.1/out/soong/.intermediates/bionic/linker/linker/android_recovery_arm64_armv8-a/unstripped/linker64   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
-

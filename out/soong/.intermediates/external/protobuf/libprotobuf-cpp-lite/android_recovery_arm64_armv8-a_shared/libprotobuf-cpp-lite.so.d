@@ -1,2 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/external/protobuf/libprotobuf-cpp-lite/android_recovery_arm64_armv8-a_shared/libprotobuf-cpp-lite.so:   /home/sato/fox_14.1/out/soong/.intermediates/external/protobuf/libprotobuf-cpp-lite/android_recovery_arm64_armv8-a_shared/unstripped/libprotobuf-cpp-lite.so   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
-

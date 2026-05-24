@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.sensors@2.0::ISensorsCallback"
-	],
-	"interface" : "android.hardware.sensors@2.1::ISensorsCallback"
-}

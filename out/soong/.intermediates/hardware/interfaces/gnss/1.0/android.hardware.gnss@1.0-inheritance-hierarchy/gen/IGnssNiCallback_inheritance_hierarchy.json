@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.gnss@1.0::IGnssNiCallback"
-}

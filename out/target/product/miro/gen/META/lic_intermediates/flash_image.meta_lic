@@ -1,7 +1,0 @@
-license_package_name: "flash_image"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/RECOVERY_EXECUTABLES/flash_image_intermediates/flash_image"
-target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/bin/flash_image"
-effective_condition: "by_exception_only"

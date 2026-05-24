@@ -1,4 +1,0 @@
-/system/apex/com\.android\.wifi(/.*)?                u:object_r:system_file:s0
-
-/system/apex/com\.android\.wifi/apex_manifest\.pb u:object_r:system_file:s0
-/system/apex/com\.android\.wifi/ u:object_r:system_file:s0

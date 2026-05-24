@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.biometrics.face@1.0::IBiometricsFaceClientCallback"
-}

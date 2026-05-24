@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.bluetooth@1.0::IBluetoothHci"
-}

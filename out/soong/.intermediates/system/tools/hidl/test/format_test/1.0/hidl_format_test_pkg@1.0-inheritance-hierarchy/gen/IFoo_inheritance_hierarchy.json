@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "hidl_format_test_pkg@1.0::IFoo"
-}

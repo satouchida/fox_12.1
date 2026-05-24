@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"vendor.qti.hardware.bluetooth_audio@2.0::IBluetoothAudioProvidersFactory"
-	],
-	"interface" : "vendor.qti.hardware.bluetooth_audio@2.1::IBluetoothAudioProvidersFactory"
-}

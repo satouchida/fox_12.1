@@ -1,7 +1,0 @@
-license_package_name: "mkshrc_twrp"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/ETC/mkshrc_twrp_intermediates/mkshrc"
-target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/etc/mkshrc"
-effective_condition: "by_exception_only"

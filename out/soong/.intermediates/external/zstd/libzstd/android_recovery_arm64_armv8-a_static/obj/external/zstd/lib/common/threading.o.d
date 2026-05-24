@@ -1,3 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/external/zstd/libzstd/android_recovery_arm64_armv8-a_static/obj/external/zstd/lib/common/threading.o: \
-  external/zstd/lib/common/threading.c \
-  external/zstd/lib/common/threading.h external/zstd/lib/common/debug.h

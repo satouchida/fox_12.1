@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.tetheroffload.control@1.0::ITetheringOffloadCallback"
-	],
-	"interface" : "android.hardware.tetheroffload.control@1.1::ITetheringOffloadCallback"
-}

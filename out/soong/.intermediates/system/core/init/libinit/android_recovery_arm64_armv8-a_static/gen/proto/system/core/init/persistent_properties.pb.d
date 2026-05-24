@@ -1,1 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/system/core/init/libinit/android_recovery_arm64_armv8-a_static/gen/proto/system/core/init/persistent_properties.pb.cc: system/core/init/persistent_properties.proto

@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.neuralnetworks@1.0::IExecutionCallback"
-	],
-	"interface" : "android.hardware.neuralnetworks@1.2::IExecutionCallback"
-}

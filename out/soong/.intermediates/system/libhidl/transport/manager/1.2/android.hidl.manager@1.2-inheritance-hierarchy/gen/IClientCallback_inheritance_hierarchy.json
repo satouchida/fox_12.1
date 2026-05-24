@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hidl.manager@1.2::IClientCallback"
-}

@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.wifi.supplicant@1.0::ISupplicantStaNetworkCallback"
-	],
-	"interface" : "android.hardware.wifi.supplicant@1.4::ISupplicantStaNetworkCallback"
-}

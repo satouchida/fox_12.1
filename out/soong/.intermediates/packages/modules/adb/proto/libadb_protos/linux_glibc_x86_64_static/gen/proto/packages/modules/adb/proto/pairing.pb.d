@@ -1,1 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/packages/modules/adb/proto/libadb_protos/linux_glibc_x86_64_static/gen/proto/packages/modules/adb/proto/pairing.pb.cc: packages/modules/adb/proto/pairing.proto

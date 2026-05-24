@@ -1,1 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto_lite/linux_glibc_x86_64_static/gen/proto/system/apex/proto/apex_manifest.pb.cc: system/apex/proto/apex_manifest.proto

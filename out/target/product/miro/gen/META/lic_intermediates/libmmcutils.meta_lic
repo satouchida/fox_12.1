@@ -1,8 +1,0 @@
-license_package_name: "libmmcutils"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/SHARED_LIBRARIES/libmmcutils_intermediates/libmmcutils.so"
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libmmcutils_intermediates/libmmcutils.a"
-target: "/home/sato/fox_14.1/out/target/product/miro/system/lib64/libmmcutils.so"
-effective_condition: "by_exception_only"

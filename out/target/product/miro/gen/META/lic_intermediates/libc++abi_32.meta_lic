@@ -1,9 +1,0 @@
-license_package_name: "external_libcxxabi_license"
-license_kind: "SPDX-license-identifier-BSD"
-license_kind: "SPDX-license-identifier-MIT"
-license_kind: "SPDX-license-identifier-NCSA"
-license_condition: "notice"
-license_text: "external/libcxxabi/NOTICE"
-is_container: false
-target: "/home/sato/fox_14.1/out/host/linux-x86/obj32/STATIC_LIBRARIES/libc++abi_intermediates/libc++abi.a"
-effective_condition: "notice"

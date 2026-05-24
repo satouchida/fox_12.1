@@ -1,9 +1,0 @@
-license_package_name: "external_googletest_license"
-license_kind: "SPDX-license-identifier-Apache-2.0"
-license_kind: "SPDX-license-identifier-BSD"
-license_condition: "notice"
-license_text: "external/googletest/googletest/LICENSE"
-license_text: "external/googletest/googletest/NOTICE"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libgtest_prod_headers.recovery_intermediates/libgtest_prod_headers.recovery.a"
-effective_condition: "notice"

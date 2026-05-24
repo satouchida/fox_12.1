@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.gnss@1.0::IGnssConfiguration"
-	],
-	"interface" : "android.hardware.gnss@1.1::IGnssConfiguration"
-}

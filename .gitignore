@@ -1,7 +1,0 @@
-.repo
-
-# files exceeding 100MB
-out/soong/build.ninja
-out/build-omni_miro.ninja
-out/soong/.intermediates/external/protobuf/libprotoc/linux_glibc_x86_64_static/libprotoc.a
-out/soong/Android-omni_miro.mk

@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "vendor.qti.hardware.wifi.hostapd@1.0::IHostapdVendorIfaceCallback"
-}

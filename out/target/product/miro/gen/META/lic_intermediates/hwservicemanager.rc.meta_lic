@@ -1,7 +1,0 @@
-license_package_name: "hwservicemanager.rc"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/EXECUTABLES/hwservicemanager.rc_intermediates/hwservicemanager.rc"
-target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/etc/init/hwservicemanager.rc"
-effective_condition: "by_exception_only"

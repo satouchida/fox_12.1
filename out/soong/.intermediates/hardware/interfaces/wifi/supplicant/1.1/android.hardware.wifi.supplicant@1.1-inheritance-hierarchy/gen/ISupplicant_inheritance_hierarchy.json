@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.wifi.supplicant@1.0::ISupplicant"
-	],
-	"interface" : "android.hardware.wifi.supplicant@1.1::ISupplicant"
-}

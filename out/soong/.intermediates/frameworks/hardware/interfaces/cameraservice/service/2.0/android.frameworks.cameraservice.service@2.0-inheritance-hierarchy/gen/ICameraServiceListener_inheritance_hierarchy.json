@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.frameworks.cameraservice.service@2.0::ICameraServiceListener"
-}

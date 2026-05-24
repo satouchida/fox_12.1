@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.audio@7.0::IStreamOutEventCallback"
-}

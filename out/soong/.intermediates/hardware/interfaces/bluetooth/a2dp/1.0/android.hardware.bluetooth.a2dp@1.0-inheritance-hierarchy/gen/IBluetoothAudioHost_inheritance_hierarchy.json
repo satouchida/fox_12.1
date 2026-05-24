@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.bluetooth.a2dp@1.0::IBluetoothAudioHost"
-}

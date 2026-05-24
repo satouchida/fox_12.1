@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvider"
-	],
-	"interface" : "android.hardware.bluetooth.audio@2.1::IBluetoothAudioProvider"
-}

@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.health@2.0::IHealth"
-	],
-	"interface" : "android.hardware.health@2.1::IHealth"
-}

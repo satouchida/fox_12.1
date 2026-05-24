@@ -1,7 +1,0 @@
-license_package_name: "system_core_debuggerd_license"
-license_kind: "SPDX-license-identifier-Apache-2.0"
-license_kind: "SPDX-license-identifier-BSD"
-license_condition: "notice"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libdebuggerd_common_headers.recovery_intermediates/libdebuggerd_common_headers.recovery.a"
-effective_condition: "notice"

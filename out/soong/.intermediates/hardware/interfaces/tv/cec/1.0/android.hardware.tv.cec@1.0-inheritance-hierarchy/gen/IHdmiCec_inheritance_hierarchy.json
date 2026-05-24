@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.tv.cec@1.0::IHdmiCec"
-}

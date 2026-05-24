@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.tv.tuner@1.0::IFilterCallback"
-	],
-	"interface" : "android.hardware.tv.tuner@1.1::IFilterCallback"
-}

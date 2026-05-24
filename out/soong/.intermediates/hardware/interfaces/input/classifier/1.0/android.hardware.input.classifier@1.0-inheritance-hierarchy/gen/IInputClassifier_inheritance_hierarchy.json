@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.input.classifier@1.0::IInputClassifier"
-}

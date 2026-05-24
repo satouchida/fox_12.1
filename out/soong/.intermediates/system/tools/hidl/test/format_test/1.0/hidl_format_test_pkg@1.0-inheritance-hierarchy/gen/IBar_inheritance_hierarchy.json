@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"hidl_format_test_pkg@1.0::IFoo"
-	],
-	"interface" : "hidl_format_test_pkg@1.0::IBar"
-}

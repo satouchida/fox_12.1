@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hidl.allocator@1.0::IAllocator"
-}

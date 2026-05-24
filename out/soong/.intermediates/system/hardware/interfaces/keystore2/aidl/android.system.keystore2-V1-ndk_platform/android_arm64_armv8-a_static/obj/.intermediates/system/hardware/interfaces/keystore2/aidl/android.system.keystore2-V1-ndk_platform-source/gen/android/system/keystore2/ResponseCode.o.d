@@ -1,2 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-ndk_platform/android_arm64_armv8-a_static/obj/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-ndk_platform-source/gen/android/system/keystore2/ResponseCode.o: \
-  /home/sato/fox_14.1/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-ndk_platform-source/gen/android/system/keystore2/ResponseCode.cpp

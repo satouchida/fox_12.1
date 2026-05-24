@@ -1,3 +1,0 @@
-/system/apex/com\.android\.virt(/.*)?                   u:object_r:system_file:s0
-/system/apex/com\.android\.virt/bin/crosvm              u:object_r:crosvm_exec:s0
-/system/apex/com\.android\.virt/bin/virtmanager         u:object_r:virtmanager_exec:s0

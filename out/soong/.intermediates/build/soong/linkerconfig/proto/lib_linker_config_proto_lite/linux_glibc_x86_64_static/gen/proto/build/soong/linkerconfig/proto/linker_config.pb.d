@@ -1,1 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/build/soong/linkerconfig/proto/lib_linker_config_proto_lite/linux_glibc_x86_64_static/gen/proto/build/soong/linkerconfig/proto/linker_config.pb.cc: build/soong/linkerconfig/proto/linker_config.proto

@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.audio.effect@5.0::IEffect"
-	],
-	"interface" : "android.hardware.audio.effect@5.0::ILoudnessEnhancerEffect"
-}

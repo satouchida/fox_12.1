@@ -1,7 +1,0 @@
-
-builddir = /home/sato/fox_14.1/out
-pool highmem_pool
- depth = 2
-subninja /home/sato/fox_14.1/out/build-omni_miro.ninja
-subninja /home/sato/fox_14.1/out/build-omni_miro-package.ninja
-subninja /home/sato/fox_14.1/out/soong/build.ninja

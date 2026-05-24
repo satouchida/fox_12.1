@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hidl.memory.token@1.0::IMemoryToken"
-}

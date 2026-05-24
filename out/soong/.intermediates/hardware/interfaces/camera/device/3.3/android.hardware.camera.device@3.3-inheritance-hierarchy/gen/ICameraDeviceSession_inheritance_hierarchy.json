@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.camera.device@3.2::ICameraDeviceSession"
-	],
-	"interface" : "android.hardware.camera.device@3.3::ICameraDeviceSession"
-}

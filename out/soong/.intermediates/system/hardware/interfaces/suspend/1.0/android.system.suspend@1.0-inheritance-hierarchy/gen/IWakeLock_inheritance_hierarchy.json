@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.system.suspend@1.0::IWakeLock"
-}

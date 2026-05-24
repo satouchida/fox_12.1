@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.contexthub@1.0::IContexthubCallback"
-}

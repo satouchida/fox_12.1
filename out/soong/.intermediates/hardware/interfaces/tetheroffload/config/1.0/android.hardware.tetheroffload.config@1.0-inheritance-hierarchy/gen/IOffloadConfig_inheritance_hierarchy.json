@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.tetheroffload.config@1.0::IOffloadConfig"
-}

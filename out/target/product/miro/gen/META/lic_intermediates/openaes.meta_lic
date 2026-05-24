@@ -1,8 +1,0 @@
-license_package_name: "openaes"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-license_text: "bootable/recovery/openaes/LICENSE"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/EXECUTABLES/openaes_intermediates/openaes"
-target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/bin/openaes"
-effective_condition: "by_exception_only"

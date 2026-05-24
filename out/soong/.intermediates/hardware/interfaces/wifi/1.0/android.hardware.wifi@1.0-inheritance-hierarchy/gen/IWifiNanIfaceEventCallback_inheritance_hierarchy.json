@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.wifi@1.0::IWifiNanIfaceEventCallback"
-}

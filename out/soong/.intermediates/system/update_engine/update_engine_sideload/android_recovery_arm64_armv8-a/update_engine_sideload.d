@@ -1,2 +1,0 @@
-/home/sato/fox_14.1/out/soong/.intermediates/system/update_engine/update_engine_sideload/android_recovery_arm64_armv8-a/update_engine_sideload:   /home/sato/fox_14.1/out/soong/.intermediates/system/update_engine/update_engine_sideload/android_recovery_arm64_armv8-a/unstripped/update_engine_sideload   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
-

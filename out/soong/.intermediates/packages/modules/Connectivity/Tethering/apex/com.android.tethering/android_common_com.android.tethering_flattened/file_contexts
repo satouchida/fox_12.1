@@ -1,4 +1,0 @@
-/system/apex/com\.android\.tethering(/.*)?           u:object_r:system_file:s0
-
-/system/apex/com\.android\.tethering/apex_manifest\.pb u:object_r:system_file:s0
-/system/apex/com\.android\.tethering/ u:object_r:system_file:s0

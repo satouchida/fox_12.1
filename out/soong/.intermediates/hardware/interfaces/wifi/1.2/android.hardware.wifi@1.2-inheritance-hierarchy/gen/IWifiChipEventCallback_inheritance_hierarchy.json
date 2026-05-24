@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.wifi@1.0::IWifiChipEventCallback"
-	],
-	"interface" : "android.hardware.wifi@1.2::IWifiChipEventCallback"
-}

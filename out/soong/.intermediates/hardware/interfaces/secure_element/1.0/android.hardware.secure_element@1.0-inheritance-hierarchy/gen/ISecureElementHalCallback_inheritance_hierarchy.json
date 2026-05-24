@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.hardware.secure_element@1.0::ISecureElementHalCallback"
-}

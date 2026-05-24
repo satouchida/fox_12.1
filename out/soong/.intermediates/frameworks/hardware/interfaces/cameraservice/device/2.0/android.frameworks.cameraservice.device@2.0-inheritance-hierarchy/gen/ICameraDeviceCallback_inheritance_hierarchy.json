@@ -1,4 +1,0 @@
-{
-	"inheritedInterfaces" : [],
-	"interface" : "android.frameworks.cameraservice.device@2.0::ICameraDeviceCallback"
-}

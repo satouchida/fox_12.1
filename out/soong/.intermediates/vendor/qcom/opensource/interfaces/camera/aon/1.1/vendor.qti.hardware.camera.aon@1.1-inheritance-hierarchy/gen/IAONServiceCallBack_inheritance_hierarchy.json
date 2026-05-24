@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"vendor.qti.hardware.camera.aon@1.0::IAONServiceCallBack"
-	],
-	"interface" : "vendor.qti.hardware.camera.aon@1.1::IAONServiceCallBack"
-}

@@ -1,7 +1,0 @@
-license_package_name: "fsck.fat"
-license_kind: "legacy_by_exception_only"
-license_condition: "by_exception_only"
-is_container: false
-target: "/home/sato/fox_14.1/out/target/product/miro/obj/RECOVERY_EXECUTABLES/fsck.fat_intermediates/fsck.fat"
-target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/bin/fsck.fat"
-effective_condition: "by_exception_only"

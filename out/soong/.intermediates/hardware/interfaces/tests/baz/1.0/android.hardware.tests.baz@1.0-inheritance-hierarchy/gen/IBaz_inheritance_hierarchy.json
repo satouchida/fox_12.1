@@ -1,7 +1,0 @@
-{
-	"inheritedInterfaces" : 
-	[
-		"android.hardware.tests.baz@1.0::IBase"
-	],
-	"interface" : "android.hardware.tests.baz@1.0::IBaz"
-}
