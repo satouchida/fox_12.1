@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/37: \
+ bionic/libc/include/bits/fenv_x86.h \
+ bionic/libc/include/syscall.h \
+ build/make/tools/product_config \
+ development/samples/Home/res \
+ external \
+ external/llvm/lib/CodeGen/MIRParser \
+ external/rust/crates/shlex/LICENSE \
+ frameworks/av/media/libeffects/downmix/benchmark \
+ frameworks/av/services/mediatranscoding/tests/TranscodingUidPolicyTestApp \
+ frameworks/base/core/tests/coretests/apks/install_loc_internal \
+ frameworks/base/core/tests/hdmitests \
+ frameworks/base/media/mca/tests \
+ frameworks/base/packages/CarrierDefaultApp/tests/unit/src \
+ frameworks/base/packages/ExtShared/res \
+ frameworks/base/packages/ExtShared/res/values \
+ frameworks/base/packages/SettingsLib/RestrictedLockUtils \
+ frameworks/base/tests/HierarchyViewerTest/res \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src/com \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src/com/android \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src/com/android/aapt \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src/com/android/aapt/staticlib \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src/com/android/aapt/staticlib/two \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl \
+ hardware/interfaces/biometrics/fingerprint/2.1/default \
+ hardware/interfaces/tests/foo/1.0 \
+ hardware/libhardware/tests/camera3 \
+ packages/modules/SdkExtensions/derive_sdk \
+ prebuilts/sdk/current/extras/app-toolkit \
+ system/logging/logwrapper \
+ system/sepolicy/public/device.te \
+ system/tools/hidl/hashing \
+ system/tools/xsdc/tests/resources/attr_group_simple

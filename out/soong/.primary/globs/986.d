@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/986: \
+ art/test/1998-structural-shadow-field \
+ art/test/609-checker-inline-interface/src \
+ art/test/720-thread-priority/src \
+ bionic/libc/kernel/uapi/linux/kexec.h \
+ external/icu/icu4c/source/test/cintltst \
+ external/selinux/checkpolicy \
+ frameworks/av/services/audiopolicy/engine/config/tests/resources \
+ frameworks/base/services/tests/PackageManagerServiceTests/appenumeration/test-apps/target \
+ frameworks/hardware/interfaces/cameraservice/device/2.1 \
+ frameworks/native/services/vr/bufferhubd \
+ hardware/interfaces/wifi/1.2 \
+ system/apex/apexd/apexd_testdata \
+ system/core/fs_mgr/tests/src \
+ system/core/fs_mgr/tests/src/com \
+ system/core/fs_mgr/tests/src/com/android \
+ system/core/fs_mgr/tests/src/com/android/tests \
+ system/core/fs_mgr/tests/src/com/android/tests/vendoroverlay \
+ system/gsid \
+ system/security/keystore2/system_property \
+ system/tools/aidl/tests/android/aidl/tests/map \
+ vendor

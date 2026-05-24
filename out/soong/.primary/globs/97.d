@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/97: \
+ art/test/1004-checker-volatile-ref-load \
+ art/test/470-huge-method \
+ art/test/471-deopt-environment \
+ bionic/libc/kernel/uapi/asm-arm/asm/siginfo.h \
+ bionic/libc/kernel/uapi/linux/in6.h \
+ bionic/libc/kernel/uapi/linux/time_types.h \
+ development/samples/SipDemo \
+ external/icu/icu4c/source/i18n/strrepl.h \
+ external/icu/icu4c/source/i18n/unicode/rbnf.h \
+ frameworks/av/media/libmediaplayerservice/tests/stagefrightRecorder \
+ frameworks/av/media/libstagefright/xmlparser \
+ frameworks/base/samples/demo/haptic-assessment \
+ frameworks/base/services/robotests/backup \
+ frameworks/base/services/tests/servicestests \
+ frameworks/base/tests/Split \
+ packages/modules/StatsD/tests/apps/statsdapp \
+ system/sepolicy/public/tzdatacheck.te \
+ system/sepolicy/vendor \
+ system/tools/xsdc/tests/resources/simple_type \
+ vendor/qcom/opensource/interfaces/servicetracker/1.0

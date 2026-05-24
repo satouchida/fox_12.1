@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/275: \
+ art/test/007-count10/src \
+ art/test/144-static-field-sigquit \
+ art/test/1934-jvmti-signal-thread/src \
+ art/test/1973-jni-id-swap-pointer/src \
+ art/test/489-current-method-regression \
+ art/test/507-boolean-test \
+ art/test/812-recursive-default \
+ art/tools/ahat \
+ bionic/libc/include/netinet/icmp6.h \
+ bionic/libc/kernel/uapi/linux/hw_breakpoint.h \
+ development/apps/PushApiTestAppOne \
+ development/samples/NotePad \
+ external/icu/icu4c/source/common/uelement.h \
+ frameworks/base/core/tests/uwbtests \
+ frameworks/base/sax/tests/saxtests/res \
+ frameworks/base/sax/tests/saxtests/res/raw \
+ frameworks/base/services/tests/servicestests/test-apps/SuspendTestApp \
+ frameworks/base/test-runner/tests \
+ frameworks/base/tests/AccessibilityEventsLogger \
+ frameworks/base/tests/BrowserPowerTest \
+ frameworks/base/tests/UpdatableSystemFontTest/EmojiRenderingTestApp \
+ frameworks/opt/telephony/proto/src \
+ hardware/interfaces/graphics/composer/2.3/utils/hal \
+ hardware/interfaces/health/storage/impl_common \
+ hardware/interfaces/wifi/hostapd/1.0 \
+ packages/modules/StatsD/apex/tests/libstatspull \
+ prebuilts/sdk/24 \
+ system/apex/tests/testdata/sharedlibs/build \
+ system/sepolicy/private/incidentd.te \
+ system/tools/aidl/tests/stability_test/android/aidl/tests/unstable

@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/211: \
+ art/test/096-array-copy-concurrent-gc \
+ art/test/1914-get-local-instance \
+ art/test/478-checker-inliner-nested-loop/src \
+ art/test/563-checker-invoke-super \
+ art/test/615-checker-arm64-store-zero \
+ art/test/640-checker-integer-valueof \
+ art/test/943-private-recursive-jit \
+ bionic/libc/kernel/uapi/linux/oom.h \
+ bionic/libc/kernel/uapi/sound/compress_offload.h \
+ external/grpc-grpc-java/compiler \
+ external/llvm/lib/Target/X86 \
+ external/rust/crates/libsqlite3-sys \
+ frameworks/av/media/extractors \
+ frameworks/av/media/libstagefright/codecs/flac/enc \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/Car \
+ frameworks/base/media/lib/signer \
+ frameworks/base/packages/ExternalStorageProvider/tests/src \
+ frameworks/base/packages/ExternalStorageProvider/tests/src/com \
+ frameworks/base/packages/ExternalStorageProvider/tests/src/com/android \
+ frameworks/base/packages/ExternalStorageProvider/tests/src/com/android/externalstorage \
+ frameworks/base/packages/SettingsLib/DisplayDensityUtils \
+ frameworks/base/tests/SystemMemoryTest/host/src \
+ frameworks/base/tests/SystemMemoryTest/host/src/com \
+ frameworks/base/tests/SystemMemoryTest/host/src/com/android \
+ frameworks/base/tests/SystemMemoryTest/host/src/com/android/tests \
+ frameworks/base/tests/SystemMemoryTest/host/src/com/android/tests/sysmem \
+ frameworks/base/tests/SystemMemoryTest/host/src/com/android/tests/sysmem/host \
+ frameworks/native/opengl/tests/configdump \
+ frameworks/native/services/vr/hardware_composer \
+ hardware/interfaces/audio/common/all-versions/default \
+ hardware/interfaces/wifi/supplicant/1.4 \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesTwoAdditionalPermissions \
+ system/libziparchive \
+ system/tools/xsdc/tests/resources/predefined_types

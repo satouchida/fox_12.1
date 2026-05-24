@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/838: \
+ art/test/156-register-dex-file-multi-loader \
+ art/test/1989-transform-bad-monitor \
+ art/test/407-arrays \
+ art/test/422-instanceof/src \
+ art/test/527-checker-array-access-split \
+ art/test/993-breakpoints \
+ bionic/libc/include/termio.h \
+ external/icu/icu4c/source/common/udatamem.h \
+ external/icu/icu4c/source/i18n/number_multiplier.h \
+ frameworks/av/drm/drmserver/NOTICE \
+ frameworks/av/media/libstagefright/tests/extractorFactory \
+ frameworks/base/apct-tests/perftests/packagemanager \
+ frameworks/base/cmds/bmgr/NOTICE \
+ frameworks/base/cmds/incidentd/testdata \
+ frameworks/base/core/tests/batterystatstests/BatteryUsageStatsProtoTests \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms \
+ hardware/interfaces/automotive/vehicle/2.0 \
+ hardware/interfaces/radio/1.6/vts/functional \
+ hardware/interfaces/rebootescrow/aidl/default \
+ kernel/configs/s/android-5.4 \
+ packages/modules/Connectivity/Tethering/tests/unit/common \
+ packages/modules/Connectivity/Tethering/tests/unit/common/android \
+ packages/modules/Connectivity/Tethering/tests/unit/common/android/net \
+ packages/modules/SdkExtensions/tests/e2e/Extensions \
+ system/netd/server/binder \
+ system/sepolicy/private/iorapd.te \
+ system/sepolicy/public/mtp.te \
+ vendor/qcom/opensource/interfaces/wifi/hostapd/1.2

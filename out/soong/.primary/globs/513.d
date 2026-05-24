@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/513: \
+ art/test/002-sleep \
+ art/test/178-app-image-native-method/src \
+ art/test/730-cha-deopt \
+ art/test/924-threads \
+ bionic/libc/include/sys/user.h \
+ bionic/libc/kernel/uapi/linux/kvm_para.h \
+ bionic/libc/kernel/uapi/linux/timex.h \
+ development/samples/WiFiDirectDemo/assets \
+ frameworks/av/media/codecs/amrwb/dec/NOTICE \
+ frameworks/base/errorprone \
+ frameworks/base/packages/AppPredictionLib \
+ frameworks/base/packages/SettingsLib/Utils \
+ frameworks/base/startop/iorap/tests/AndroidTest.xml \
+ frameworks/base/tests/AppLaunch \
+ frameworks/native/libs/arect/include/android \
+ frameworks/native/opengl/tests/EGLTest \
+ hardware/interfaces/automotive/vehicle/2.0/default \
+ hardware/interfaces/soundtrigger/2.2/vts/functional \
+ libnativehelper/include_platform_header_only \
+ libnativehelper/include_platform_header_only/nativehelper \
+ libnativehelper/include_platform_header_only/nativehelper/detail \
+ packages/modules/Connectivity/Tethering/tests/mts/src \
+ packages/modules/Scheduling/tests/hostsidetests/src \
+ packages/modules/Scheduling/tests/hostsidetests/src/com \
+ packages/modules/Scheduling/tests/hostsidetests/src/com/android \
+ packages/modules/Scheduling/tests/hostsidetests/src/com/android/tests \
+ packages/modules/Scheduling/tests/hostsidetests/src/com/android/tests/scheduling \
+ packages/modules/Scheduling/tests/hostsidetests/src/com/android/tests/scheduling/host \
+ prebuilts/sdk/20 \
+ prebuilts/sdk/9 \
+ system/extras/tests/timetest \
+ system/sepolicy/private/domain.te \
+ system/sepolicy/private \
+ system/sepolicy/reqd_mask \
+ system/tools/hidl/hidl2aidl/test \
+ tools/platform-compat/java/android/processor/compat/unsupportedappusage

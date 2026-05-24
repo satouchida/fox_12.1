@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/614: \
+ art/test/1968-force-early-return \
+ art/test/420-const-class \
+ art/test/508-referrer-method \
+ art/test/594-load-string-regression/src \
+ art/test/902-hello-transformation \
+ development/apps/Fallback \
+ development/samples/DataWiper \
+ development/samples/MultiResolution \
+ external/dtc/libfdt \
+ external/icu/icu4c/source/common/util.h \
+ external/icu/icu4c/source/i18n/regeximp.h \
+ external/rappor \
+ frameworks/av/camera/cameraserver \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto/res \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto/res/values \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/64 \
+ frameworks/base/packages/SettingsLib/LayoutPreference/src \
+ frameworks/base/packages/WallpaperCropper \
+ frameworks/base/services/robotests/backup \
+ hardware/interfaces/health/2.0 \
+ hardware/interfaces/tests/safeunion/1.0 \
+ hardware/interfaces/thermal/2.0 \
+ system/apex/apexd \
+ system/core/trusty/fuzz \
+ system/timezone/apex/tests \
+ system/tools/hidl/test/java_test \
+ tools/platform-compat/java/com/android/javac

@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/965: \
+ art/test/020-string/src \
+ art/test/411-optimizing-arith \
+ art/test/561-divrem \
+ art/test/Nested \
+ bionic/libc/include/sys/prctl.h \
+ bionic/libc/kernel/android/scsi \
+ bionic/libc/kernel/android/scsi/scsi \
+ bionic/libc/kernel/uapi/asm-generic/signal.h \
+ bionic/libc/kernel/uapi/linux/caif/if_caif.h \
+ external/llvm/lib/CodeGen/SelectionDAG \
+ frameworks/base/apex/jobscheduler/service/java \
+ frameworks/base/apex/jobscheduler/service/java/com \
+ frameworks/base/apex/jobscheduler/service/java/com/android \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/alarm \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/deviceidle \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/job \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/job/controllers \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/job/controllers/idle \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/job/restrictions \
+ frameworks/base/apex/jobscheduler/service/java/com/android/server/usage \
+ frameworks/base/tests/UpdatableSystemFontTest/testdata \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res \
+ hardware/interfaces/radio/1.4/vts/functional \
+ packages/providers/MediaProvider/legacy \
+ system/extras/libfec/test \
+ system/hardware/interfaces/net/netd/1.1/vts/functional \
+ system/tools/aidl/aidl_api/aidl-test-versioned-interface/1

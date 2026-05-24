@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/215: \
+ art/dexoptanalyzer \
+ art/test/054-uncaught \
+ art/test/100-reflect2 \
+ art/test/139-register-natives/src \
+ art/test/456-baseline-array-set/src \
+ art/test/939-hello-transformation-bcp/src \
+ art/test/939-hello-transformation-bcp/src/art \
+ bionic/libc/kernel/uapi/mtd/ubi-user.h \
+ external/clang/lib/FrontendTool \
+ external/googletest/googlemock/include/gmock \
+ external/icing/java/tests/instrumentation \
+ external/icu/icu4c/source/common \
+ external/sqlite/android \
+ frameworks/av/services/audiopolicy/config \
+ frameworks/base/cmds/input \
+ frameworks/base/cmds/telecom/src \
+ frameworks/base/tests/GridLayoutTest \
+ frameworks/base/tests/GridLayoutTest/res \
+ frameworks/base/tests/GridLayoutTest/res/drawable \
+ frameworks/base/tests/GridLayoutTest/res/layout \
+ frameworks/base/tests/GridLayoutTest/src \
+ frameworks/base/tests/GridLayoutTest/src/com \
+ frameworks/base/tests/GridLayoutTest/src/com/android \
+ frameworks/base/tests/GridLayoutTest/src/com/android/test \
+ frameworks/base/tests/GridLayoutTest/src/com/android/test/layout \
+ frameworks/native/vulkan/libvulkan \
+ hardware/interfaces/health/2.1/default \
+ hardware/interfaces/tv/input/1.0/vts/functional \
+ packages/modules/Permission/service/proto \
+ packages/modules/Permission/service/proto/com \
+ packages/modules/Permission/service/proto/com/android \
+ packages/modules/Permission/service/proto/com/android/role \
+ packages/modules/adb/crypto/tests \
+ system/extras/profcollectd/NOTICE \
+ system/hardware/interfaces/wifi/keystore/1.0/default \
+ system/libbase/include/android-base/expected.h

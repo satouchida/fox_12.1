@@ -1,0 +1,33 @@
+license_package_name: "hardware_libhardware_license"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_kind: "SPDX-license-identifier-BSD"
+license_condition: "notice"
+license_text: "hardware/libhardware/NOTICE"
+is_container: false
+target: "/home/sato/fox_14.1/out/host/linux-x86/obj/HEADER_LIBRARIES/libhardware_headers_intermediates/libhardware_headers.a"
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libhardware_headers_intermediates/libhardware_headers.a"
+effective_condition: "notice"
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libcutils_headers.meta_lic
+  dep_package_name:  "system_core_libcutils_license"
+  dep_license_kind: "SPDX-license-identifier-Apache-2.0"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_kind: "SPDX-license-identifier-MIT"
+  dep_license_condition: "notice"
+  dep_license_text:  "system/core/libcutils/NOTICE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/host/linux-x86/obj/HEADER_LIBRARIES/libcutils_headers_intermediates/libcutils_headers.a"
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libcutils_headers_intermediates/libcutils_headers.a"
+  dep_effective_condition: "notice"
+}
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libsystem_headers.meta_lic
+  dep_package_name:  "Android"
+  dep_license_kind: "SPDX-license-identifier-Apache-2.0"
+  dep_license_condition: "notice"
+  dep_license_text:  "build/soong/licenses/LICENSE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/host/linux-x86/obj/HEADER_LIBRARIES/libsystem_headers_intermediates/libsystem_headers.a"
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libsystem_headers_intermediates/libsystem_headers.a"
+  dep_effective_condition: "notice"
+}

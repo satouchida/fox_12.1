@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/302: \
+ art/libnativebridge/include/nativebridge/native_bridge.h \
+ art/test/443-not-bool-inline \
+ art/test/490-checker-inline/src \
+ bionic/libc/kernel/uapi/linux/hiddev.h \
+ development/apps/PushApiAuthenticator/res \
+ external/e2fsprogs/contrib \
+ external/icu/android_icu4j/resources \
+ external/icu/libicu \
+ external/okhttp/okhttp/src/main/java \
+ external/okhttp/okhttp/src/main/java/com \
+ external/okhttp/okhttp/src/main/java/com/squareup \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp/internal \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp/internal/framed \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp/internal/http \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp/internal/io \
+ external/okhttp/okhttp/src/main/java/com/squareup/okhttp/internal/tls \
+ frameworks/av/drm/mediadrm/plugins/clearkey/hidl \
+ frameworks/av/media/mtp/NOTICE \
+ frameworks/base/apct-tests/perftests/packagemanager/apps/query-all \
+ frameworks/base/apex/media/service \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/SharedLibrary \
+ frameworks/base/tests/JobSchedulerTestApp \
+ hardware/interfaces/automotive/evs/1.0 \
+ hardware/interfaces/camera/device/1.0 \
+ hardware/interfaces/common/support \
+ hardware/interfaces/contexthub/1.2 \
+ libcore/ojluni/src/test/dist \
+ packages/modules/Connectivity/tests/cts/tethering \
+ prebuilts/misc/common/jython \
+ system/core/libstats/socket_lazy \
+ system/sepolicy/private/netd.te \
+ system/sepolicy/public/ueventd.te \
+ vendor/qcom/opensource/interfaces/bluetooth_dun/1.0

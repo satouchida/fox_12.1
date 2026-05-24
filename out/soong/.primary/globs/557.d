@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/557: \
+ art/test/1904-double-suspend \
+ art/test/409-materialized-condition \
+ art/test/464-checker-inline-sharpen-calls/src \
+ bionic/libc/kernel/uapi/linux/cec-funcs.h \
+ bionic/libc/kernel/uapi/linux/in.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_TPROXY.h \
+ development/samples/ThemedNavBarKeyboard \
+ external/clang/lib/ASTMatchers \
+ frameworks/av/media/libmedia/tests/codeclist \
+ frameworks/av/media/libmediatranscoding/transcoder \
+ frameworks/base/cmds/am \
+ frameworks/base/cmds/am/proto \
+ frameworks/base/cmds/am/src \
+ frameworks/base/cmds/am/src/com \
+ frameworks/base/cmds/am/src/com/android \
+ frameworks/base/cmds/am/src/com/android/commands \
+ frameworks/base/cmds/am/src/com/android/commands/am \
+ frameworks/base/rs/java \
+ frameworks/base/rs/java/android \
+ frameworks/base/rs/java/android/renderscript \
+ frameworks/native/libs/binderthreadstate \
+ frameworks/opt/telephony/tests/telephonytests \
+ system/core/libbinderwrapper \
+ system/sepolicy/vendor \
+ system/timezone/output_data/icu_overlay \
+ test/vts/testcases/host/fastboot_test/AndroidTest.xml \
+ vendor/qcom/opensource/interfaces/servicetracker/1.1

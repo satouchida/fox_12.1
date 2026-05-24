@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/162: \
+ art/runtime/interpreter/mterp/x86_64ng \
+ art/test/101-fibonacci/src \
+ art/test/2028-MultiBackward \
+ art/test/445-checker-licm/src \
+ art/test/540-checker-rtp-bug \
+ art/test/704-multiply-accumulate \
+ bionic/libc/include/strings.h \
+ development/apps/BuildWidget/res \
+ development/apps/BuildWidget/res/drawable-hdpi \
+ development/apps/BuildWidget/res/drawable-mdpi \
+ development/apps/BuildWidget/res/layout \
+ development/apps/BuildWidget/res/values \
+ development/apps/BuildWidget/res/xml \
+ external/noto-fonts/other-vf \
+ frameworks/base/services/net \
+ frameworks/base/tests/AppLaunchWear \
+ frameworks/base/tools/preload/loadclass \
+ frameworks/native/cmds/bugreportz/AndroidTest.xml \
+ frameworks/opt/telephony/testing \
+ hardware/interfaces/biometrics/fingerprint/2.2 \
+ hardware/interfaces/radio/1.1/vts/functional/AndroidTest.xml \
+ hardware/interfaces/tests/inheritance/1.0 \
+ libcore/luni/src/test/annotations/src \
+ libcore/luni/src/test/annotations/src/libcore \
+ libcore/luni/src/test/annotations/src/libcore/tests \
+ libcore/luni/src/test/annotations/src/libcore/tests/annotations \
+ system/apex/apexer/testdata/com.android.example.apex.avbpubkey \
+ system/linkerconfig/generator/tests/data \
+ system/sepolicy/public/llkd.te \
+ vendor/qcom/opensource/interfaces/bluetooth_audio/2.1

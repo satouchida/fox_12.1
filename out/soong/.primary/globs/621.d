@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/621: \
+ art/test/081-hot-exceptions \
+ art/test/693-vdex-inmem-loader-evict \
+ bionic/libc/kernel/uapi/asm-arm \
+ bionic/libc/kernel/uapi/asm-arm/asm \
+ bionic/libc/kernel/uapi/linux/dlm.h \
+ development/samples/HelloActivity/res \
+ external/f2fs-tools/include \
+ external/icu/icu4c/source/common/unicode/ucurr.h \
+ external/zopfli \
+ frameworks/base/cmds/locksettings \
+ frameworks/base/cmds/locksettings/src \
+ frameworks/base/cmds/locksettings/src/com \
+ frameworks/base/cmds/locksettings/src/com/android \
+ frameworks/base/cmds/locksettings/src/com/android/commands \
+ frameworks/base/cmds/locksettings/src/com/android/commands/locksettings \
+ frameworks/base/core/sysprop \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v1 \
+ frameworks/base/tests/SystemMemoryTest/device/src \
+ hardware/interfaces/tests/msgq/1.0/default \
+ packages/modules/Scheduling/framework/api/current.txt \
+ tools/platform-compat/javatest/com/android/class2nonsdklist

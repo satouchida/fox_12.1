@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/726: \
+ art/test/179-nonvirtual-jni \
+ art/test/1924-frame-pop-toggle \
+ art/test/1975-hello-structural-transformation/src \
+ art/test/1975-hello-structural-transformation/src/art \
+ art/test/2030-long-running-child/src \
+ art/test/673-checker-throw-vmethod \
+ frameworks/base/core/tests/ConnectivityManagerTest \
+ frameworks/base/core/tests/coretests/apks/install_loc_sdcard \
+ frameworks/base/core/tests/nfctests/src \
+ frameworks/base/core/tests/utiltests \
+ frameworks/base/tests/CoreTests/android \
+ frameworks/base/tests/FeatureSplit/feature1/res \
+ frameworks/base/tools/locked_region_code_injection \
+ frameworks/hardware/interfaces/automotive/display/1.0 \
+ frameworks/native/libs/binderthreadstate/1.0 \
+ hardware/interfaces/keymaster/4.0/support \
+ hardware/interfaces/neuralnetworks/1.2/vts/functional \
+ prebuilts \
+ prebuilts/sdk/26/public \
+ system/core/trusty/coverage \
+ system/gatekeeper/tests \
+ system/incremental_delivery/sysprop \
+ system/memory/libmemtrack \
+ system/unwinding/libunwindstack/tests/files/offline/gnu_debugdata_arm \
+ test/vts-testcase/hal/treble/platform_version

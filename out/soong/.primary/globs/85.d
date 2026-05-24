@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/85: \
+ art/test/168-vmstack-annotated/src \
+ art/test/1998-structural-shadow-field \
+ art/test/401-optimizing-compiler/src \
+ art/test/478-checker-inliner-nested-loop \
+ bionic/libc/include/netinet/tcp.h \
+ bionic/libc/kernel/uapi/asm-arm64/asm/fcntl.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/mman.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_REJECT.h \
+ dalvik/dx/junit-tests \
+ external/icu/icu4c/source/common/unicode/bytestrie.h \
+ external/icu/icu4c/source/i18n/double-conversion-diy-fp.h \
+ external/icu/icu4c/source/i18n/number_modifiers.h \
+ external/icu/icu4c/source/i18n/unicode/measunit.h \
+ external/python/cpython2/Lib/json \
+ external/python/cpython2/Lib/json/tests \
+ external/sqlite/dist/NOTICE \
+ frameworks/av/media/codec2/vndk/include \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v1_ext \
+ frameworks/base/packages/ExternalStorageProvider/tests \
+ frameworks/base/tests/BatteryStatsPerfTest \
+ frameworks/base/tests/SystemMemoryTest/host \
+ hardware/interfaces/audio/common/4.0 \
+ packages/modules/SdkExtensions/testing \
+ system/core/include \
+ system/core/trusty/storage/lib \
+ system/libvintf/xsd/halManifest \
+ system/sepolicy/vendor

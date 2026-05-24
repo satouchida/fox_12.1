@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/255: \
+ art/test/2231-checker-heap-poisoning \
+ art/test/525-checker-arrays-fields1/src \
+ art/test/728-imt-conflict-zygote \
+ bionic/libc/kernel/uapi/linux/gsmmux.h \
+ bionic/libc/kernel/uapi/linux/hash_info.h \
+ bionic/libc/kernel/uapi/linux/mtio.h \
+ bootable/recovery/fuse_sideload \
+ development/samples/HelloActivity \
+ external/clang/lib/Tooling \
+ frameworks/base/core/tests/coretests/apks/keyset \
+ frameworks/base/core/tests/coretests/apks/keyset/api_test \
+ frameworks/base/core/tests/coretests/apks/keyset/permDef \
+ frameworks/base/core/tests/coretests/apks/keyset/permUse \
+ frameworks/base/core/tests/coretests/apks/keyset/res \
+ frameworks/base/core/tests/coretests/apks/keyset/res/values \
+ frameworks/base/core/tests/coretests/apks/keyset/uA \
+ frameworks/base/core/tests/coretests/apks/keyset/uAB \
+ frameworks/base/core/tests/coretests/apks/keyset/uAuB \
+ frameworks/base/core/tests/coretests/apks/keyset/uB \
+ frameworks/base/core/tests/coretests/apks/keyset/uNone \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v2 \
+ frameworks/base/packages/overlays/AvoidAppsInCutoutOverlay \
+ frameworks/native/services/vr/hardware_composer/aidl \
+ hardware/interfaces/secure_element/1.1 \
+ packages/modules/Connectivity/framework/aidl-export \
+ prebuilts/sdk/29/public/android.jar \
+ system/extras/tests/memeater \
+ system/sepolicy/vendor/hal_keymint_default.te \
+ vendor/qcom/opensource/interfaces/bluetooth_audio/2.0

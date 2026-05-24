@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/249: \
+ art/libartbase/base/intrusive_forward_list.h \
+ art/test/011-array-copy/src \
+ art/test/1911-get-local-var-table \
+ art/test/1951-monitor-enter-no-suspend \
+ art/test/449-checker-bce/src \
+ bionic/libc/include/sys/cachectl.h \
+ bionic/libc/kernel/uapi/linux/netrom.h \
+ external/apache-xml \
+ external/clang/lib/Tooling \
+ external/icu/icu4c/source/common/punycode.h \
+ external/icu/icu4c/source/i18n/unicode/dtitvfmt.h \
+ frameworks/av/media/libaudiohal/impl \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/core/tests/utiltests/AndroidTest.xml \
+ frameworks/base/libs/hwui \
+ frameworks/base/packages/CtsShim/build/jni \
+ frameworks/base/packages/ExternalStorageProvider \
+ frameworks/base/services/tests/servicestests/test-apps/StubApp \
+ frameworks/base/tests/SerialChat/res \
+ frameworks/base/tests/SerialChat/res/layout \
+ frameworks/native/libs/vr/libvrflinger \
+ hardware/interfaces/automotive/can/1.0/hidl-utils \
+ hardware/interfaces/biometrics/face/1.0/default \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/2/.hash \
+ system/sepolicy/private/aidl_lazy_test_server.te \
+ system/sepolicy/private/derive_sdk.te \
+ system/sepolicy/private/security_classes \
+ system/tools/xsdc/tests/resources/purchase_simple

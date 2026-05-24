@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1002: \
+ art/test/1926-missed-frame-pop \
+ art/test/420-const-class \
+ art/test/689-multi-catch/src \
+ art/tools/tracefast-plugin \
+ bionic/libc/kernel/uapi/linux/kvm.h \
+ bionic/libc/tools \
+ development/samples/SipDemo \
+ development/tools/bugreport \
+ external/icu/icu4c/source/i18n/unicode/stsearch.h \
+ external/rust/crates/libloading/LICENSE \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/64 \
+ frameworks/base/media/tests/CameraBrowser/res \
+ frameworks/base/tests/HugeBackup \
+ frameworks/base/tools/aapt2/integration-tests/BasicTest/res \
+ hardware/interfaces/audio/common/all-versions/util \
+ hardware/interfaces/authsecret/aidl/default \
+ hardware/interfaces/dumpstate/1.0/default \
+ hardware/interfaces/health/storage/1.0 \
+ hardware/interfaces/neuralnetworks/1.1/vts/functional \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1 \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1/android/hardware/vibrator \
+ packages/modules/StatsD/tests/apps/statsdapp \
+ prebuilts/sdk/2 \
+ prebuilts/sdk/20 \
+ system/extras/pagecache \
+ system/sepolicy/public/hal_power.te \
+ system/sepolicy/vendor/hal_graphics_composer_default.te

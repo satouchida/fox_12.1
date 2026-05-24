@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/405: \
+ art/test/035-enum/src \
+ art/test/123-inline-execute2 \
+ art/test/169-threadgroup-jni \
+ bionic/libc/kernel/uapi/linux/mmtimer.h \
+ bionic/libc/kernel/uapi/linux/virtio_balloon.h \
+ external/icing/java/tests/instrumentation \
+ external/icu/icu4c/source/common/unicode/unifilt.h \
+ external/icu/icu4c/source/i18n/japancal.h \
+ frameworks/base/apct-tests/perftests/packagemanager/apps/query-all \
+ frameworks/base/cmds/wm \
+ frameworks/base/tests/JobSchedulerTestApp \
+ frameworks/base/tests/LocationTracker \
+ frameworks/native/services/memtrackproxy/test \
+ frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto \
+ hardware/interfaces/atrace/1.0 \
+ hardware/interfaces/audio/effect/2.0 \
+ hardware/interfaces/biometrics/fingerprint/2.3 \
+ hardware/interfaces/gnss/2.1/vts/functional \
+ hardware/interfaces/usb/1.1 \
+ system/sepolicy/private/app_neverallows.te \
+ vendor/qcom/opensource/interfaces/display/demura/2.0

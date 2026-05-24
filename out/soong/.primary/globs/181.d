@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/181: \
+ art/test/478-checker-inline-noreturn \
+ bootable/recovery/minadbd \
+ external/icu/icu4c/source/common/uvectr64.h \
+ external/llvm/lib/Target/AArch64/MCTargetDesc \
+ frameworks/base/apex/media/aidl/stable \
+ frameworks/base/apex/media/aidl/stable/android \
+ frameworks/base/apex/media/aidl/stable/android/media \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm/res \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm/res/values \
+ frameworks/base/errorprone \
+ frameworks/base/tests/VectorDrawableTest \
+ hardware/interfaces/authsecret/1.0/vts/functional \
+ hardware/interfaces/power/1.1 \
+ hardware/interfaces/tests/lazy/1.0 \
+ packages/modules/adb/tools \
+ prebuilts/sdk/4 \
+ system/sepolicy/private/iorap_prefecherd.te \
+ test/vts/drivers/hal/libmeasurement

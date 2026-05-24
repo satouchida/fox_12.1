@@ -1,0 +1,116 @@
+2026/05/23 20:55:23.381020 build/soong/cmd/soong_ui/main.go:240: Detected 25.3 GB total RAM
+2026/05/23 20:55:23.381056 build/soong/cmd/soong_ui/main.go:241: Parallelism (local/remote/highmem): 10/0/2
+2026/05/23 20:55:23.381067 build/soong/cmd/soong_ui/main.go:267: Took 209ms to start up.
+2026/05/23 20:55:23.584411 build/soong/ui/build/build.go:184: Starting build with args: [adbd bootimage]
+2026/05/23 20:55:23.584460 build/soong/ui/build/build.go:185: Environment: [SHELL=/bin/bash ORIGINAL_PWD=/home/sato/fox_14.1 ANDROID_PYTHONPATH=/home/sato/fox_14.1/development/python-packages: BUILD_ENV_SEQUENCE_NUMBER=13 ANDROID_SOONG_HOST_OUT=/home/sato/fox_14.1/out/soong/host/linux-x86 WSL2_GUI_APPS_ENABLED=1 WSL_DISTRO_NAME=Ubuntu-24.04 CLANG_PATH=/home/sato/clang-r510928/clang-r522817 ANDROID_BUILD_PATHS=/home/sato/fox_14.1/out/soong/host/linux-x86/bin:/home/sato/fox_14.1/out/host/linux-x86/bin:/home/sato/fox_14.1/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin:/home/sato/fox_14.1/development/scripts:/home/sato/fox_14.1/prebuilts/devtools/tools:/home/sato/fox_14.1/external/selinux/prebuilts/bin:/home/sato/fox_14.1/prebuilts/misc/linux-x86/dtc:/home/sato/fox_14.1/prebuilts/misc/linux-x86/libufdt:/home/sato/fox_14.1/prebuilts/clang/host/linux-x86/llvm-binutils-stable:/home/sato/fox_14.1/prebuilts/asuite/acloud/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/aidegen/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/atest/linux-x86: ALLOW_MISSING_DEPENDENCIES=true NAME=Satobook-5-pro PWD=/home/sato/fox_14.1 LOGNAME=sato FOX_VIRTUAL_AB_DEVICE=1 TARGET_GCC_VERSION=4.9 HOME=/home/sato WSL_INTEROP=/run/WSL/288_interop LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90: WAYLAND_DISPLAY=wayland-0 FOX_MANIFEST_ROOT=/home/sato/fox_14.1 CLANG_TRIPLE=aarch64-linux-gnu- TARGET_BUILD_APPS= LESSCLOSE=/usr/bin/lesspipe %s %s TARGET_BUILD_TYPE=release PYTHONPATH=/home/sato/fox_14.1/development/python-packages: TERM=xterm-256color LESSOPEN=| /usr/bin/lesspipe %s USER=sato ARCH=arm64 TOP=/home/sato/fox_14.1 SUBARCH=arm64 TRACE_BEGIN_SOONG=1779584123171104866 SHLVL=1 XDG_RUNTIME_DIR=/run/user/1000/ WSLENV= GCC_COLORS=error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quote=01 XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop FOX_BUILD_DEVICE=miro DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus CROSS_COMPILE=aarch64-linux-android- TARGET_PRODUCT=omni_miro HOSTTYPE=x86_64 TARGET_BUILD_VARIANT=eng PULSE_SERVER=unix:/mnt/wslg/PulseServer OUT=/home/sato/fox_14.1/out/target/product/miro OLDPWD=/home/sato/fox_14.1 OUT_DIR=/home/sato/fox_14.1/out PYTHONDONTWRITEBYTECODE=1 TMPDIR=/home/sato/fox_14.1/out/soong/.temp ASAN_SYMBOLIZER_PATH=/home/sato/fox_14.1/prebuilts/clang/host/linux-x86/llvm-binutils-stable/llvm-symbolizer LC_MESSAGES=C LANG=C.UTF-8 JAVA_HOME=/home/sato/fox_14.1/prebuilts/jdk/jdk11/linux-x86 ANDROID_JAVA_HOME=prebuilts/jdk/jdk11/linux-x86 ANDROID_JAVA8_HOME=prebuilts/jdk/jdk8/linux-x86 ANDROID_JAVA9_HOME=prebuilts/jdk/jdk9/linux-x86 ANDROID_JAVA11_HOME=prebuilts/jdk/jdk11/linux-x86 PATH=/home/sato/fox_14.1/prebuilts/jdk/jdk11/linux-x86/bin:/home/sato/fox_14.1/prebuilts/jdk/jdk11/linux-x86/bin:/home/sato/fox_14.1/out/soong/host/linux-x86/bin:/home/sato/fox_14.1/out/host/linux-x86/bin:/home/sato/fox_14.1/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin:/home/sato/fox_14.1/development/scripts:/home/sato/fox_14.1/prebuilts/devtools/tools:/home/sato/fox_14.1/external/selinux/prebuilts/bin:/home/sato/fox_14.1/prebuilts/misc/linux-x86/dtc:/home/sato/fox_14.1/prebuilts/misc/linux-x86/libufdt:/home/sato/fox_14.1/prebuilts/clang/host/linux-x86/llvm-binutils-stable:/home/sato/fox_14.1/prebuilts/asuite/acloud/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/aidegen/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/atest/linux-x86:/home/sato/clang-r510928/clang-r522817/bin:/home/sato/clang-r510928/clang-r510928/bin:/home/sato/clang-r510928/clang-stable/bin:/home/sato/clang-r510928/clang-r510928/bin:/home/sato/clang-r510928/clang-stable/bin:/home/sato/clang-r510928/clang-r510928/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Microsoft/jdk-21.0.11.10-hotspot/bin:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/android-platform-tools/platform-tools-36.0.2:/mnt/c/Program Files/payload-dumper-go_1.3.0_windows_amd64:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Tailscale/:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Windows/System32/WindowsPowerShell/v1.0:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/c/Users/sator/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/sator/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/sator/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/sator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/sator/AppData/Local/Programs/Ollama:/mnt/c/Users/sator/.dotnet/tools:/mnt/c/Users/sator/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/sator/AppData/Local/Python/bin:/snap/bin BUILD_DATETIME_FILE=/home/sato/fox_14.1/out/build_date.txt]
+2026/05/23 20:55:23.584548 build/soong/ui/build/build.go:161: Total RAM: 25.3GB
+2026/05/23 20:55:27.394971 build/soong/ui/build/sandbox_linux.go:120: [prebuilts/build-tools/linux-x86/bin/nsjail -H android-build -e -u nobody -g nogroup -R / -B /home/sato/fox_14.1 -B /tmp -B /home/sato/fox_14.1/out --disable_clone_newcgroup -- /bin/bash -c if [ $(hostname) == "android-build" ]; then echo "Android" "Success"; else echo Failure; fi]
+2026/05/23 20:55:27.400880 build/soong/ui/build/exec.go:64: "dumpvars" executing "prebuilts/build-tools/linux-x86/bin/nsjail" [-x prebuilts/build-tools/linux-x86/bin/ckati -H android-build --cwd /home/sato/fox_14.1 -t 0 -e --proc_rw -u nobody -g nogroup --rlimit_as soft --rlimit_core soft --rlimit_cpu soft --rlimit_fsize soft --rlimit_nofile soft -R / -B /tmp -B /home/sato/fox_14.1 -B /home/sato/fox_14.1/out --disable_clone_newcgroup -q -- -f build/make/core/config.mk --color_warnings --kati_stats dump-many-vars MAKECMDGOALS=adbd bootimage]
+2026/05/23 20:55:27.587453 build/soong/ui/build/exec.go:74: "dumpvars" finished with exit code 0 (187ms real, 136ms user, 47ms system, 120MB maxrss)
+2026/05/23 20:55:27.587486 build/soong/ui/build/dumpvars.go:123: NINJA_GOALS adbd bootimage
+2026/05/23 20:55:27.587489 build/soong/ui/build/dumpvars.go:123: KATI_GOALS 
+2026/05/23 20:55:27.587491 build/soong/ui/build/dumpvars.go:123: TARGET_DEVICE miro
+2026/05/23 20:55:27.587493 build/soong/ui/build/dumpvars.go:123: TARGET_DEVICE_DIR device/xiaomi/miro
+2026/05/23 20:55:27.587494 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_DUP_RULES 
+2026/05/23 20:55:27.587496 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_NETWORK 
+2026/05/23 20:55:27.587497 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_NINJA_USES_ENV_VARS 
+2026/05/23 20:55:27.587498 build/soong/ui/build/dumpvars.go:123: BOARD_VNDK_VERSION 
+2026/05/23 20:55:27.587500 build/soong/ui/build/dumpvars.go:123: DEFAULT_WARNING_BUILD_MODULE_TYPES 
+2026/05/23 20:55:27.587501 build/soong/ui/build/dumpvars.go:123: DEFAULT_ERROR_BUILD_MODULE_TYPES BUILD_COPY_HEADERS BUILD_HOST_EXECUTABLE BUILD_HOST_SHARED_LIBRARY BUILD_HOST_STATIC_LIBRARY
+2026/05/23 20:55:27.587505 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_PREBUILT_ELF_FILES 
+2026/05/23 20:55:27.587506 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_TREBLE_SYSPROP_NEVERALLOW 
+2026/05/23 20:55:27.587508 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_COPY_HEADERS 
+2026/05/23 20:55:27.587509 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_EXECUTABLE 
+2026/05/23 20:55:27.587510 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_FUZZ_TEST 
+2026/05/23 20:55:27.587512 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HEADER_LIBRARY 
+2026/05/23 20:55:27.587513 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_DALVIK_JAVA_LIBRARY 
+2026/05/23 20:55:27.587525 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_DALVIK_STATIC_JAVA_LIBRARY 
+2026/05/23 20:55:27.587527 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_EXECUTABLE 
+2026/05/23 20:55:27.587529 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_JAVA_LIBRARY 
+2026/05/23 20:55:27.587530 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_PREBUILT 
+2026/05/23 20:55:27.587532 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_SHARED_LIBRARY 
+2026/05/23 20:55:27.587533 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_HOST_STATIC_LIBRARY 
+2026/05/23 20:55:27.587534 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_JAVA_LIBRARY 
+2026/05/23 20:55:27.587536 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_MULTI_PREBUILT 
+2026/05/23 20:55:27.587537 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_NATIVE_TEST 
+2026/05/23 20:55:27.587538 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_NOTICE_FILE 
+2026/05/23 20:55:27.587539 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_PACKAGE 
+2026/05/23 20:55:27.587541 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_PHONY_PACKAGE 
+2026/05/23 20:55:27.587542 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_PREBUILT 
+2026/05/23 20:55:27.587544 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_RRO_PACKAGE 
+2026/05/23 20:55:27.587545 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_SHARED_LIBRARY 
+2026/05/23 20:55:27.587546 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_STATIC_JAVA_LIBRARY 
+2026/05/23 20:55:27.587547 build/soong/ui/build/dumpvars.go:123: BUILD_BROKEN_USES_BUILD_STATIC_LIBRARY 
+2026/05/23 20:55:27.587549 build/soong/ui/build/dumpvars.go:123: TARGET_PRODUCT omni_miro
+2026/05/23 20:55:27.587550 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_VARIANT eng
+2026/05/23 20:55:27.587551 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_APPS 
+2026/05/23 20:55:27.587553 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_UNBUNDLED 
+2026/05/23 20:55:27.587562 build/soong/ui/build/dumpvars.go:123: CC_WRAPPER 
+2026/05/23 20:55:27.587564 build/soong/ui/build/dumpvars.go:123: CXX_WRAPPER 
+2026/05/23 20:55:27.587565 build/soong/ui/build/dumpvars.go:123: RBE_WRAPPER 
+2026/05/23 20:55:27.587567 build/soong/ui/build/dumpvars.go:123: JAVAC_WRAPPER 
+2026/05/23 20:55:27.587568 build/soong/ui/build/dumpvars.go:123: R8_WRAPPER 
+2026/05/23 20:55:27.587569 build/soong/ui/build/dumpvars.go:123: D8_WRAPPER 
+2026/05/23 20:55:27.587571 build/soong/ui/build/dumpvars.go:123: CCACHE_COMPILERCHECK 
+2026/05/23 20:55:27.587572 build/soong/ui/build/dumpvars.go:123: CCACHE_SLOPPINESS 
+2026/05/23 20:55:27.587573 build/soong/ui/build/dumpvars.go:123: CCACHE_BASEDIR 
+2026/05/23 20:55:27.587575 build/soong/ui/build/dumpvars.go:123: CCACHE_CPP2 
+2026/05/23 20:55:27.587576 build/soong/ui/build/dumpvars.go:123: PLATFORM_VERSION_CODENAME REL
+2026/05/23 20:55:27.587578 build/soong/ui/build/dumpvars.go:123: PLATFORM_VERSION 16.1.0
+2026/05/23 20:55:27.587580 build/soong/ui/build/dumpvars.go:123: TARGET_PRODUCT omni_miro
+2026/05/23 20:55:27.587581 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_VARIANT eng
+2026/05/23 20:55:27.587582 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_TYPE release
+2026/05/23 20:55:27.587584 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_APPS 
+2026/05/23 20:55:27.587585 build/soong/ui/build/dumpvars.go:123: TARGET_BUILD_UNBUNDLED 
+2026/05/23 20:55:27.587586 build/soong/ui/build/dumpvars.go:123: TARGET_ARCH arm64
+2026/05/23 20:55:27.587588 build/soong/ui/build/dumpvars.go:123: TARGET_ARCH_VARIANT armv8-a
+2026/05/23 20:55:27.587589 build/soong/ui/build/dumpvars.go:123: TARGET_CPU_VARIANT generic
+2026/05/23 20:55:27.587590 build/soong/ui/build/dumpvars.go:123: TARGET_2ND_ARCH 
+2026/05/23 20:55:27.587591 build/soong/ui/build/dumpvars.go:123: TARGET_2ND_ARCH_VARIANT 
+2026/05/23 20:55:27.587593 build/soong/ui/build/dumpvars.go:123: TARGET_2ND_CPU_VARIANT 
+2026/05/23 20:55:27.587594 build/soong/ui/build/dumpvars.go:123: HOST_ARCH x86_64
+2026/05/23 20:55:27.587595 build/soong/ui/build/dumpvars.go:123: HOST_2ND_ARCH x86
+2026/05/23 20:55:27.587597 build/soong/ui/build/dumpvars.go:123: HOST_OS linux
+2026/05/23 20:55:27.587599 build/soong/ui/build/dumpvars.go:123: HOST_OS_EXTRA Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-Ubuntu-24.04.4-LTS
+2026/05/23 20:55:27.587600 build/soong/ui/build/dumpvars.go:123: HOST_CROSS_OS windows
+2026/05/23 20:55:27.587601 build/soong/ui/build/dumpvars.go:123: HOST_CROSS_ARCH x86
+2026/05/23 20:55:27.587603 build/soong/ui/build/dumpvars.go:123: HOST_CROSS_2ND_ARCH x86_64
+2026/05/23 20:55:27.587604 build/soong/ui/build/dumpvars.go:123: HOST_BUILD_TYPE release
+2026/05/23 20:55:27.587605 build/soong/ui/build/dumpvars.go:123: BUILD_ID SP2A.220405.004
+2026/05/23 20:55:27.587607 build/soong/ui/build/dumpvars.go:123: OUT_DIR /home/sato/fox_14.1/out
+2026/05/23 20:55:27.587608 build/soong/ui/build/dumpvars.go:123: AUX_OS_VARIANT_LIST 
+2026/05/23 20:55:27.587609 build/soong/ui/build/dumpvars.go:123: PRODUCT_SOONG_NAMESPACES 
+2026/05/23 20:55:27.587611 build/soong/ui/build/dumpvars.go:123: SOONG_SDK_SNAPSHOT_PREFER 
+2026/05/23 20:55:27.587612 build/soong/ui/build/dumpvars.go:123: SOONG_SDK_SNAPSHOT_VERSION 
+2026/05/23 20:55:28.026748 build/soong/ui/build/exec.go:64: "soong bootstrap" executing "prebuilts/build-tools/linux-x86/bin/nsjail" [-x prebuilts/build-tools/linux-x86/bin/ninja -H android-build --cwd /home/sato/fox_14.1 -t 0 -e --proc_rw -u nobody -g nogroup --rlimit_as soft --rlimit_core soft --rlimit_cpu soft --rlimit_fsize soft --rlimit_nofile soft -R / -B /tmp -B /home/sato/fox_14.1 -B /home/sato/fox_14.1/out --disable_clone_newcgroup -q -- -d keepdepfile -d stats -o usesphonyoutputs=yes -o preremoveoutputs=yes -w dupbuild=err -w outputdir=err -w missingoutfile=err -j 10 --frontend_file /home/sato/fox_14.1/out/.ninja_fifo -f /home/sato/fox_14.1/out/soong/.bootstrap/build.ninja]
+2026/05/23 20:56:30.762640 build/soong/ui/build/exec.go:74: "soong bootstrap" finished with exit code 0 (1m2.736s real, 5m54.7s user, 59.231s system, 5673MB maxrss)
+2026/05/23 20:56:30.763218 build/soong/ui/build/soong.go:335: soong_build metrics:
+2026/05/23 20:56:30.763226 build/soong/ui/build/soong.go:336:  modules: 32192
+2026/05/23 20:56:30.763228 build/soong/ui/build/soong.go:337:  variants: 54762
+2026/05/23 20:56:30.763230 build/soong/ui/build/soong.go:338:  max heap size: 5702 MB
+2026/05/23 20:56:30.763232 build/soong/ui/build/soong.go:339:  total allocation count: 184999812
+2026/05/23 20:56:30.763233 build/soong/ui/build/soong.go:340:  total allocation size: 17559 MB
+2026/05/23 20:56:30.763321 build/soong/ui/build/exec.go:64: "ckati" executing "prebuilts/build-tools/linux-x86/bin/nsjail" [-x prebuilts/build-tools/linux-x86/bin/ckati -H android-build --cwd /home/sato/fox_14.1 -t 0 -e --proc_rw -u nobody -g nogroup --rlimit_as soft --rlimit_core soft --rlimit_cpu soft --rlimit_fsize soft --rlimit_nofile soft -R / -B /tmp -B /home/sato/fox_14.1 -B /home/sato/fox_14.1/out --disable_clone_newcgroup -q -- --ninja --ninja_dir=/home/sato/fox_14.1/out --ninja_suffix=-omni_miro-cleanspec --no_ninja_prelude --use_ninja_phony_output --use_ninja_symlink_outputs --regen --ignore_optional_include=/home/sato/fox_14.1/out/%.P --detect_android_echo --color_warnings --gen_all_targets --use_find_emulator --werror_find_emulator --no_builtin_rules --werror_suffix_rules --werror_real_to_phony --top_level_phony --werror_phony_looks_real --werror_writable --kati_stats --werror_implicit_rules --werror_overriding_commands -f build/make/core/cleanbuild.mk SOONG_MAKEVARS_MK=/home/sato/fox_14.1/out/soong/make_vars-omni_miro.mk TARGET_DEVICE_DIR=device/xiaomi/miro]
+2026/05/23 20:56:31.081004 build/soong/ui/build/exec.go:74: "ckati" finished with exit code 0 (318ms real, 145ms user, 66ms system, 140MB maxrss)
+2026/05/23 20:56:31.081164 build/soong/ui/build/exec.go:64: "ckati" executing "prebuilts/build-tools/linux-x86/bin/nsjail" [-x prebuilts/build-tools/linux-x86/bin/ckati -H android-build --cwd /home/sato/fox_14.1 -t 0 -e --proc_rw -u nobody -g nogroup --rlimit_as soft --rlimit_core soft --rlimit_cpu soft --rlimit_fsize soft --rlimit_nofile soft -R / -B /tmp -B /home/sato/fox_14.1 -B /home/sato/fox_14.1/out --disable_clone_newcgroup -q -- --ninja --ninja_dir=/home/sato/fox_14.1/out --ninja_suffix=-omni_miro --no_ninja_prelude --use_ninja_phony_output --use_ninja_symlink_outputs --regen --ignore_optional_include=/home/sato/fox_14.1/out/%.P --detect_android_echo --color_warnings --gen_all_targets --use_find_emulator --werror_find_emulator --no_builtin_rules --werror_suffix_rules --werror_real_to_phony --top_level_phony --werror_phony_looks_real --werror_writable --kati_stats --writable /home/sato/fox_14.1/out/ --werror_implicit_rules -f build/make/core/main.mk --werror_overriding_commands SOONG_MAKEVARS_MK=/home/sato/fox_14.1/out/soong/make_vars-omni_miro.mk SOONG_ANDROID_MK=/home/sato/fox_14.1/out/soong/Android-omni_miro.mk TARGET_DEVICE_DIR=device/xiaomi/miro KATI_PACKAGE_MK_DIR=/home/sato/fox_14.1/out/target/product/miro/obj/CONFIG/kati_packaging]
+2026/05/23 20:56:41.260335 build/soong/ui/build/exec.go:74: "ckati" finished with exit code 1 (10.179s real, 8.871s user, 732ms system, 1083MB maxrss)
+2026/05/23 20:56:41.260365 build/soong/ui/build/exec.go:127: ckati failed with: exit status 1
+2026/05/23 20:56:41.261279 build/soong/ui/status/critical_path.go:111: critical path took 1m2s
+2026/05/23 20:56:41.261287 build/soong/ui/status/critical_path.go:114: elapsed time 1m13s
+2026/05/23 20:56:41.261290 build/soong/ui/status/critical_path.go:116: perfect parallelism ratio 84%
+2026/05/23 20:56:41.261292 build/soong/ui/status/critical_path.go:120: critical path:
+2026/05/23 20:56:41.261296 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/blueprint-parser/pkg/github.com/google/blueprint/parser.a
+2026/05/23 20:56:41.261301 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/blueprint-proptools/pkg/github.com/google/blueprint/proptools.a
+2026/05/23 20:56:41.261303 build/soong/ui/status/critical_path.go:125:     0:01 compile /home/sato/fox_14.1/out/soong/.bootstrap/blueprint/pkg/github.com/google/blueprint.a
+2026/05/23 20:56:41.261307 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/blueprint-bootstrap-bpdoc/pkg/github.com/google/blueprint/bootstrap/bpdoc.a
+2026/05/23 20:56:41.261309 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/blueprint-bootstrap/pkg/github.com/google/blueprint/bootstrap.a
+2026/05/23 20:56:41.261310 build/soong/ui/status/critical_path.go:125:     0:01 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong-android/pkg/android/soong/android.a
+2026/05/23 20:56:41.261312 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong-genrule/pkg/android/soong/genrule.a
+2026/05/23 20:56:41.261314 build/soong/ui/status/critical_path.go:125:     0:02 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong-cc/pkg/android/soong/cc.a
+2026/05/23 20:56:41.261315 build/soong/ui/status/critical_path.go:125:     0:03 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong-java/pkg/android/soong/java.a
+2026/05/23 20:56:41.261317 build/soong/ui/status/critical_path.go:125:     0:01 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong-apex/pkg/android/soong/apex.a
+2026/05/23 20:56:41.261321 build/soong/ui/status/critical_path.go:125:     0:01 compile /home/sato/fox_14.1/out/soong/.bootstrap/aidl-soong-rules/pkg/android/soong/aidl.a
+2026/05/23 20:56:41.261323 build/soong/ui/status/critical_path.go:125:     0:00 compile /home/sato/fox_14.1/out/soong/.bootstrap/soong_build/obj/soong_build.a
+2026/05/23 20:56:41.261325 build/soong/ui/status/critical_path.go:125:     0:01 link /home/sato/fox_14.1/out/soong/.bootstrap/soong_build/obj/a.out
+2026/05/23 20:56:41.261326 build/soong/ui/status/critical_path.go:125:     0:00 cp /home/sato/fox_14.1/out/soong/.bootstrap/bin/soong_build
+2026/05/23 20:56:41.261328 build/soong/ui/status/critical_path.go:125:     0:51 /home/sato/fox_14.1/out/soong/.bootstrap/bin/soong_build /home/sato/fox_14.1/out/soong/build.ninja

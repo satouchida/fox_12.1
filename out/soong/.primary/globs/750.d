@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/750: \
+ art/test/062-character-encodings/src \
+ art/test/1916-get-set-current-frame \
+ art/test/1917-get-stack-frame \
+ art/test/604-hot-static-interface/src \
+ art/test/684-select-condition \
+ bionic/apex \
+ bionic/libc/include/bits/fortify/string.h \
+ bootable/recovery/gui \
+ development/apps/PushApiTestAppTwo/src \
+ development/samples/BackupRestore/src \
+ development/samples/BackupRestore/src/com \
+ development/samples/BackupRestore/src/com/example \
+ development/samples/BackupRestore/src/com/example/android \
+ development/samples/BackupRestore/src/com/example/android/backuprestore \
+ external/lptools \
+ frameworks/av/drm/libdrmframework/plugins/forward-lock/internal-format/decoder \
+ frameworks/av/drm/libmediadrm/protos \
+ frameworks/av/media/libeffects/hapticgenerator \
+ frameworks/base/apex/blobstore/service \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/java_only \
+ frameworks/base/lowpan/tests \
+ frameworks/base/services/tests/servicestests/test-apps/SimpleServiceTestApp \
+ frameworks/base/tests/Compatibility \
+ hardware/interfaces/boot/1.1 \
+ prebuilts/sdk/12 \
+ system/core/fs_mgr \
+ system/core/libprocessgroup/profiles \
+ system/netd/tests \
+ test/vts-testcase/hal \
+ test/vts-testcase/hal/usb/gadget/V1_1/host/src

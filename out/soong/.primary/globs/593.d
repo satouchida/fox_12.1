@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/593: \
+ art/libartpalette/include \
+ art/libartpalette/include/palette \
+ art/test/165-lock-owner-proxy \
+ development/samples/HelloActivity/tests \
+ development/samples/MultiClientInputMethod/res \
+ external/e2fsprogs/misc \
+ external/fsverity-utils/lib \
+ external/grpc-grpc/test/core/util \
+ external/nos/host/generic/nugget/proto \
+ frameworks/av/drm/libmediadrm \
+ frameworks/av/media/libstagefright \
+ frameworks/base/packages/EncryptedLocalTransport \
+ frameworks/base/packages/SettingsLib \
+ frameworks/base/packages/SystemUI/plugin_core \
+ frameworks/base/services/accessibility \
+ frameworks/base/services/profcollect \
+ frameworks/native/libs/arect \
+ frameworks/native/opengl/tests/gl2_yuvtex \
+ frameworks/native/vulkan/vkjson \
+ hardware/interfaces/bluetooth/audio/2.0 \
+ hardware/interfaces/camera/device/3.2 \
+ hardware/interfaces/vibrator/1.3 \
+ hardware/interfaces/wifi/1.1/vts/functional \
+ packages/modules/Connectivity/tests/cts/hostside/app2 \
+ system/extras/memory_replay/AndroidTest.xml \
+ system/libbase \
+ system/tools/hidl/hidl2aidl

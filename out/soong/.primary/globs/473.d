@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/473: \
+ art/libdexfile \
+ bionic/libc/include/android/legacy_fenv_inlines_arm.h \
+ bionic/libc/kernel/uapi/linux/dvb/version.h \
+ bionic/libc/kernel/uapi/linux/sched.h \
+ development/samples/AndroidBeamDemo \
+ development/samples/HelloEffects/res \
+ development/samples/HelloEffects/res/drawable \
+ development/samples/HelloEffects/res/drawable-hdpi \
+ development/samples/HelloEffects/res/drawable-ldpi \
+ development/samples/HelloEffects/res/drawable-mdpi \
+ development/samples/HelloEffects/res/drawable-xhdpi \
+ development/samples/HelloEffects/res/layout \
+ development/samples/HelloEffects/res/menu \
+ development/samples/HelloEffects/res/values \
+ external/elfutils \
+ external/grpc-grpc-java/netty/shaded/src \
+ external/icu/icu4c/source/i18n/collationsettings.h \
+ external/icu/icu4c/source/i18n/nfrlist.h \
+ external/icu/icu4c/source/tools/ctestfw \
+ frameworks/av/apex/com.android.media.avbpubkey \
+ frameworks/av/media/libstagefright/colorconversion \
+ frameworks/base/libs/usb/tests/AccessoryChat/res \
+ frameworks/base/libs/usb/tests/AccessoryChat/res/layout \
+ frameworks/base/libs/usb/tests/AccessoryChat/res/xml \
+ frameworks/native/libs/vr/libbufferhubqueue/tests \
+ frameworks/native/opengl \
+ hardware/interfaces/dumpstate/1.0/vts/functional \
+ hardware/libhardware/tests/input/evdev \
+ kernel \
+ packages/modules/StatsD/apex/tests/libstatspull \
+ system/sepolicy/vendor/hal_confirmationui_default.te

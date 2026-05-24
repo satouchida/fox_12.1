@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/77: \
+ art/libdexfile/dex/dex_file_verifier.h \
+ art/test/001-HelloWorld \
+ art/test/035-enum \
+ art/test/109-suspend-check \
+ art/test/110-field-access \
+ art/test/149-suspend-all-stress/src \
+ art/test/1941-dispose-stress/src \
+ art/test/447-checker-inliner3/src \
+ art/test/568-checker-onebit \
+ art/test/920-objects/src \
+ bionic/libc/include/bits/posix_limits.h \
+ external/apache-xml \
+ frameworks/av/media/libheif \
+ frameworks/base/packages/WallpaperCropper \
+ frameworks/base/services/appprediction \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests \
+ frameworks/base/tests/BatteryStatsPerfTest \
+ frameworks/base/tests/NativeProcessesMemoryTest/src \
+ frameworks/base/tests/NativeProcessesMemoryTest/src/com \
+ frameworks/base/tests/NativeProcessesMemoryTest/src/com/android \
+ frameworks/base/tests/NativeProcessesMemoryTest/src/com/android/tests \
+ frameworks/base/tests/NativeProcessesMemoryTest/src/com/android/tests/nativeprocesses \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/vts \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl \
+ frameworks/native/libs/input/tests \
+ hardware/interfaces/biometrics/fingerprint/2.2/default \
+ hardware/interfaces/tetheroffload/control/1.0 \
+ packages/modules/Connectivity/tests/cts/net \
+ system/apex/tools \
+ system/core/fastboot \
+ system/core/gatekeeperd/include \
+ system/core/init/sysprop \
+ system/extras/ioshark \
+ system/extras/profcollectd/libprofcollectd/bindings/libflags \
+ system/sepolicy/private/recovery_persist.te \
+ system/tools/hidl/test/hidl_test

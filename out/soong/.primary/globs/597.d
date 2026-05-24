@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/597: \
+ art/test/036-finalizer \
+ art/test/037-inherit/src \
+ art/test/163-app-image-methods \
+ art/test/1908-suspend-native-resume-self \
+ art/test/1969-force-early-return-void \
+ art/test/406-fields \
+ art/test/413-regalloc-regression \
+ art/test/493-checker-inline-invoke-interface \
+ build/soong/finder/fs/LICENSE \
+ development/samples/SpellChecker/HelloSpellChecker/src \
+ external/rust/crates/rand \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/main/cpp \
+ hardware/interfaces/wifi/1.4 \
+ libcore/luni/src/test/filesystems/resources \
+ packages/modules/Connectivity/tests/deflake \
+ packages/modules/Wifi/service/java \
+ packages/modules/Wifi/service/java/com \
+ packages/modules/Wifi/service/java/com/android \
+ packages/modules/Wifi/service/java/com/android/server \
+ packages/modules/Wifi/service/java/com/android/server/wifi \
+ packages/modules/Wifi/service/java/com/android/server/wifi/aware \
+ packages/modules/Wifi/service/java/com/android/server/wifi/coex \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2 \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2/anqp \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2/anqp/eap \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2/omadm \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2/soap \
+ packages/modules/Wifi/service/java/com/android/server/wifi/hotspot2/soap/command \
+ packages/modules/Wifi/service/java/com/android/server/wifi/p2p \
+ packages/modules/Wifi/service/java/com/android/server/wifi/rtt \
+ packages/modules/Wifi/service/java/com/android/server/wifi/scanner \
+ packages/modules/Wifi/service/java/com/android/server/wifi/util \
+ system/core/bootstat \
+ system/core/healthd/testdata \
+ system/sepolicy/private/fsck_untrusted.te \
+ system/sepolicy/vendor/hal_ir_default.te

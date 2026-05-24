@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/430: \
+ art/dexlayout \
+ art/test/1912-get-set-local-primitive/src \
+ art/test/638-checker-inline-cache-intrinsic \
+ bionic/libc/include/ucontext.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/sgx.h \
+ bionic/libc/kernel/uapi/linux/vfio_zdev.h \
+ external/llvm/lib/TableGen \
+ frameworks/base/packages/overlays/FontNotoSerifSourceOverlay \
+ frameworks/base/services/contentcapture/java \
+ frameworks/base/services/contentcapture/java/com \
+ frameworks/base/services/contentcapture/java/com/android \
+ frameworks/base/services/contentcapture/java/com/android/server \
+ frameworks/base/services/contentcapture/java/com/android/server/contentcapture \
+ frameworks/base/services/smartspace \
+ frameworks/base/tests/AccessoryDisplay/source \
+ frameworks/base/tests/FeatureSplit/feature1/src \
+ frameworks/base/tools/preload \
+ frameworks/native/libs/renderengine \
+ frameworks/native/opengl/tests/testPauseResume \
+ frameworks/native/opengl/tests/testPauseResume/res \
+ frameworks/native/opengl/tests/testPauseResume/res/values \
+ frameworks/native/opengl/tests/testPauseResume/src \
+ frameworks/native/opengl/tests/testPauseResume/src/com \
+ frameworks/native/opengl/tests/testPauseResume/src/com/android \
+ frameworks/native/opengl/tests/testPauseResume/src/com/android/test \
+ hardware/interfaces/health/2.1 \
+ hardware/interfaces/power/stats/1.0/vts/functional \
+ hardware/interfaces/radio/1.6 \
+ system/tools/hidl \
+ tools/metalava/stub-annotations/src/main/java \
+ tools/metalava/stub-annotations/src/main/java/android \
+ tools/metalava/stub-annotations/src/main/java/android/annotation \
+ tools/metalava/stub-annotations/src/main/java/androidx \
+ tools/metalava/stub-annotations/src/main/java/androidx/annotation

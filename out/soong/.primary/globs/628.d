@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/628: \
+ art/test/040-miranda/src \
+ art/test/450-checker-types \
+ art/test/477-checker-bound-type \
+ art/test/821-many-args \
+ bionic/libc/kernel/uapi/asm-x86/asm/auxvec.h \
+ build/make/tools/signapk \
+ external/icu/icu4c/source/common/uniquecharstr.h \
+ external/icu/icu4c/source/i18n/numparse_utils.h \
+ external/icu/icu4c/source/i18n/rbt_pars.h \
+ frameworks/base/core/tests/overlaytests/device \
+ frameworks/base/media/tests/ScoAudioTest/res \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets/src \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets/src/com \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets/src/com/android \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets/src/com/android/settingslib/widget \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference \
+ frameworks/native/opengl/tests/textures \
+ hardware/interfaces/keymaster/4.0/vts/functional/AndroidTest.xml \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current/android \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current/android/hardware \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current/android/hardware/keymaster \
+ hardware/interfaces/radio/config/1.2/vts/functional \
+ packages/modules/adb/pairing_connection \
+ prebuilts/misc/common/android-support-test \
+ prebuilts/misc/common/tradefed \
+ prebuilts/misc/common/ub-uiautomator \
+ prebuilts/sdk/30 \
+ prebuilts/sdk/7 \
+ system/sepolicy/private/isolated_app.te \
+ system/sepolicy/reqd_mask \
+ system/tools/hidl/hidl2aidl/test/1.1

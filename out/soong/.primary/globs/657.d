@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/657: \
+ art/build \
+ art/test/1926-missed-frame-pop \
+ art/test/1930-monitor-info \
+ art/test/616-cha-regression-proxy-method \
+ art/test/638-checker-inline-cache-intrinsic/src \
+ bionic/libc/include/netinet/udp.h \
+ external/icu/libandroidicuinit/include \
+ external/icu/libandroidicuinit/include/androidicuinit \
+ external/llvm/lib/Target/ARM/InstPrinter \
+ external/strace \
+ frameworks/av/media/libstagefright/codecs/g711/dec \
+ frameworks/av/services/audiopolicy/service \
+ frameworks/base/apct-tests/perftests/contentcapture/src \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsDiffKey/src \
+ frameworks/base/libs/input/tests \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationNarrowOverlay/res \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationWideOverlay \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget \
+ frameworks/base/tests/HugeBackup \
+ frameworks/base/tests/SoundTriggerTestApp \
+ frameworks/base/tests/UsbHostExternalManagmentTest/AoapTestDevice \
+ frameworks/base/tools/processors/intdef_mappings/src \
+ frameworks/base/tools/processors/intdef_mappings/src/android \
+ frameworks/base/tools/processors/intdef_mappings/src/android/processor \
+ frameworks/native/opengl/libs \
+ system/apex/apexer

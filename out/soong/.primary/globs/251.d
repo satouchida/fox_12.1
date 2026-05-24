@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/251: \
+ art/oatdump \
+ art/test/116-nodex2oat \
+ art/test/411-checker-hdiv-hrem-pow2 \
+ art/test/564-checker-inline-loop/src \
+ art/test/650-checker-inline-access-thunks/src \
+ bionic/tests \
+ external/e2fsprogs/lib/e2p \
+ external/icu/icu4c/source/i18n/double-conversion-double-to-string.h \
+ external/icu/icu4c/source/i18n/unicode/tmutamt.h \
+ external/icu/libandroidicu/include/uconfig_local.h \
+ external/libcxx \
+ external/rust/crates/unicode-xid \
+ frameworks/av/media/codecs/amrwb/dec/fuzzer \
+ frameworks/base/tests/FeatureSplit/base \
+ hardware/interfaces/input/classifier/1.0/default \
+ hardware/interfaces/tests/extension/vibrator/aidl/default \
+ hardware/interfaces/tetheroffload/control/1.1 \
+ libcore/api/system-removed.txt \
+ libcore/luni \
+ packages/modules/Permission/PermissionController/tests/mocking \
+ prebuilts/sdk/15 \
+ system/security/keystore2/aidl/android/security/maintenance \
+ system/sepolicy/private/mediadrmserver.te \
+ system/sepolicy/reqd_mask/roles \
+ test/vts/drivers/libdrivercomm

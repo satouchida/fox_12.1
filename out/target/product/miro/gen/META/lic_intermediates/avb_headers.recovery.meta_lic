@@ -1,0 +1,9 @@
+license_package_name: "external_avb_license"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_kind: "SPDX-license-identifier-BSD"
+license_kind: "SPDX-license-identifier-MIT"
+license_condition: "notice"
+license_text: "external/avb/LICENSE"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/avb_headers.recovery_intermediates/avb_headers.recovery.a"
+effective_condition: "notice"

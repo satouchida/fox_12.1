@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/8: \
+ art/libnativebridge \
+ art/test/096-array-copy-concurrent-gc \
+ art/test/1914-get-local-instance \
+ art/test/444-checker-nce/src \
+ art/test/615-checker-arm64-store-zero \
+ art/test/680-sink-regression \
+ art/test/930-hello-retransform \
+ bionic/libc/kernel/uapi/linux/psample.h \
+ dalvik/dx/src \
+ development/samples/Wiktionary \
+ external/dtc \
+ external/icu/icu4c/source/common/unicode/udisplaycontext.h \
+ external \
+ external/modp_b64 \
+ frameworks/base/core/tests/GameManagerTests/src \
+ frameworks/base/core/tests/GameManagerTests/src/android \
+ frameworks/base/core/tests/GameManagerTests/src/android/app \
+ frameworks/base/core/tests/coretests/BstatsTestApp \
+ frameworks/base/core/tests/coretests/apks/install_jni_lib_open_from_apk \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlay/res \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlay/res/values \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlay/res/values-land \
+ frameworks/base/services/tests/rescueparty \
+ frameworks/native/services/powermanager \
+ frameworks/native/services/vr/hardware_composer \
+ hardware/interfaces/gnss/1.1 \
+ hardware/interfaces/media/1.0 \
+ hardware/interfaces/media/omx/1.0/vts/functional/video \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/current \
+ packages/modules/Connectivity/tests/cts/hostside \
+ prebuilts/misc/common/robolectric/4.3.1 \
+ system/sepolicy/public/inputflinger.te

@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/461: \
+ art/build/apex/com.android.art.avbpubkey \
+ art/libartbase/base/bit_utils_iterator.h \
+ art/libartbase/base/hex_dump.h \
+ art/test/029-assert/src \
+ art/test/063-process-manager \
+ art/test/123-compiler-regressions-mt \
+ art/test/564-checker-bitcount/src \
+ art/test/821-madvise-willneed \
+ art/test/916-obsolete-jit/src \
+ art/test/916-obsolete-jit/src/art \
+ bionic/libc/kernel/uapi/linux/rose.h \
+ development/apps/CustomLocale \
+ development/samples/Vault \
+ frameworks/base/media/mca/samples/CameraEffectsRecordingSample \
+ frameworks/base/media/tests/MediaRouter \
+ frameworks/base/packages/BackupEncryption \
+ frameworks/base/tests/ApkVerityTest/block_device_writer \
+ frameworks/base/tests/SharedLibrary/client \
+ hardware/interfaces/broadcastradio/common/tests \
+ hardware/interfaces/fastboot/1.0/default \
+ hardware/interfaces/power/aidl/default \
+ hardware/interfaces/sensors/2.1/default \
+ packages/modules/Connectivity/framework/api/removed.txt \
+ prebuilts \
+ prebuilts/sdk/current/extras/material-design \
+ system/extras/tests/schedtest \
+ system/sepolicy/vendor/hal_bootctl_default.te \
+ system/timezone/testing/data/test3/output_data

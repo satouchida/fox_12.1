@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/958: \
+ art/compiler \
+ art/test/2027-TwiceTheSameMemoryCouple \
+ art/test/408-move-bug/src \
+ bionic/libc/include/stdint.h \
+ bionic/libc/kernel/uapi/linux/membarrier.h \
+ build/make/target/product/sysconfig \
+ external/icu/icu4c/source/i18n/unicode/compactdecimalformat.h \
+ frameworks/av/media/codec2/components/mpeg2 \
+ frameworks/av/media/libmediatranscoding/transcoder/benchmark \
+ frameworks/base/apex/appsearch/framework/java \
+ frameworks/base/apex/appsearch/framework/java/android \
+ frameworks/base/apex/appsearch/framework/java/android/app \
+ frameworks/base/apex/appsearch/framework/java/android/app/appsearch \
+ frameworks/base/apex/appsearch/framework/java/android/app/appsearch/aidl \
+ frameworks/base/apex/appsearch/framework/java/external \
+ frameworks/base/apex/appsearch/framework/java/external/android \
+ frameworks/base/apex/appsearch/framework/java/external/android/app \
+ frameworks/base/apex/appsearch/framework/java/external/android/app/appsearch \
+ frameworks/base/apex/appsearch/framework/java/external/android/app/appsearch/exceptions \
+ frameworks/base/apex/appsearch/framework/java/external/android/app/appsearch/util \
+ frameworks/base/libs/hwui \
+ frameworks/base/services/tests/servicestests/test-apps/StubApp \
+ frameworks/native/libs/binder/ndk/tests \
+ frameworks/native/libs/vr/libvrsensor \
+ hardware/interfaces/automotive/evs/1.1/default \
+ hardware/interfaces/broadcastradio/1.0/default \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesTwoAdditionalPermissions \
+ prebuilts/sdk/24 \
+ system/sepolicy/reqd_mask

@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/539: \
+ art/libdexfile/dex/compact_dex_utils.h \
+ art/test/083-compiler-regressions/src \
+ art/test/150-loadlibrary \
+ art/test/513-array-deopt \
+ art/test/616-cha-native/src \
+ art/test/918-fields \
+ bionic/libc/kernel/uapi/asm-generic/ucontext.h \
+ development/samples/FixedGridLayout \
+ development/samples/training/NsdChat \
+ external/fsverity-utils \
+ external/icu/icu4c/source/common/unicode/uiter.h \
+ frameworks/av/drm/mediadrm/plugins/clearkey/default \
+ frameworks/av/drm/mediadrm/plugins/clearkey/default/tests \
+ frameworks/av/media/codecs/mp3dec \
+ frameworks/av/services/camera/libcameraservice/libcameraservice_fuzzer \
+ frameworks/av/services/mediaresourcemanager/fuzzer \
+ frameworks/base/services/tests/servicestests/test-apps/ConnTestApp \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest \
+ frameworks/native/libs/attestation \
+ frameworks/native/libs/attestation/tests \
+ frameworks/native/libs/permission \
+ frameworks/native/opengl/tests/lighting1709 \
+ hardware/interfaces/graphics/bufferqueue/2.0 \
+ hardware/interfaces/graphics/mapper/2.0/utils/passthrough \
+ hardware/interfaces/weaver/aidl/vts \
+ prebuilts/misc/common/jsr305 \
+ system/extras/verity \
+ system/hardware/interfaces/net/netd/1.0/vts/functional \
+ tools/platform-compat/java/android/compat/testing/app \
+ tools/platform-compat/javatest/android/processor/compat/unsupportedappusage \
+ vendor/qcom/opensource/interfaces/wifi/hostapd/1.1

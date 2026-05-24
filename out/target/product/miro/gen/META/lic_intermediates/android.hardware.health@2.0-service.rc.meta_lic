@@ -1,0 +1,7 @@
+license_package_name: "android.hardware.health@2.0-service.rc"
+license_kind: "legacy_by_exception_only"
+license_condition: "by_exception_only"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/EXECUTABLES/android.hardware.health@2.0-service.rc_intermediates/android.hardware.health@2.0-service.rc"
+target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/etc/init/android.hardware.health@2.0-service.rc"
+effective_condition: "by_exception_only"

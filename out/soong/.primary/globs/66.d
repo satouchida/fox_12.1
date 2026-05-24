@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/66: \
+ art/test/051-thread \
+ art/test/1931-monitor-events \
+ art/test/427-bounds/src \
+ art/test/479-regression-implicit-null-check \
+ art/test/922-properties/src \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_HL.h \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_mirred.h \
+ development/samples/TtsEngine \
+ frameworks/base/core/tests/systemproperties/src \
+ frameworks/base/core/tests/systemproperties/src/android \
+ frameworks/base/core/tests/systemproperties/src/android/os \
+ frameworks/base/media/tests/AudioPolicyTest \
+ frameworks/base/packages/BackupEncryption/test/robolectric-integration \
+ frameworks/base/services/translation \
+ frameworks/base/startop/iorap/functional_tests \
+ frameworks/base/tests/Internal \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl \
+ hardware/interfaces \
+ hardware/interfaces/biometrics/fingerprint/aidl/vts \
+ packages/modules/Connectivity/tests/cts/net \
+ system/apex/tools \
+ system/core/fs_mgr/libfs_avb \
+ system/extras/sound \
+ vendor/qcom/opensource/interfaces/display/mapper/4.0

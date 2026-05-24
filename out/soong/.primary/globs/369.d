@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/369: \
+ art/test/033-class-init-deadlock \
+ art/test/079-phantom/src \
+ art/test/1968-force-early-return \
+ art/test/508-referrer-method \
+ art/test/532-checker-nonnull-arrayset \
+ art/test/605-new-string-from-bytes \
+ bionic/libc/include/string.h \
+ dalvik/NOTICE \
+ frameworks/base/tests/LegacyAssistant/src \
+ frameworks/native/libs/math/include \
+ frameworks/native/libs/vr/libbufferhub \
+ frameworks/native/libs/vr/libbufferhubqueue \
+ hardware/interfaces/biometrics/face/aidl/default \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/.hash \
+ hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/current \
+ hardware/interfaces/thermal/2.0 \
+ hardware/interfaces/weaver/1.0 \
+ hardware/libhardware_legacy \
+ hardware/qcom-caf/bootctrl/1.1/impl \
+ prebuilts/sdk/28/public/api \
+ system/core/watchdogd \
+ system/timezone/apex/tests \
+ system/tools/hidl/test/vendor/android/1.0

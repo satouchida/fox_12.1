@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/728: \
+ art/dt_fd_forward \
+ art/test/577-checker-fp2int/src \
+ art/test/622-checker-bce-regressions \
+ development/samples/BasicGLSurfaceView/res \
+ development/samples/BasicGLSurfaceView/res/raw \
+ development/samples/BasicGLSurfaceView/res/values \
+ external/googletest/googletest/include/gtest/gtest-spi.h \
+ external/libchrome/third_party/ply \
+ external/rust/crates/env_logger \
+ frameworks/av/media/libeffects/lvm/wrapper/Reverb \
+ frameworks/base/apct-tests/perftests/blobstore/AndroidTest.xml \
+ frameworks/base/apex/media/framework/api \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocPermsFLTestApp \
+ frameworks/base/core/tests/mockingcoretests/src \
+ frameworks/base/core/tests/mockingcoretests/src/android \
+ frameworks/base/core/tests/mockingcoretests/src/android/app \
+ frameworks/base/core/tests/mockingcoretests/src/android/app/activity \
+ frameworks/base/core/tests/mockingcoretests/src/android/util \
+ frameworks/base/core/tests/mockingcoretests/src/android/view \
+ frameworks/base/core/tests/mockingcoretests/src/android/window \
+ frameworks/base/libs/androidfw/fuzz/cursorwindow_fuzzer/corpus \
+ frameworks/base/libs/androidfw/fuzz/resourcefile_fuzzer/corpus \
+ frameworks/base/media/mca/tests/src \
+ frameworks/base/packages/SettingsLib/ProgressBar \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl \
+ hardware/interfaces/contexthub/1.1/vts/functional \
+ hardware/interfaces/gnss/aidl/aidl_api/android.hardware.gnss/current \
+ hardware/interfaces/graphics/mapper/2.0/utils/vts \
+ hardware/interfaces/sensors/1.0 \
+ hardware/libhardware/modules/thermal \
+ libcore/ojluni/NOTICE \
+ prebuilts/sdk/29 \
+ system/core/healthd/api/charger_sysprop-latest.txt

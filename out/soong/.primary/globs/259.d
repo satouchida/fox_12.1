@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/259: \
+ art/test/095-switch-MAX_INT/src \
+ art/test/537-checker-jump-over-jump/src \
+ bionic/libc/kernel/uapi/linux/hdlc.h \
+ bionic/libc/kernel/uapi/linux/romfs_fs.h \
+ bionic/libc/kernel/uapi/sound/asoc.h \
+ development/gsi/gsi_util/gsi_util/commands/common \
+ external/icu/android_icu4j/api/legacy_platform/current.txt \
+ external/icu/icu4c/source/common \
+ external/icu/icu4c/source/common/unicode \
+ external/magisk-prebuilt/utils \
+ external/zlib \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/core/tests/coretests/apks/install_uses_feature \
+ frameworks/base/core/tests/coretests/apks/install_uses_feature/res \
+ frameworks/base/core/tests/coretests/apks/install_uses_feature/res/values \
+ frameworks/base/tests/UsbManagerTests/lib \
+ frameworks/native/libs/nativebase/NOTICE \
+ frameworks/native/opengl/tests/gralloc \
+ hardware/interfaces/wifi/1.5 \
+ kernel/configs/r/android-4.14 \
+ prebuilts/vndk/v28 \
+ system/sepolicy/vendor/hal_bluetooth_btlinux.te \
+ vendor/qcom/opensource/interfaces/display/config/1.5

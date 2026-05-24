@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/918: \
+ art/imgdiag \
+ art/test/521-regression-integer-field-set/src \
+ art/test/660-clinit \
+ art/test/ErroneousB \
+ bionic/benchmarks/linker_relocation/gen \
+ bionic/libc/kernel/uapi/drm/vc4_drm.h \
+ bionic/libc/kernel/uapi/linux/auxvec.h \
+ bionic/libc/platform/bionic/tls_defines.h \
+ external/googletest/googletest/include/gtest/internal/gtest-port-arch.h \
+ external/icu/icu4c/source/i18n/scriptset.h \
+ external/icu/icu4c/source/i18n/sharedcalendar.h \
+ external/icu/libandroidicu/include/unicode/utrace.h \
+ external/libpng/arm \
+ external/rust/crates/hashbrown \
+ frameworks/base/core/tests/devicestatetests \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayTwo \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/Overlay \
+ frameworks/base/packages/CtsShim \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayWideBack \
+ frameworks/base/tests/AccessoryDisplay/common/src \
+ frameworks/base/tests/AccessoryDisplay/common/src/com \
+ frameworks/base/tests/AccessoryDisplay/common/src/com/android \
+ frameworks/base/tests/AccessoryDisplay/common/src/com/android/accessorydisplay \
+ frameworks/base/tests/AccessoryDisplay/common/src/com/android/accessorydisplay/common \
+ frameworks/base/tests/TransformTest \
+ frameworks/native/libs/vr/libbroadcastring \
+ frameworks/native/services/inputflinger/sysprop \
+ packages/modules/DnsResolver/tests/testdata \
+ prebuilts/sdk/1 \
+ prebuilts/sdk/current/androidx-legacy \
+ system/core/llkd/tests \
+ system/sepolicy/private/statsd.te \
+ system/sepolicy/public/traced.te

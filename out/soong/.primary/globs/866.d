@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/866: \
+ art/test/1962-multi-thread-events/src \
+ art/test/1962-multi-thread-events/src/art \
+ art/test/441-checker-inliner \
+ art/test/900-hello-plugin \
+ art/test/925-threadgroups/src \
+ art/test/925-threadgroups/src/art \
+ art/test/983-source-transform-verify \
+ bionic/libc/include/sys/auxv.h \
+ bionic/libc/kernel/uapi/linux/module.h \
+ bionic/libc/kernel/uapi/linux/wireless.h \
+ external/icu/icu4c/source/i18n/tridpars.h \
+ external/magisk-prebuilt/include \
+ frameworks/av/media/libstagefright/xmlparser/test/AndroidTest.xml \
+ frameworks/base/core/tests/coretests/apks/install_loc_unspecified \
+ frameworks/base/services/core \
+ frameworks/base/services/tests/inprocesstests \
+ frameworks/base/tests/OneMedia/res \
+ frameworks/base/tests/PlatformCompatGating \
+ frameworks/opt/net/ims/tests/res \
+ frameworks/opt/net/ims/tests/res/values \
+ hardware/interfaces/input/classifier/1.0 \
+ hardware/interfaces/usb/1.1/vts/functional \
+ prebuilts/misc/common/perflib \
+ prebuilts/sdk/current/extras/constraint-layout-x \
+ sdk/eventanalyzer \
+ vendor/qcom/opensource/interfaces/camera/postproc/1.0 \
+ vendor/qcom/opensource/interfaces/perf/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.3

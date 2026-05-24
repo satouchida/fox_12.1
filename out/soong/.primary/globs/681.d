@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/681: \
+ art/test/004-UnsafeTest \
+ art/test/049-show-object \
+ art/test/2029-contended-monitors/src \
+ art/test/2036-jni-filechannel \
+ art/test/578-bce-visit \
+ art/test/813-fp-args \
+ bionic/libc/kernel/uapi/linux/fs.h \
+ bionic/libc/kernel/uapi/linux/mempolicy.h \
+ development/tools/apkcheck \
+ external/grpc-grpc-java/core \
+ external/icu/icu4c/source/common/norm2_nfc_data.h \
+ external/libbrillo \
+ external/minijail/NOTICE \
+ frameworks/base/cmds/incident_helper/src \
+ frameworks/base/media/tests/EffectsTest \
+ frameworks/base/test-base \
+ frameworks/base/tests/ActivityManagerPerfTests/tests \
+ frameworks/hardware/interfaces/stats/1.0 \
+ hardware/interfaces/automotive/can/1.0/default/libc++fs \
+ hardware/interfaces/graphics/allocator/2.0/default \
+ libnativehelper/include/nativehelper/ScopedLocalRef.h \
+ packages/modules/Connectivity/tests/cts/net/native \
+ packages/modules/common/java/com/android/modules/annotation \
+ prebuilts \
+ prebuilts/sdk/1/public \
+ prebuilts/sdk/22/system \
+ system/tools/aidl/metadata \
+ tools/platform-compat/java/android/compat/testing/app

@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/634: \
+ art/test/128-reg-spill-on-implicit-nullcheck/src \
+ art/test/159-app-image-fields/src \
+ art/test/534-checker-bce-deoptimization \
+ art/test/983-source-transform-verify \
+ bionic/libc/kernel/uapi/scsi/scsi_bsg_ufs.h \
+ bionic/libc/platform \
+ bionic/libc/platform/bionic \
+ build/make/target/product/security \
+ external/zlib/trees.h \
+ frameworks/base/cmds/pm \
+ frameworks/base/cmds/requestsync \
+ frameworks/base/core/java/android/service/wallpaper \
+ frameworks/base/media/lib/remotedisplay/api/test-current.txt \
+ frameworks/base/services/core \
+ frameworks/base/services/tests/inprocesstests \
+ frameworks/base/tests/SmokeTest/tests \
+ frameworks/base/tests/SmokeTest/tests \
+ frameworks/hardware/interfaces/current.txt \
+ frameworks/native/cmds/rawbu \
+ frameworks/native/services/sensorservice \
+ hardware/interfaces/automotive/audiocontrol/aidl/default \
+ hardware/interfaces/gnss/1.0/vts/functional \
+ hardware/interfaces/graphics/bufferqueue/1.0 \
+ hardware/interfaces/input/classifier/1.0 \
+ hardware/interfaces/secure_element/1.0/vts/functional \
+ hardware/interfaces/tests/extension/vibrator/aidl \
+ hardware/interfaces/tv/cec/1.1 \
+ packages/modules/Connectivity/tests/unit \
+ prebuilts/rust \
+ system/core/fs_mgr/tools

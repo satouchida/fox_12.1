@@ -1,0 +1,13 @@
+commands: <
+  copy_before: <
+    from: "build/make/tools/fs_config/fs_config_generator.py"
+    to: "tools/src/build/make/tools/fs_config/fs_config_generator.py"
+  >
+  command: "__SBOX_SANDBOX_DIR__/tools/src/build/make/tools/fs_config/fs_config_generator.py passwd --partition=product --aid-header=system/core/libcutils/include/private/android_filesystem_config.h /home/sato/fox_14.1/out/soong/.intermediates/build/make/tools/fs_config/target_fs_config_gen/gen/empty >__SBOX_SANDBOX_DIR__/out/passwd"
+  copy_after: <
+    from: "out/passwd"
+    to: "/home/sato/fox_14.1/out/soong/.intermediates/build/make/tools/fs_config/passwd_gen_product/gen/passwd"
+  >
+  input_hash: "73e880cb3caa98fbad02020d5e4ab7e71a30b51b94bc6270f005a2a873dfc393"
+>
+

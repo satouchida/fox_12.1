@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/133: \
+ art/runtime \
+ art/test/150-loadlibrary \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_mpls.h \
+ bionic/libc/platform/bionic/macros.h \
+ development/samples/BluetoothChat/res \
+ development/samples/BluetoothChat/res/drawable \
+ development/samples/BluetoothChat/res/drawable-hdpi \
+ development/samples/BluetoothChat/res/layout \
+ development/samples/BluetoothChat/res/menu \
+ development/samples/BluetoothChat/res/values \
+ external/grpc-grpc-java/context \
+ external/icu/icu4c/source/i18n/collationfcd.h \
+ external/llvm/lib/Linker \
+ frameworks/av/drm/mediadrm/plugins/clearkey/default/tests \
+ frameworks/av/media/codecs/mp3dec/NOTICE \
+ frameworks/base/core/tests/uwbtests/src \
+ frameworks/base/core/tests/uwbtests/src/android \
+ frameworks/base/core/tests/uwbtests/src/android/uwb \
+ frameworks/base/nfc-extras/tests \
+ frameworks/base/sax/tests/saxtests \
+ frameworks/native/libs/attestation/tests \
+ frameworks/native/opengl/tests/lighting1709 \
+ frameworks/native/services/utils \
+ hardware/interfaces/audio/effect/6.0 \
+ packages/modules/DnsResolver/tests/dns_metrics_listener \
+ packages/providers/MediaProvider/tests/client \
+ prebuilts/sdk/31/system \
+ prebuilts/sdk/6 \
+ system/extras/verity/NOTICE \
+ system/hardware/interfaces/net/netd/1.0/vts/functional \
+ tools/platform-compat/javatest/android/processor/compat/unsupportedappusage

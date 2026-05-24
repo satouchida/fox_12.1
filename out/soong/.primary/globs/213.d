@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/213: \
+ art/test/025-access-controller \
+ art/test/095-switch-MAX_INT/src \
+ art/test/444-checker-nce \
+ art/test/476-clinit-inline-static-invoke \
+ art/test/537-checker-jump-over-jump \
+ dalvik/dx \
+ development/samples/Snake/tests \
+ development/samples/Snake/tests/src \
+ development/samples/Snake/tests/src/com \
+ development/samples/Snake/tests/src/com/example \
+ development/samples/Snake/tests/src/com/example/android \
+ development/samples/Snake/tests/src/com/example/android/snake \
+ external/libdrm/data \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference/src \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference/src/com \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference/src/com/android \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference/src/com/android/settingslib/widget \
+ frameworks/native/services/memtrackproxy \
+ hardware/interfaces/gnss/1.1 \
+ hardware/interfaces/neuralnetworks/1.2/utils/src \
+ prebuilts/sdk/26/public \
+ sdk/hierarchyviewer/etc \
+ system/ca-certificates \
+ system/memory/lmkd/tests \
+ vendor/qcom/opensource/interfaces/display/composer/1.0

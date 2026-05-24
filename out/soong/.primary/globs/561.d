@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/561: \
+ art/test/1900-track-alloc \
+ art/test/993-breakpoints \
+ bionic/libc/kernel/uapi/linux/suspend_ioctls.h \
+ development/apps/BuildWidget/src \
+ development/samples/apkcachetest \
+ external/freetype \
+ external/icu/icu4c/source/i18n/toupptrn.h \
+ external/llvm/lib/Fuzzer \
+ frameworks/av/media/codec2/components/mpeg2 \
+ frameworks/base/startop/iorap/src \
+ hardware/interfaces/automotive/vehicle/2.0 \
+ hardware/interfaces/broadcastradio/1.0/default \
+ hardware/interfaces/radio/1.6/vts/functional \
+ hardware/interfaces/rebootescrow/aidl/default \
+ hardware/interfaces/wifi/1.2 \
+ hardware/libhardware/modules/tv_input \
+ packages/providers/MediaProvider/tests/test_app/src \
+ packages/providers/MediaProvider/tests/test_app/src/com \
+ packages/providers/MediaProvider/tests/test_app/src/com/android \
+ packages/providers/MediaProvider/tests/test_app/src/com/android/providers \
+ packages/providers/MediaProvider/tests/test_app/src/com/android/providers/media \
+ packages/providers/MediaProvider/tests/test_app/src/com/android/providers/media/util \
+ system/apex/apexd/apexd_testdata \
+ system/gsid \
+ system/linkerconfig/generator

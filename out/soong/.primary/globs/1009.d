@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1009: \
+ art/test/061-out-of-memory \
+ art/test/092-locale \
+ art/test/153-reference-stress \
+ art/test/154-gc-loop \
+ art/test/1906-suspend-list-me-first \
+ art/test/665-checker-simd-zero \
+ art/test/666-dex-cache-itf \
+ external/apache-xml/src/main/java \
+ external/conscrypt/api/platform/current.txt \
+ external/rust/crates/ppv-lite86 \
+ frameworks/av/media/codec2/sfplugin \
+ frameworks/av/media/libstagefright/tests/ESDS \
+ frameworks/av/media/tests/benchmark/tests \
+ frameworks/base/core/tests/coretests/apks/install_complete_package_info \
+ frameworks/base/services/appwidget \
+ frameworks/base/services/tests/PackageManagerServiceTests/unit/AndroidTest.xml \
+ frameworks/base/tests/TransitionTests/res \
+ frameworks/base/tests/TransitionTests/res/drawable-hdpi \
+ frameworks/base/tests/TransitionTests/res/drawable-ldpi \
+ frameworks/base/tests/TransitionTests/res/drawable-mdpi \
+ frameworks/base/tests/TransitionTests/res/drawable-nodpi \
+ frameworks/base/tests/TransitionTests/res/layout \
+ frameworks/base/tests/TransitionTests/res/transition \
+ frameworks/base/tests/TransitionTests/res/values \
+ frameworks/base/tests/TransitionTests/res/values-v11 \
+ frameworks/base/tests/TransitionTests/res/values-v14 \
+ frameworks/native/libs/vr/libvr_manager \
+ hardware/interfaces/boot/1.1/vts/functional \
+ hardware/interfaces/soundtrigger/2.1 \
+ libcore/mmodules/intracoreapi \
+ system/netd/server/aidl_api/netd_aidl_interface/5 \
+ system/tools/aidl/build \
+ system/tools/xsdc/tests/resources/group

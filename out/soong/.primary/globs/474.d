@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/474: \
+ art/test/129-ThreadGetId \
+ art/test/493-checker-inline-invoke-interface \
+ art/test/557-checker-instruct-simplifier-ror/src \
+ art/test/607-daemon-stress/src \
+ art/test/658-fp-read-barrier \
+ bionic/libc/kernel/uapi/linux/dlmconstants.h \
+ bionic/libc/kernel/uapi/linux/netfilter_bridge/ebt_log.h \
+ build/soong/finder/fs \
+ development/samples/AliasActivity/res \
+ development/samples/AliasActivity/res/values \
+ development/samples/AliasActivity/res/xml \
+ external/fmtlib/include/fmt/compile.h \
+ external/llvm/lib/Transforms/Vectorize \
+ frameworks/av/media/libheadtracking \
+ frameworks/av/services/audiopolicy/engine/config \
+ frameworks/base/native/webview/plat_support/LICENSE \
+ frameworks/base/packages/SettingsLib/TwoTargetPreference \
+ frameworks/base/packages/overlays/NavigationBarMode3ButtonOverlay/res \
+ frameworks/base/packages/overlays/NavigationBarMode3ButtonOverlay/res/values \
+ frameworks/base/packages/overlays/NavigationBarMode3ButtonOverlay/res/values-land \
+ frameworks/base/tools/aapt2/integration-tests/SymlinkTest \
+ packages/modules/Connectivity/tests/deflake \
+ packages/providers/MediaProvider/legacy/src \
+ system/core/trusty/gatekeeper/fuzz/corpus \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.0

@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/926: \
+ art/test/104-growth-limit/src \
+ art/test/1932-monitor-events-misc \
+ art/test/1991-hello-structural-retransform \
+ art/test/409-materialized-condition \
+ art/test/530-checker-loops5/src \
+ art/test/562-bce-preheader \
+ bionic/libc/kernel \
+ external/icu/icu4c/source/i18n \
+ external/icu/icu4c/source/i18n/unicode/dcfmtsym.h \
+ frameworks/base/apct-tests/perftests/multiuser \
+ frameworks/base/cmds/device_config \
+ frameworks/base/core/tests/utiltests \
+ frameworks/base/packages/SettingsLib/SchedulesProvider/res \
+ frameworks/native/libs/binderthreadstate \
+ hardware/interfaces/boot/1.0 \
+ hardware/interfaces/sensors/1.0/default \
+ system/sepolicy/public \
+ vendor/qcom/opensource/interfaces/servicetracker/1.1

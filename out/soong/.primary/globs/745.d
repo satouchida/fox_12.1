@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/745: \
+ art/libdexfile \
+ art/test/536-checker-intrinsic-optimization \
+ art/test/671-npe-field-opts/src \
+ bionic/libc/kernel/uapi/video/edid.h \
+ development/samples/JetBoy/res \
+ external/elfutils \
+ external/grpc-grpc-java/okhttp \
+ external/llvm/lib/Transforms/Utils \
+ frameworks/av/media/libstagefright/colorconversion \
+ frameworks/base/packages/BackupEncryption/test/robolectric \
+ frameworks/base/packages/SettingsLib/SchedulesProvider \
+ frameworks/base/tests/PlatformCompatGating \
+ hardware/interfaces/audio/common/6.0 \
+ hardware/interfaces/renderscript/1.0/vts/functional \
+ hardware/libhardware/tests/input/evdev \
+ packages/modules/StatsD/aidl \
+ packages/modules/StatsD/aidl/android \
+ packages/modules/StatsD/aidl/android/os \
+ packages/modules/StatsD/aidl/android/util \
+ prebuilts/sdk/current/extras/constraint-layout-x \
+ system/core/fs_mgr/libdm \
+ system/extras/partition_tools/aidl

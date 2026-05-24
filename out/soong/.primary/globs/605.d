@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/605: \
+ art/test/640-checker-integer-valueof/src \
+ art/test/655-jit-clinit \
+ art/test/696-loop \
+ bionic/libc/kernel/uapi/linux/bpqether.h \
+ bionic/libc/malloc_hooks \
+ frameworks/base/cmds/idmap2 \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp \
+ frameworks/base/packages/FakeOemFeatures \
+ frameworks/base/services/startop \
+ frameworks/base/tests/FeatureSplit/feature1 \
+ frameworks/base/tests/FeatureSplit/feature1/res \
+ frameworks/base/tests/FeatureSplit/feature1/res/layout \
+ frameworks/base/tests/FeatureSplit/feature1/res/values \
+ frameworks/base/tests/FeatureSplit/feature1/src \
+ frameworks/base/tests/FeatureSplit/feature1/src/com \
+ frameworks/base/tests/FeatureSplit/feature1/src/com/android \
+ frameworks/base/tests/FeatureSplit/feature1/src/com/android/test \
+ frameworks/base/tests/FeatureSplit/feature1/src/com/android/test/split \
+ frameworks/base/tests/FeatureSplit/feature1/src/com/android/test/split/feature \
+ frameworks/base/tests/FeatureSplit/feature1/src/com/android/test/split/feature/one \
+ frameworks/base/tests/StatusBar \
+ frameworks/base/tools/bit \
+ frameworks/native/aidl/gui \
+ hardware/interfaces/graphics/mapper/2.1 \
+ hardware/interfaces/identity/aidl \
+ hardware/interfaces/sensors/1.0/vts/functional \
+ hardware/interfaces/soundtrigger/2.2/default \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesStoragePermission \
+ system/extras/simpleperf \
+ system/sepolicy/public/iorap_inode2filename.te \
+ . \
+ vendor/qcom/opensource/interfaces/perf/2.0

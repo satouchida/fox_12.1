@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/807: \
+ art/test/033-class-init-deadlock \
+ art/test/052-verifier-fun \
+ art/test/1939-proxy-frames \
+ art/test/1960-checker-bounds-codegen \
+ art/test/478-checker-clinit-check-pruning/src \
+ art/test/519-bound-load-class/src \
+ bionic/libc/kernel/uapi/linux/iio/events.h \
+ bootable/recovery/uncrypt \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/SettingsNoOutput \
+ frameworks/base/core/tests/overlaytests/device/test-apps/FrameworkOverlay \
+ frameworks/base/core/tests/screenshothelpertests \
+ frameworks/base/packages/SettingsProvider/src/android/provider/settings/validators \
+ frameworks/native/libs/android_runtime_lazy \
+ hardware/interfaces/boot/1.1/default/boot_control \
+ hardware/interfaces/cas/1.2 \
+ hardware/interfaces/neuralnetworks/1.0/vts/functional \
+ hardware/interfaces/power/1.3 \
+ hardware/interfaces/soundtrigger/2.3 \
+ packages/modules/Gki/com.android.gki.avbpubkey \
+ prebuilts/sdk/22/system/api \
+ prebuilts/sdk/28/system \
+ system/tools/aidl/build/aidl_api/test-piece-1/4 \
+ system/tools/aidl/build/aidl_api/test-piece-1/4/some_package \
+ system/tools/aidl/build/aidl_api/test-piece-1/4/some_package/sub_package \
+ system/tools/aidl/build/aidl_api/test-root-package/current \
+ system/tools/aidl/build/aidl_api/test-root-package/current/test_package

@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/854: \
+ art/libdexfile \
+ art/test/422-type-conversion \
+ art/test/580-crc32 \
+ art/test/657-branches \
+ bionic/libc/kernel/uapi/sound/hdsp.h \
+ development/samples/MultiWindow/res \
+ development/samples/MultiWindow/res/layout \
+ development/samples/MultiWindow/res/values \
+ development/samples/VoicemailProviderDemo \
+ development/scripts \
+ external/icu/icu4c/source/i18n/regexcst.h \
+ external/icu/icu4c/source/test/cintltst \
+ frameworks/base/core/tests/bandwidthtests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor \
+ hardware/interfaces/radio/config/1.0 \
+ hardware/libhardware/modules/camera/3_0 \
+ hardware/libhardware/tests/input/evdev \
+ packages/modules/Connectivity/Tethering/bpf_progs \
+ system/ca-certificates/google \
+ system/core/rootdir \
+ system/tools/hidl/metadata

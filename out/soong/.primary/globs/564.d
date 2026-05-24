@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/564: \
+ art/oatdump \
+ art/test/116-nodex2oat \
+ art/test/1935-get-set-current-frame-jit \
+ art/test/1959-redefine-object-instrument \
+ art/test/301-abstract-protected \
+ art/test/718-zipfile-finalizer/src \
+ bionic/libc/kernel/uapi/linux/if_alg.h \
+ bionic/libc/kernel/uapi/linux/io_uring.h \
+ bionic/tests/NOTICE \
+ external/e2fsprogs/lib/et \
+ external/icu/icu4c/source/common/unisetspan.h \
+ external/icu/libicu/ndk_headers/unicode/utf.h \
+ external/okhttp/repackaged/okhttp/src/main/java \
+ external/okhttp/repackaged/okhttp/src/main/java/com \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp/internal \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp/internal/framed \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp/internal/http \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp/internal/io \
+ external/okhttp/repackaged/okhttp/src/main/java/com/android/okhttp/internal/tls \
+ frameworks/av/drm/libmediadrm/tests \
+ frameworks/av/media/libstagefright/httplive \
+ frameworks/base/cmds/incidentd/src \
+ frameworks/base/tests/LowStorageTest \
+ frameworks/base/tests/UsageStatsPerfTests/AndroidTest.xml \
+ frameworks/base/tools/aapt \
+ hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint \
+ hardware/interfaces/input/classifier/1.0/default \
+ hardware/interfaces/keymaster/4.0/vts/performance \
+ hardware/interfaces/radio/1.1 \
+ hardware/interfaces/tests/extension/vibrator/aidl/default \
+ libnativehelper/tests_mts \
+ prebuilts \
+ test/vts/drivers/libdrivercomm

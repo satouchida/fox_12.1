@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/146: \
+ art/test/035-enum \
+ art/test/1993-fallback-non-structural/src \
+ art/test/2011-stack-walk-concurrent-instrument \
+ art/test/411-checker-hdiv-hrem-const \
+ art/test/530-checker-loops2 \
+ art/test/552-checker-x86-avx2-bit-manipulation/src \
+ art/test/594-checker-array-alias \
+ art/test/641-checker-arraycopy \
+ art/test/647-jni-get-field-id \
+ art/test/721-osr \
+ build/make \
+ external/f2fs-tools/tools/f2fs_io \
+ external/icu/icu4c/source/common/unicode/uchriter.h \
+ external/icu/tools/srcgen/currysrc/src \
+ external/rust/crates/bindgen/LICENSE \
+ frameworks/av/media/codecs/amrnb/enc/NOTICE \
+ frameworks/base/apct-tests/perftests/core/apps/reources_manager \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExtToIntLocTestApp_v1_ext \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/DeviceSide \
+ frameworks/base/tests/FixVibrateSetting/res \
+ frameworks/base/tests/benchmarks/internal \
+ frameworks/native/libs/binder/rust/tests \
+ frameworks/native/libs/input/tests \
+ hardware/interfaces/automotive/audiocontrol/2.0/vts/functional \
+ hardware/interfaces/usb/gadget/1.2/default/lib \
+ packages/modules/Scheduling/service \
+ packages/modules/Wifi/OsuLogin \
+ prebuilts/sdk/25 \
+ prebuilts/sdk/31/system-server/api \
+ system/libbase/include/android-base/result.h \
+ system/tools/aidl/tests/lazy_test

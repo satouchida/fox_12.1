@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/727: \
+ art/test/2024-InvariantNegativeLoop \
+ art/test/407-arrays \
+ art/test/527-checker-array-access-split \
+ art/test/945-obsolete-native/src \
+ art/test/945-obsolete-native/src/art \
+ bionic/libc/kernel/uapi/linux/iio/types.h \
+ bionic/libc/kernel/uapi/linux/mount.h \
+ bionic/libc/kernel/uapi/linux/pg.h \
+ bionic/libc/kernel/uapi/mtd/nftl-user.h \
+ development/samples/SipDemo/src \
+ external/icu/icu4c/source/i18n/unicode/dtfmtsym.h \
+ frameworks/av/media/libstagefright/tests/extractorFactory \
+ frameworks/base/apct-tests/perftests/packagemanager \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding \
+ frameworks/base/packages/Shell/tests \
+ frameworks/base/wifi/tests \
+ hardware/interfaces/audio/effect/5.0 \
+ hardware/interfaces/tests/hash/1.0 \
+ kernel/configs/q/android-4.19 \
+ kernel/configs/s/android-5.4 \
+ packages/modules/Connectivity/Tethering \
+ packages/modules/Scheduling/tests/unittests \
+ packages/modules/StatsD/tests/apps/statsdapp/src \
+ packages/modules/common/sdk/StubLibraries.bp \
+ system/core/libappfuse/AndroidTest.xml \
+ system/libhidl \
+ system/sepolicy/private/halclientdomain.te \
+ system/sepolicy/vendor \
+ system/tools/aidl/build/aidl_api/test-root-package/3 \
+ system/tools/aidl/build/aidl_api/test-root-package/3/test_package \
+ test/vts/runners/target/vts_hal_hidl_target \
+ vendor/qcom/opensource/interfaces/display/config/1.12

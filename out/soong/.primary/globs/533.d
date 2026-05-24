@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/533: \
+ art/test/059-finalizer-throw \
+ art/test/094-pattern/src \
+ art/test/140-field-packing \
+ art/test/1921-suspend-native-recursive-monitor \
+ art/test/572-checker-array-get-regression \
+ art/test/646-checker-long-const-to-int \
+ bionic/libc/dns/include \
+ development/samples/IntentPlayground/src \
+ development/samples/Obb \
+ frameworks/av/media/libstagefright/xmlparser/vts \
+ frameworks/av/services/mediatranscoding/NOTICE \
+ frameworks/base/cmds/vr \
+ frameworks/base/packages/CarrierDefaultApp/assets \
+ frameworks/base/packages/WAPPushManager \
+ frameworks/base/packages/overlays/tests \
+ frameworks/base/services/core/java/com/android/server/wm \
+ frameworks/base/services/core/java/com/android/server/wm/animation \
+ frameworks/base/services/core/java/com/android/server/wm/utils \
+ frameworks/base/tools/processors/staledataclass/src \
+ frameworks/base/tools/processors/staledataclass/src/android \
+ frameworks/base/tools/processors/staledataclass/src/android/processor \
+ frameworks/base/tools/processors/staledataclass/src/android/processor/staledataclass \
+ frameworks/native/libs/binderthreadstate \
+ hardware/interfaces/sensors/2.0 \
+ hardware/interfaces/tests/trie/1.0/default \
+ packages/modules/Permission/tests \
+ prebuilts/sdk/15

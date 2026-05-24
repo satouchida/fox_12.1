@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/394: \
+ art/test/115-native-bridge/src \
+ art/test/1924-frame-pop-toggle/src \
+ art/test/1924-frame-pop-toggle/src/art \
+ art/test/1984-structural-redefine-field-trace \
+ art/test/591-checker-regression-dead-loop \
+ art/test/647-jni-get-field-id \
+ art/test/721-osr \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_ctinfo.h \
+ external/clang/tools/libclang \
+ external/e2fsprogs/lib/blkid \
+ external/icu/icu4c/source/common/uenumimp.h \
+ frameworks/av/media/libaudiohal \
+ frameworks/base/identity/java \
+ frameworks/base/identity/java/android \
+ frameworks/base/identity/java/android/security \
+ frameworks/base/identity/java/android/security/identity \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker \
+ frameworks/base/packages/SettingsLib/TwoTargetPreference \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app \
+ frameworks/base/tests/benchmarks/internal \
+ frameworks/base/tests/libs-permissions \
+ frameworks/native/libs/binder/rust/tests \
+ frameworks/native/opengl/tests/gl_perfapp \
+ hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/1 \
+ packages/modules/IPsec/tests/cts \
+ packages/modules/Wifi/OsuLogin \
+ packages/modules/adb/apex \
+ system/tools/hidl/test/build_variants/1.0

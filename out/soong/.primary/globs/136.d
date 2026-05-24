@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/136: \
+ art/dexlist \
+ art/test/012-math \
+ art/test/950-redefine-intrinsic/src \
+ bionic/libc/kernel/uapi/asm-generic/fcntl.h \
+ bionic/libc/kernel/uapi/sound \
+ bionic/libc/kernel/uapi/sound/sof \
+ bootable/recovery/crypto/scrypt/lib/util \
+ build/make/tools/signtos \
+ external/googletest/LICENSE \
+ external/icu/icu4c/source/common/umutex.h \
+ external/protobuf/LICENSE \
+ frameworks/av/media/libstagefright/tests/NOTICE \
+ frameworks/base/core/tests/bugreports \
+ frameworks/base/media/tests/SoundPoolTest \
+ frameworks/base/tests/FeatureSplit/base \
+ frameworks/hardware/interfaces/schedulerservice/1.0 \
+ frameworks/native/cmds/idlcli \
+ hardware/interfaces/tetheroffload/control/1.1 \
+ hardware/interfaces/wifi/hostapd/1.2 \
+ hardware/libhardware/modules/sensors \
+ packages/modules/adb/fastdeploy \
+ system/core/mkbootfs

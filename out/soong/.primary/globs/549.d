@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/549: \
+ art/test/1953-pop-frame/src \
+ art/test/499-bce-phi-array-length \
+ art/test/572-checker-array-get-regression \
+ art/test/646-checker-long-const-to-int \
+ art/test/646-checker-simd-hadd \
+ art/test/652-deopt-intrinsic/src \
+ art/test/815-invokeinterface-default \
+ art/test/946-obsolete-throw/src \
+ art/test/946-obsolete-throw/src/art \
+ art/test/982-ok-no-retransform \
+ bionic/libc/kernel/uapi/linux/if_bonding.h \
+ development/apps/SettingInjectorSample \
+ frameworks/base/apex/appsearch/framework \
+ frameworks/base/cmds/vr \
+ frameworks/base/nfc-extras/api/current.txt \
+ frameworks/base/tests/MirrorSurfaceTest \
+ frameworks/base/tests/vcn \
+ hardware/interfaces/camera/device/3.7 \
+ hardware/interfaces/sensors/2.0 \
+ hardware/interfaces/tests/trie/1.0/default \
+ prebuilts/sdk/14/public \
+ prebuilts/sdk/21 \
+ prebuilts/sdk/31 \
+ prebuilts/sdk/6 \
+ system/tools/aidl/build/message_check_integrity.txt

@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/601: \
+ art/test/013-math2 \
+ art/test/1955-pop-frame-jit-called \
+ art/test/558-switch \
+ development/samples/USB/MissileLauncher/res \
+ external/clang/lib/StaticAnalyzer/Core \
+ external/icu/libandroidicu/include/unicode/utf_old.h \
+ frameworks/av/media/libstagefright/tests/mediacodec \
+ frameworks/av/media/ndk/include/media \
+ frameworks/base/apex/appsearch/framework/api/system-current.txt \
+ frameworks/base/core/tests/PlatformCompatFramework/src \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit \
+ frameworks/native/libs/gralloc/types \
+ hardware/interfaces/camera/device/3.5 \
+ hardware/interfaces/health/2.0/vts/functional \
+ hardware/libhardware/modules/power \
+ packages/modules/Connectivity/Tethering/jni \
+ packages/modules/Wifi/service/tests/wifitests \
+ prebuilts/sdk/22/public \
+ prebuilts/sdk/8/public/api \
+ system/security/keystore2/aidl \
+ system/sepolicy/public/traceur_app.te \
+ system/tools/aidl/build/tests_transitive_parcel/c \
+ tools/platform-compat/java/com/android/javac \
+ vendor/qcom/opensource/interfaces/display/mapper/1.0

@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/96: \
+ art/test/020-string \
+ art/test/039-join-main/src \
+ art/test/055-enum-performance \
+ art/test/1904-double-suspend/src \
+ art/test/201-built-in-except-detail-messages/src \
+ art/test/551-implicit-null-checks/src \
+ art/test/561-divrem \
+ art/test/567-checker-builder-intrinsics \
+ art/test/994-breakpoint-line/src \
+ art/test/994-breakpoint-line/src/art \
+ bionic/libc/kernel/uapi/linux/rpl.h \
+ external/icu/icu4c/source/common/unicode/strenum.h \
+ external/rust/crates/proc-macro2/LICENSE \
+ external/skia/include/private \
+ frameworks/av/media/libmediatranscoding/transcoder/tests \
+ frameworks/base/packages/SystemUI/src-debug \
+ frameworks/base/packages/SystemUI/src-debug/com \
+ frameworks/base/packages/SystemUI/src-debug/com/android \
+ frameworks/base/packages/SystemUI/src-debug/com/android/systemui \
+ frameworks/base/packages/SystemUI/src-debug/com/android/systemui/flags \
+ frameworks/base/services/tests/PackageManager/packageinstaller \
+ frameworks/base/tests/UpdatableSystemFontTest/testdata \
+ frameworks/base/tests/UsageReportingTest \
+ frameworks/base/tests/benchmarks \
+ frameworks/opt/telephony/tests/telephonytests/src \
+ hardware/interfaces/keymaster/3.0/vts/functional \
+ hardware/interfaces/radio/1.4/vts/functional \
+ hardware/interfaces/secure_element/1.1/vts/functional \
+ prebuilts/sdk/23/public \
+ system/tools/aidl/aidl_api/aidl-test-versioned-interface/1/.hash \
+ vendor/qcom/opensource/interfaces/display/config/1.13

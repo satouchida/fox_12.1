@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/30: \
+ art/test/1954-pop-frame-jit/src \
+ art/test/2019-constantcalculationsinking \
+ art/test/304-method-tracing \
+ art/test/705-register-conflict \
+ bionic/libc/include/sys/signal.h \
+ bionic/libc/include/sys/sysmacros.h \
+ external/icu \
+ external/icu/icu4c/source/common/unicode/uscript.h \
+ external/icu/icu4c/source/common/unicode/utext.h \
+ external/llvm/lib/Analysis \
+ external/rust/crates/ahash/LICENSE \
+ external/zlib/google/zip_internal.h \
+ frameworks/av/media/codecs/m4v_h263/dec \
+ frameworks/av/media/libeffects/preprocessing/benchmarks \
+ frameworks/av/media/libeffects/proxy \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker/test-apps/flickerapp \
+ frameworks/base/services/contentcapture \
+ frameworks/base/services/tests/servicestests/apks/install-split-base \
+ frameworks/base/tests/SurfaceControlViewHostTest \
+ frameworks/base/tests/SurfaceControlViewHostTest/src \
+ frameworks/base/tests/SurfaceControlViewHostTest/src/com \
+ frameworks/base/tests/SurfaceControlViewHostTest/src/com/android \
+ frameworks/base/tests/SurfaceControlViewHostTest/src/com/android/test \
+ frameworks/base/tests/SurfaceControlViewHostTest/src/com/android/test/viewembed \
+ frameworks/base/tests/UsageStatsTest \
+ frameworks/base/tools/powermodel/src \
+ hardware/interfaces/gatekeeper/1.0/software/tests \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/2/.hash \
+ hardware/interfaces/wifi/supplicant/1.2 \
+ prebuilts \
+ system/core/trusty/secure_dpu \
+ system/hardware/interfaces/current.txt \
+ system/tools/aidl/build/tests_2

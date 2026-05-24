@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/41: \
+ art/test/477-checker-bound-type/src \
+ art/test/562-bce-preheader \
+ art/test/927-timers \
+ build/make/tools/signapk/src \
+ development/apps/GestureBuilder \
+ external/icu/icu4c/source/common/unicode/usetiter.h \
+ external/llvm/lib/ExecutionEngine/Interpreter \
+ external/rust/crates/quote \
+ frameworks/av/media/extractors/midi \
+ frameworks/av/media/libstagefright/foundation/tests \
+ frameworks/base/core/tests/PlatformCompatFramework \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin \
+ frameworks/base/tests/UpdatableSystemFontTest \
+ frameworks/base/tests/UsbManagerTests \
+ frameworks/native/libs/renderengine/tests \
+ frameworks/native/libs/vibrator/fuzzer \
+ hardware/interfaces/graphics/composer/2.4/utils/passthrough \
+ prebuilts \
+ prebuilts/build-tools/common/flex/NOTICE \
+ prebuilts/sdk/29/public/framework.aidl \
+ system/sepolicy/public/performanced.te \
+ system/sepolicy/vendor \
+ system/timezone/distro/tools/src/main \
+ system/timezone/distro/tools/src/main/com \
+ system/timezone/distro/tools/src/main/com/android \
+ system/timezone/distro/tools/src/main/com/android/timezone \
+ system/timezone/distro/tools/src/main/com/android/timezone/distro \
+ system/timezone/distro/tools/src/main/com/android/timezone/distro/builder \
+ system/timezone/distro/tools/src/main/com/android/timezone/distro/tools \
+ system/timezone/distro/tools/src/main/com/android/timezone/distro/builder \
+ system/tools/aidl/build/aidl_api/test-piece-1/2 \
+ system/tools/aidl/build/aidl_api/test-piece-1/2/some_package \
+ system/tools/aidl/build/aidl_api/test-piece-1/2/some_package/sub_package \
+ system/tools/hidl/hidl2aidl/test/1.1

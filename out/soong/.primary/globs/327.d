@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/327: \
+ art/test/129-ThreadGetId/src \
+ art/test/1956-pop-frame-jit-calling/src \
+ art/test/1956-pop-frame-jit-calling/src/art \
+ art/test/424-checkcast \
+ art/test/514-shifts \
+ art/test/628-vdex \
+ bionic/libc/kernel/uapi/asm-arm64/asm/statfs.h \
+ external/rust/crates/memchr \
+ frameworks/av/media/codec2/components/vorbis \
+ frameworks/base/apct-tests/perftests/windowmanager \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL \
+ frameworks/base/media/tests/TunerTest \
+ frameworks/base/packages/SettingsLib/RestrictedLockUtils \
+ frameworks/base/packages/SettingsLib/TwoTargetPreference/src \
+ frameworks/base/tests/AppResourcesLoaders/Overlay \
+ frameworks/base/tests/FeatureSplit/feature2 \
+ frameworks/native/cmds/dumpsys/tests/AndroidTest.xml \
+ hardware/interfaces/configstore/1.0 \
+ hardware/interfaces/nfc/1.2 \
+ prebuilts/sdk/21/public/android.jar \
+ prebuilts/sdk/current/extras/app-toolkit \
+ system/extras/zram-perf \
+ system/sepolicy/private/untrusted_app_25.te

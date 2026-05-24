@@ -1,0 +1,254 @@
+[
+    {
+        "Key": "ALLOW_MISSING_DEPENDENCIES",
+        "Value": "true"
+    },
+    {
+        "Key": "ANDROID_BUILD_PATHS",
+        "Value": "/home/sato/fox_14.1/out/soong/host/linux-x86/bin:/home/sato/fox_14.1/out/host/linux-x86/bin:/home/sato/fox_14.1/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9/bin:/home/sato/fox_14.1/development/scripts:/home/sato/fox_14.1/prebuilts/devtools/tools:/home/sato/fox_14.1/external/selinux/prebuilts/bin:/home/sato/fox_14.1/prebuilts/misc/linux-x86/dtc:/home/sato/fox_14.1/prebuilts/misc/linux-x86/libufdt:/home/sato/fox_14.1/prebuilts/clang/host/linux-x86/llvm-binutils-stable:/home/sato/fox_14.1/prebuilts/asuite/acloud/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/aidegen/linux-x86:/home/sato/fox_14.1/prebuilts/asuite/atest/linux-x86:"
+    },
+    {
+        "Key": "ANDROID_JAVA11_HOME",
+        "Value": "prebuilts/jdk/jdk11/linux-x86"
+    },
+    {
+        "Key": "ANDROID_JAVA8_HOME",
+        "Value": "prebuilts/jdk/jdk8/linux-x86"
+    },
+    {
+        "Key": "ANDROID_JAVA9_HOME",
+        "Value": "prebuilts/jdk/jdk9/linux-x86"
+    },
+    {
+        "Key": "ANDROID_JAVA_HOME",
+        "Value": "prebuilts/jdk/jdk11/linux-x86"
+    },
+    {
+        "Key": "ANDROID_PYTHONPATH",
+        "Value": "/home/sato/fox_14.1/development/python-packages:"
+    },
+    {
+        "Key": "ANDROID_SOONG_HOST_OUT",
+        "Value": "/home/sato/fox_14.1/out/soong/host/linux-x86"
+    },
+    {
+        "Key": "ARCH",
+        "Value": "arm64"
+    },
+    {
+        "Key": "ASAN_SYMBOLIZER_PATH",
+        "Value": "/home/sato/fox_14.1/prebuilts/clang/host/linux-x86/llvm-binutils-stable/llvm-symbolizer"
+    },
+    {
+        "Key": "BAZEL_HOME",
+        "Value": "/home/sato/fox_14.1/out/bazel/bazelhome"
+    },
+    {
+        "Key": "BAZEL_METRICS_DIR",
+        "Value": "/home/sato/fox_14.1/out/bazel_metrics"
+    },
+    {
+        "Key": "BAZEL_OUTPUT_BASE",
+        "Value": "/home/sato/fox_14.1/out/bazel/output"
+    },
+    {
+        "Key": "BAZEL_PATH",
+        "Value": "./tools/bazel"
+    },
+    {
+        "Key": "BAZEL_WORKSPACE",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "BUILD_DATETIME_FILE",
+        "Value": "/home/sato/fox_14.1/out/build_date.txt"
+    },
+    {
+        "Key": "BUILD_ENV_SEQUENCE_NUMBER",
+        "Value": "13"
+    },
+    {
+        "Key": "CLANG_PATH",
+        "Value": "/home/sato/clang-r510928/clang-r522817"
+    },
+    {
+        "Key": "CLANG_TRIPLE",
+        "Value": "aarch64-linux-gnu-"
+    },
+    {
+        "Key": "CROSS_COMPILE",
+        "Value": "aarch64-linux-android-"
+    },
+    {
+        "Key": "DBUS_SESSION_BUS_ADDRESS",
+        "Value": "unix:path=/run/user/1000/bus"
+    },
+    {
+        "Key": "FOX_BUILD_DEVICE",
+        "Value": "miro"
+    },
+    {
+        "Key": "FOX_MANIFEST_ROOT",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "FOX_VIRTUAL_AB_DEVICE",
+        "Value": "1"
+    },
+    {
+        "Key": "GCC_COLORS",
+        "Value": "error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quote=01"
+    },
+    {
+        "Key": "HOME",
+        "Value": "/home/sato"
+    },
+    {
+        "Key": "HOSTTYPE",
+        "Value": "x86_64"
+    },
+    {
+        "Key": "JAVA_HOME",
+        "Value": "/home/sato/fox_14.1/prebuilts/jdk/jdk11/linux-x86"
+    },
+    {
+        "Key": "LANG",
+        "Value": "C.UTF-8"
+    },
+    {
+        "Key": "LC_MESSAGES",
+        "Value": "C"
+    },
+    {
+        "Key": "LESSCLOSE",
+        "Value": "/usr/bin/lesspipe %s %s"
+    },
+    {
+        "Key": "LESSOPEN",
+        "Value": "| /usr/bin/lesspipe %s"
+    },
+    {
+        "Key": "LOGNAME",
+        "Value": "sato"
+    },
+    {
+        "Key": "LS_COLORS",
+        "Value": "rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:"
+    },
+    {
+        "Key": "NAME",
+        "Value": "Satobook-5-pro"
+    },
+    {
+        "Key": "OLDPWD",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "ORIGINAL_PWD",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "OUT",
+        "Value": "/home/sato/fox_14.1/out/target/product/miro"
+    },
+    {
+        "Key": "OUT_DIR",
+        "Value": "/home/sato/fox_14.1/out"
+    },
+    {
+        "Key": "PATH",
+        "Value": "/home/sato/fox_14.1/prebuilts/build-tools/path/linux-x86:/home/sato/fox_14.1/out/.path"
+    },
+    {
+        "Key": "PULSE_SERVER",
+        "Value": "unix:/mnt/wslg/PulseServer"
+    },
+    {
+        "Key": "PWD",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "PYTHONDONTWRITEBYTECODE",
+        "Value": "1"
+    },
+    {
+        "Key": "PYTHONPATH",
+        "Value": "/home/sato/fox_14.1/development/python-packages:"
+    },
+    {
+        "Key": "SHELL",
+        "Value": "/bin/bash"
+    },
+    {
+        "Key": "SHLVL",
+        "Value": "1"
+    },
+    {
+        "Key": "SUBARCH",
+        "Value": "arm64"
+    },
+    {
+        "Key": "TARGET_BUILD_TYPE",
+        "Value": "release"
+    },
+    {
+        "Key": "TARGET_BUILD_VARIANT",
+        "Value": "eng"
+    },
+    {
+        "Key": "TARGET_GCC_VERSION",
+        "Value": "4.9"
+    },
+    {
+        "Key": "TARGET_PRODUCT",
+        "Value": "omni_miro"
+    },
+    {
+        "Key": "TERM",
+        "Value": "xterm-256color"
+    },
+    {
+        "Key": "TMPDIR",
+        "Value": "/home/sato/fox_14.1/out/soong/.temp"
+    },
+    {
+        "Key": "TOP",
+        "Value": "/home/sato/fox_14.1"
+    },
+    {
+        "Key": "TRACE_BEGIN_SOONG",
+        "Value": "1779585136912204421"
+    },
+    {
+        "Key": "USER",
+        "Value": "sato"
+    },
+    {
+        "Key": "WAYLAND_DISPLAY",
+        "Value": "wayland-0"
+    },
+    {
+        "Key": "WSL2_GUI_APPS_ENABLED",
+        "Value": "1"
+    },
+    {
+        "Key": "WSLENV",
+        "Value": ""
+    },
+    {
+        "Key": "WSL_DISTRO_NAME",
+        "Value": "Ubuntu-24.04"
+    },
+    {
+        "Key": "WSL_INTEROP",
+        "Value": "/run/WSL/288_interop"
+    },
+    {
+        "Key": "XDG_DATA_DIRS",
+        "Value": "/usr/local/share:/usr/share:/var/lib/snapd/desktop"
+    },
+    {
+        "Key": "XDG_RUNTIME_DIR",
+        "Value": "/run/user/1000/"
+    }
+]

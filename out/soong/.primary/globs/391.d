@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/391: \
+ art/test/017-float \
+ art/test/485-checker-dce-switch \
+ art/test/597-deopt-invoke-stub \
+ art/test/660-clinit \
+ art/test/917-fields-transformation \
+ art/test/926-multi-obsolescence \
+ art/test/ErroneousA \
+ bionic/benchmarks/linker_relocation/gen \
+ external/fec \
+ external/nos/host/generic/nugget/proto \
+ external/nos/host/generic/nugget/proto/google \
+ external/nos/host/generic/nugget/proto/google/protobuf \
+ external/nos/host/generic/nugget/proto/nugget \
+ external/nos/host/generic/nugget/proto/nugget/app \
+ external/nos/host/generic/nugget/proto/nugget/app/avb \
+ external/nos/host/generic/nugget/proto/nugget/app/identity \
+ external/nos/host/generic/nugget/proto/nugget/app/keymaster \
+ external/nos/host/generic/nugget/proto/nugget/app/protoapi \
+ external/nos/host/generic/nugget/proto/nugget/app/weaver \
+ external/nos/host/generic/nugget/proto/nugget/protobuf \
+ frameworks/av/media/libstagefright/tests/writer \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/Overlay \
+ frameworks/base/media/lib/tvremote/tests \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayWideBack \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/libs/IntentVerifyUtils \
+ frameworks/base/tests/AppResourcesLoaders \
+ frameworks/base/tests/libs-permissions \
+ hardware/interfaces/biometrics/fingerprint/2.1 \
+ hardware/interfaces/light/aidl \
+ libnativehelper/include/android/file_descriptor_jni.h \
+ packages/modules/IPsec/tests/cts/src \
+ prebuilts

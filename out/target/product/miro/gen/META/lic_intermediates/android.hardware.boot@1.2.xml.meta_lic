@@ -1,0 +1,7 @@
+license_package_name: "android.hardware.boot@1.2.xml"
+license_kind: "legacy_by_exception_only"
+license_condition: "by_exception_only"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/EXECUTABLES/android.hardware.boot@1.2.xml_intermediates/android.hardware.boot@1.2.xml"
+target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml"
+effective_condition: "by_exception_only"

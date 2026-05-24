@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/873: \
+ art/test/013-math2 \
+ art/test/1942-suspend-raw-monitor-exit \
+ art/test/558-switch \
+ art/test/631-checker-get-class \
+ external/clang/lib/StaticAnalyzer/Core \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker/test-apps/flickerapp/res \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker/test-apps/flickerapp/res/drawable \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker/test-apps/flickerapp/res/layout \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit \
+ frameworks/base/tests/SurfaceControlViewHostTest/src \
+ hardware/interfaces/audio/2.0 \
+ hardware/interfaces/nfc/1.0/vts/functional/AndroidTest.xml \
+ hardware/interfaces/usb/1.3 \
+ hardware/libhardware/modules/power \
+ packages/modules/Wifi/service/tests/wifitests \
+ prebuilts/sdk/14 \
+ system/security/keystore2/aidl \
+ vendor/qcom/opensource/interfaces/camera/postproc/1.0

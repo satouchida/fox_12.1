@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/119: \
+ art/test/623-checker-loop-regressions \
+ art/test/641-iterations \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink_cthelper.h \
+ development/samples/AutofillKeyboard/lint-baseline.xml \
+ development/samples/DeviceAdminWhitelistedAccount \
+ external/brotli \
+ external/llvm/lib/CodeGen/GlobalISel \
+ frameworks/av/media/utils/fuzzers \
+ frameworks/base/media/tests/CameraBrowser \
+ frameworks/base/packages/CarrierDefaultApp \
+ frameworks/base/packages/CtsShim \
+ frameworks/base/tests/ProtoInputStreamTests/src \
+ frameworks/base/tests/utils/StubIME/res \
+ frameworks/base/tools/aapt2/integration-tests/BasicTest \
+ frameworks/native/services/inputflinger/sysprop \
+ hardware/interfaces/automotive/audiocontrol/1.0 \
+ hardware/interfaces/media/1.0 \
+ packages/modules/Connectivity/tests/cts/net/util \
+ prebuilts/sdk/20/public \
+ prebuilts/sdk/22 \
+ prebuilts/sdk/current/androidx-legacy \
+ system/apex/tests/testdata/sharedlibs/prebuilts \
+ system/core/llkd/tests \
+ system/incremental_delivery/sysprop/api/com.android.sysprop.incremental-latest.txt \
+ system/sepolicy/private/traceur_app.te \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1 \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1/android \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1/android/aidl \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1/android/aidl/tests \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1/android/aidl/tests/nonvintf \
+ system/tools/hidl/hidl2aidl/test/1.0

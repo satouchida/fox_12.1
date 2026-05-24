@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/43: \
+ art/test/058-enum-order \
+ art/test/1954-pop-frame-jit \
+ art/test/1996-final-override-virtual-structural \
+ art/test/464-checker-inline-sharpen-calls/src \
+ art/test/494-checker-instanceof-tests \
+ art/test/932-transform-saves \
+ art/test/HiddenApiStubs \
+ bionic/libc/kernel/uapi/asm-arm64/asm/mman.h \
+ bionic/libc/kernel/uapi/linux/screen_info.h \
+ bionic/libc/kernel/uapi/linux/virtio_9p.h \
+ build/make/tools/apicheck \
+ external/perfetto/test/cts \
+ external/rust/crates/libsqlite3-sys/android \
+ external/skia \
+ frameworks/av/media/codec2/components/xaac \
+ frameworks/av/media/libstagefright/foundation \
+ frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1 \
+ frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android \
+ frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media \
+ frameworks/base/cmds/content/src \
+ frameworks/base/native/android/tests/performance_hint \
+ frameworks/base/packages/DynamicSystemInstallationService/tests \
+ frameworks/base/services/contentcapture \
+ frameworks/base/tools/powermodel \
+ frameworks/native/libs/fakeservicemanager \
+ hardware/interfaces/audio/effect/all-versions/default \
+ hardware/interfaces/rebootescrow/aidl/vts/functional \
+ hardware/interfaces/vibrator/1.0 \
+ packages/modules/Connectivity/tests/cts/hostside/certs \
+ prebuilts/build-tools \
+ system/core/libmodprobe \
+ system/netd/server \
+ vendor/qcom/opensource/interfaces/display/mapperextensions/1.0

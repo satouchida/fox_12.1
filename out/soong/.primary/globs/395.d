@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/395: \
+ art/test/001-Main \
+ art/test/047-returns \
+ art/test/140-field-packing \
+ art/test/1921-suspend-native-recursive-monitor \
+ art/test/402-optimizing-control-flow \
+ development/apps/DevelopmentSettings \
+ development/gsi/repack_super_image \
+ development/samples/HoneycombGallery \
+ development/samples/VoiceRecognitionService \
+ development/samples/VoiceRecognitionService/res \
+ development/samples/VoiceRecognitionService/res/values \
+ development/samples/VoiceRecognitionService/res/xml \
+ development/samples/VoiceRecognitionService/src \
+ development/samples/VoiceRecognitionService/src/com \
+ development/samples/VoiceRecognitionService/src/com/example \
+ development/samples/VoiceRecognitionService/src/com/example/android \
+ development/samples/VoiceRecognitionService/src/com/example/android/voicerecognitionservice \
+ external/noto-fonts/other \
+ external/rust/crates/nom \
+ frameworks/av/apex \
+ frameworks/base/apct-tests/perftests/textclassifier \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good \
+ frameworks/base/native/android/tests/activitymanager/UidImportanceHelperApps \
+ frameworks/base/packages/SettingsLib/FooterPreference \
+ frameworks/base/tests/OdmApps \
+ prebuilts/misc/common/droiddriver \
+ prebuilts/sdk/3 \
+ sdk/annotations/NOTICE \
+ system/security \
+ system/tools/aidl \
+ vendor/qcom/opensource/interfaces/display/config/1.1

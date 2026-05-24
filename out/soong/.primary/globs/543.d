@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/543: \
+ art/test/079-phantom/src \
+ art/test/696-loop \
+ bionic/libc/kernel/uapi/linux/ioctl.h \
+ bionic/libc/kernel/uapi/linux/keyboard.h \
+ external/clang/lib/StaticAnalyzer/Core \
+ external/grpc-grpc-java/annotation-stubs \
+ frameworks/av/media/extractors/fuzzers \
+ frameworks/av/media/extractors/mp4 \
+ frameworks/base/core/tests/hosttests/test-apps/InternalLocTestApp \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity \
+ frameworks/base/tests/OneMedia \
+ hardware/interfaces/power/stats/aidl/vts \
+ libcore/harmony-tests/src/test/java/org/apache/harmony/tests/javax/net/ssl \
+ libcore/metrictests/memory/apps/src \
+ packages/modules/Connectivity/tests/integration \
+ packages/modules/StatsD/lib/libkll \
+ system/apex/tests/native \
+ system/memory/libmemunreachable \
+ vendor/qcom/opensource/interfaces/perf/2.0

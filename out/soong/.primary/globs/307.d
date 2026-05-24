@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/307: \
+ art/test/080-oom-fragmentation \
+ art/test/564-checker-negbitwise \
+ bionic/libc/kernel/uapi/linux/netdevice.h \
+ external/icu/icu4c/source/i18n/winnmfmt.h \
+ external/icu/icu4c/source/stubdata \
+ external/llvm/lib/Target/Mips/Disassembler \
+ frameworks/av/media/libstagefright/timedtext/test \
+ frameworks/av/media/tests/benchmark/src/native/encoder \
+ frameworks/av/services/audiopolicy/engineconfigurable/config/example/phone \
+ frameworks/base/cmds/hid/src \
+ frameworks/base/packages/BackupRestoreConfirmation/src \
+ frameworks/base/packages/PrintRecommendationService/NOTICE \
+ frameworks/base/tests/SmokeTest/src \
+ frameworks/base/tests/SmokeTest/src/com \
+ frameworks/base/tests/SmokeTest/src/com/android \
+ frameworks/base/tests/SmokeTest/src/com/android/smoketest \
+ frameworks/native/libs/sensorprivacy \
+ hardware/interfaces/graphics/composer/2.4/vts/functional \
+ packages/modules/Gki/sysprop \
+ system/security/keystore2/legacykeystore \
+ vendor/qcom/opensource/interfaces/display/config/1.2

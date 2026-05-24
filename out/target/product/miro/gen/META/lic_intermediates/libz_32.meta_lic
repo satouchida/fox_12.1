@@ -1,0 +1,10 @@
+license_package_name: "external_zlib_license"
+license_kind: "SPDX-license-identifier-BSD"
+license_kind: "SPDX-license-identifier-Zlib"
+license_condition: "notice"
+license_text: "external/zlib/LICENSE"
+is_container: false
+target: "/home/sato/fox_14.1/out/host/linux-x86/lib/libz-host.so"
+target: "/home/sato/fox_14.1/out/host/linux-x86/obj32/SHARED_LIBRARIES/libz_intermediates/libz.so"
+target: "/home/sato/fox_14.1/out/host/linux-x86/obj32/STATIC_LIBRARIES/libz_intermediates/libz.a"
+effective_condition: "notice"

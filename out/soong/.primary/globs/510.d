@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/510: \
+ art/test/1938-transform-abstract-single-impl \
+ art/test/1968-force-early-return \
+ art/test/508-referrer-method \
+ bionic/libc/kernel/uapi/linux/if_infiniband.h \
+ development/samples/SkeletonApp/tests \
+ external/apache-harmony \
+ frameworks/av/drm/mediacas/plugins/mock \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocTestApp/src \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto/src \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto/src/com/android/framework/versatiletestapp \
+ frameworks/base/tools/processors/view_inspector \
+ frameworks/native/opengl/tests/gl_basic \
+ hardware/interfaces/broadcastradio/1.1/default \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current \
+ hardware/interfaces/light/2.0 \
+ hardware/interfaces/nfc/1.1 \
+ hardware/interfaces/thermal/2.0 \
+ hardware/interfaces/usb/1.0 \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/1 \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/1/android \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/1/android/hardware \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/1/android/hardware/weaver \
+ hardware/libhardware_legacy/NOTICE \
+ hardware/qcom-caf/bootctrl/1.1/impl \
+ packages/modules/DnsResolver/tests \
+ prebuilts/sdk/21 \
+ system/core/trusty/storage/tests \
+ system/extras/boottime_tools/bootanalyze/stressfs \
+ system/timezone/apex/tests \
+ system/timezone/debug_tools/host/main/java \
+ system/timezone/distro/core

@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/140: \
+ art/test/072-reachability-fence \
+ art/test/1337-gc-coverage \
+ art/test/1951-monitor-enter-no-suspend/src \
+ art/test/418-const-string \
+ art/test/480-checker-dead-blocks \
+ art/test/552-checker-sharpening \
+ external/apache-xml/src \
+ external/icu/icu4c/source/i18n/unicode/formattedvalue.h \
+ external/rust/crates/smallvec \
+ frameworks/av/media/libstagefright/flac/dec/test \
+ frameworks/base/core/java/android/service/wallpaper \
+ frameworks/base/packages/SystemUI/plugin \
+ frameworks/base/services/companion \
+ frameworks/base/tests/CoreTests/android \
+ frameworks/base/tests/benchmarks \
+ hardware/interfaces/graphics/composer/2.3 \
+ hardware/interfaces/media/bufferpool/1.0 \
+ hardware/interfaces/soundtrigger/2.3/vts/functional \
+ system/security/keystore2/aidl/android/security/apc \
+ system/sepolicy/vendor \
+ system/timezone/apex \
+ vendor/qcom/opensource/interfaces/display/config/1.7

@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/63: \
+ art/libartbase/base/memory_region.h \
+ art/libdexfile/dex/test_dex_file_builder.h \
+ art/test/083-compiler-regressions \
+ art/test/092-locale \
+ art/test/154-gc-loop \
+ art/test/1993-fallback-non-structural \
+ art/test/458-long-to-fpu \
+ art/test/474-fp-sub-neg/src \
+ art/test/552-checker-x86-avx2-bit-manipulation \
+ art/test/580-checker-round/src \
+ art/test/616-cha-native \
+ bionic/libc/kernel/uapi/linux/utsname.h \
+ development/samples/LunarLander \
+ external/apache-http \
+ external/icu/tools/srcgen/currysrc \
+ external/llvm/lib/Transforms/IPO \
+ external/perfetto/test/cts/test_apps/src \
+ external/perfetto/test/cts/test_apps/src/android \
+ external/perfetto/test/cts/test_apps/src/android/perfetto \
+ external/perfetto/test/cts/test_apps/src/android/perfetto/cts \
+ external/perfetto/test/cts/test_apps/src/android/perfetto/cts/app \
+ external/rust/crates/ppv-lite86 \
+ frameworks/av/media/codec2/hidl/1.1/utils \
+ frameworks/base/media \
+ frameworks/base/services/autofill \
+ hardware/interfaces/biometrics/fingerprint/2.2 \
+ packages/modules/Permission/framework \
+ prebuilts/sdk/9 \
+ system/sepolicy/public/ppp.te

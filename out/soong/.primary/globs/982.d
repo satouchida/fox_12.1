@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/982: \
+ art/test/015-switch \
+ art/test/493-checker-inline-invoke-interface \
+ bionic/libc/kernel/uapi/linux/resource.h \
+ development/gsi/gsi_util/gsi_util/utils \
+ external/llvm/lib/Target/X86/MCTargetDesc \
+ external/perfetto/src/traced/probes/filesystem/testdata \
+ external/perfetto/src/traced/probes/filesystem/testdata/dir1 \
+ frameworks/base/libs/usb/api/test-current.txt \
+ frameworks/base/media/tests/EffectsTest \
+ frameworks/base/media/tests/EffectsTest/res \
+ frameworks/base/media/tests/EffectsTest/res/drawable \
+ frameworks/base/media/tests/EffectsTest/res/layout \
+ frameworks/base/media/tests/EffectsTest/res/raw \
+ frameworks/base/media/tests/EffectsTest/res/values \
+ frameworks/base/media/tests/EffectsTest/src \
+ frameworks/base/media/tests/EffectsTest/src/com \
+ frameworks/base/media/tests/EffectsTest/src/com/android \
+ frameworks/base/media/tests/EffectsTest/src/com/android/effectstest \
+ frameworks/base/packages/LocalTransport \
+ frameworks/base/tests/BandwidthTests/src \
+ frameworks/base/tests/BandwidthTests/src/com \
+ frameworks/base/tests/BandwidthTests/src/com/android \
+ frameworks/base/tests/BandwidthTests/src/com/android/tests \
+ frameworks/base/tests/BandwidthTests/src/com/android/tests/bandwidthenforcement \
+ frameworks/base/tests/UsbManagerTests/lib/src \
+ hardware/interfaces/audio/effect/4.0/xml \
+ hardware/interfaces/boot/1.2/default \
+ hardware/interfaces/renderscript/1.0 \
+ hardware/interfaces/wifi/supplicant/1.2/vts/functional \
+ packages/modules/Connectivity/tests/common \
+ packages/modules/Connectivity/tests/deflake \
+ prebuilts/sdk/8 \
+ system/apex/apexd/sysprop \
+ system/extras/f2fs_utils \
+ system/tools/aidl/build/aidl_api/test-piece-1/3 \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config

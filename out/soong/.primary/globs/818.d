@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/818: \
+ art/libnativebridge/tests \
+ art/test/1938-transform-abstract-single-impl/src \
+ art/test/1938-transform-abstract-single-impl/src/art \
+ art/test/530-checker-lse-simd/src \
+ art/test/931-agent-thread \
+ bionic/libc/kernel/uapi/linux/if_packet.h \
+ development/samples/StackWidget \
+ external/icu/android_icu4j/api/legacy_platform/removed.txt \
+ frameworks/base/cmds/hid/jni \
+ frameworks/base/cmds/uiautomator/cmds/uiautomator \
+ frameworks/base/core/tests/benchmarks \
+ frameworks/base/core/tests/coretests/apks/install_loc_unspecified \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto \
+ frameworks/native/cmds/servicemanager \
+ hardware/interfaces/audio/common/2.0 \
+ hardware/interfaces/automotive/audiocontrol/1.0/vts/functional \
+ hardware/interfaces/camera/metadata/3.3 \
+ hardware/interfaces/drm/1.1 \
+ hardware/interfaces/soundtrigger/2.0 \
+ hardware/interfaces/wifi/1.1 \
+ system/extras/tests/storage \
+ system/hardware/interfaces/keystore2/aidl \
+ system/timezone/testing/data/test3/apex \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_vintf_parcelable/1

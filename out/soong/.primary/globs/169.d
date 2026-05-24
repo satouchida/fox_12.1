@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/169: \
+ art/disassembler \
+ art/test/006-args/src \
+ art/test/140-dce-regression/src \
+ art/test/1986-structural-redefine-multi-thread-stack-scope/src \
+ art/test/446-checker-inliner2 \
+ art/test/500-instanceof/src \
+ art/test/573-checker-checkcast-regression \
+ art/test/705-register-conflict \
+ art/test/995-breakpoints-throw \
+ development/samples/ThemedNavBarKeyboard \
+ development/samples/ThemedNavBarKeyboard/res \
+ development/samples/ThemedNavBarKeyboard/res/xml \
+ development/samples/ThemedNavBarKeyboard/src \
+ development/samples/ThemedNavBarKeyboard/src/com \
+ development/samples/ThemedNavBarKeyboard/src/com/example \
+ development/samples/ThemedNavBarKeyboard/src/com/example/android \
+ development/samples/ThemedNavBarKeyboard/src/com/example/android/themednavbarkeyboard \
+ external/rust/crates/rand_core \
+ frameworks/av/media/codec2/fuzzer \
+ frameworks/base/media/lib/signer/java \
+ frameworks/base/media/lib/signer/java/com \
+ frameworks/base/media/lib/signer/java/com/android \
+ frameworks/base/media/lib/signer/java/com/android/mediadrm \
+ frameworks/base/media/lib/signer/java/com/android/mediadrm/signer \
+ frameworks/base/startop/view_compiler/dex_builder_test \
+ frameworks/base/tests/UsageStatsTest \
+ frameworks/base/tests/WindowAnimationJank/res \
+ frameworks/base/tests/WindowAnimationJank/res/layout \
+ frameworks/native/services/audiomanager \
+ hardware/interfaces/keymaster/4.1/default \
+ hardware/interfaces/thermal/1.0 \
+ packages/modules/StatsD/statsd/tools/localtools \
+ prebuilts \
+ system/sepolicy/public/hal_weaver.te \
+ tools/platform-compat/java/android/compat/annotation

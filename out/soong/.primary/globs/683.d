@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/683: \
+ art/libnativebridge/tests \
+ art/test/016-intern/src \
+ art/test/2023-InvariantLoops_typecast \
+ art/test/680-sink-regression/src \
+ bionic/libc/kernel/android/uapi/linux/compiler.h \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src \
+ frameworks/base/packages/EncryptedLocalTransport \
+ frameworks/base/packages/SettingsLib \
+ frameworks/base/tests/SmokeTest \
+ hardware/interfaces/audio/common/2.0 \
+ hardware/interfaces/camera/metadata/3.5 \
+ hardware/interfaces/tests/foo/1.0/default/lib \
+ packages/modules/Connectivity/tests/cts/hostside/app2 \
+ prebuilts \
+ prebuilts/vndk/v30 \
+ system/extras/tests/storage \
+ system/hardware/interfaces/keystore2/aidl \
+ system/sepolicy/reqd_mask \
+ system/timezone/apex/tests

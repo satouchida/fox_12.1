@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/239: \
+ art/test/168-vmstack-annotated/src \
+ art/test/577-checker-fp2int \
+ art/test/821-many-args \
+ bionic/libc/kernel/uapi/linux/mmc/ioctl.h \
+ bionic/libc/kernel/uapi/sound/skl-tplg-interface.h \
+ external/apache-harmony/NOTICE \
+ external/libdrm/tests/modetest/Android.sources.bp \
+ external/llvm/lib/Bitcode/Writer \
+ frameworks/av/drm/mediacas/plugins/mock \
+ frameworks/base/core/tests/mockingcoretests \
+ frameworks/base/core/tests/overlaytests/device \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/Overlay/res \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayWideBack/res \
+ frameworks/base/tests/CoreTests/android \
+ frameworks/base/tests/CoreTests/android/core \
+ frameworks/base/tests/LocationTracker \
+ frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1 \
+ hardware/interfaces/broadcastradio/common/utils2x \
+ hardware/interfaces/light/2.0 \
+ hardware/interfaces/soundtrigger/2.2 \
+ hardware/libhardware/modules/consumerir \
+ prebuilts \
+ system/apex/tests/src \
+ system/apex/tests/src/com \
+ system/apex/tests/src/com/android \
+ system/apex/tests/src/com/android/tests \
+ system/apex/tests/src/com/android/tests/apex \
+ system/apex/tests/src/com/android/tests/apex/host \
+ system/timezone/distro/core \
+ system/timezone/output_data/android \
+ system/tools/aidl/tests/android/aidl/tests/generic \
+ system/tools/hidl/test/export_test

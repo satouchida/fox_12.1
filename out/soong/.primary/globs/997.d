@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/997: \
+ art/libartbase/base/memory_tool.h \
+ art/test/1901-get-bytecodes \
+ art/test/1927-exception-event \
+ art/test/1992-retransform-no-such-field/src \
+ art/test/1992-retransform-no-such-field/src/art \
+ art/test/449-checker-bce \
+ art/tools/hiddenapi \
+ development/apps/WidgetPreview/res \
+ external/googletest/googlemock/test \
+ external/llvm/utils/TableGen \
+ external/oj-libjdwp \
+ frameworks/av/media/libmediatranscoding \
+ frameworks/base/samples/demo/haptic-assessment/src \
+ frameworks/base/samples/demo/haptic-assessment/src/com \
+ frameworks/base/samples/demo/haptic-assessment/src/com/example \
+ frameworks/base/samples/demo/haptic-assessment/src/com/example/android \
+ frameworks/base/samples/demo/haptic-assessment/src/com/example/android/hapticassessment \
+ frameworks/base/tests/JankBench \
+ frameworks/hardware/interfaces/sensorservice/1.0 \
+ hardware/interfaces/audio/6.0 \
+ hardware/interfaces/biometrics/fingerprint/aidl/default \
+ hardware/interfaces/neuralnetworks/1.1/utils \
+ hardware/interfaces/nfc/1.0 \
+ hardware/interfaces/radio/1.2 \
+ libcore/luni/src/test/filesystems/resources \
+ libcore/luni/src/test/filesystems/resources/META-INF \
+ libcore/luni/src/test/filesystems/resources/META-INF/services \
+ packages/modules/Connectivity/tests/cts/net/appForApi23 \
+ packages/providers/MediaProvider/tools/dialogs \
+ system/libhidl/transport/allocator/1.0 \
+ system/tools/hidl/hidl2aidl/test/3.0

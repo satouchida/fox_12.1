@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/390: \
+ art/test/061-out-of-memory \
+ art/test/132-daemon-locks-shutdown \
+ art/test/1906-suspend-list-me-first \
+ art/test/1932-monitor-events-misc \
+ art/test/1991-hello-structural-retransform \
+ art/test/411-optimizing-arith \
+ art/test/441-checker-inliner/src \
+ art/test/665-checker-simd-zero \
+ art/test/963-default-range-smali \
+ bionic/libc/kernel/uapi/asm-arm64/asm/sigcontext.h \
+ external/xz-embedded \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/res \
+ frameworks/base/apct-tests/perftests/multiuser \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/libs/input \
+ frameworks/base/packages/CompanionDeviceManager \
+ frameworks/base/services/tests/PackageManagerServiceTests/unit \
+ hardware/interfaces/boot/1.0 \
+ hardware/interfaces/boot/1.1/vts/functional \
+ hardware/interfaces/wifi/1.5 \
+ hardware/qcom-caf/bootctrl/1.2/impl \
+ packages/modules/SdkExtensions/tests/cts/Extensions \
+ prebuilts/build-tools/linux-x86/bin/m4 \
+ prebuilts/misc/common/robolectric \
+ system/libziparchive/include/ziparchive/zip_writer.h \
+ system/netd/server/aidl_api/netd_aidl_interface/current \
+ system/sepolicy/public/hal_allocator.te

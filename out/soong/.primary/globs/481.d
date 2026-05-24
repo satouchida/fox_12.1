@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/481: \
+ art/test/120-hashcode \
+ art/test/456-baseline-array-set \
+ art/test/505-simplifier-type-propagation \
+ art/test/514-shifts/src \
+ art/test/597-deopt-busy-loop \
+ art/test/939-hello-transformation-bcp \
+ bionic/libc/include/stdio.h \
+ bionic/libc/kernel/uapi/linux/sem.h \
+ development/samples/WeatherListWidget \
+ external/conscrypt/apex/com.android.conscrypt.pem \
+ external/libdrm/etnaviv \
+ external/llvm/lib/ProfileData/Coverage \
+ frameworks/av/media/libeffects/dynamicsproc/NOTICE \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms/src \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPerms/src/com/android/framework/externalsharedpermstestapp \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src \
+ frameworks/base/packages/BackupEncryption/test/robolectric-integration \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationTallOverlay/res \
+ frameworks/hardware/interfaces/stats/1.0/vts/functional \
+ hardware/interfaces/renderscript/1.0 \
+ hardware/interfaces/wifi/supplicant/1.2/vts/functional \
+ system/apex/apexd/apexd_testdata/com.android.apex.test_package.postinstall.pem \
+ system/sepolicy/vendor/hal_power_stats_default.te \
+ system/timezone/distro/tools

@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/868: \
+ art/test/1900-track-alloc \
+ art/test/473-checker-inliner-constants \
+ art/test/490-checker-inline/src \
+ art/test/590-checker-arr-set-null-regression \
+ art/test/617-clinit-oome \
+ bionic/libc/kernel/android/scsi/scsi/scsi_proto.h \
+ development/samples/StartingWindow \
+ external/icu/icu4c/source/i18n/numparse_compositions.h \
+ external/perfetto \
+ frameworks/av/media/libeffects/factory \
+ frameworks/base/cmds/settings \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp \
+ frameworks/base/media/lib/signer/api/test-current.txt \
+ frameworks/base/media/tests/MediaFrameworkTest/res \
+ frameworks/base/media/tests/MediaFrameworkTest/res/drawable-hdpi \
+ frameworks/base/media/tests/MediaFrameworkTest/res/drawable-mdpi \
+ frameworks/base/media/tests/MediaFrameworkTest/res/layout \
+ frameworks/base/media/tests/MediaFrameworkTest/res/raw \
+ frameworks/base/media/tests/MediaFrameworkTest/res/values \
+ frameworks/base/media/tests/MediaFrameworkTest/res/xml \
+ frameworks/base/packages/SimAppDialog \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationHoleOverlay \
+ hardware/interfaces/power/1.2 \
+ hardware/interfaces/vibrator/aidl \
+ packages/modules/IPsec/api/module-lib-removed.txt \
+ system/core/trusty/keymaster/fuzz \
+ system/sepolicy/private/hidl_lazy_test_server.te \
+ system/tools/xsdc/utils

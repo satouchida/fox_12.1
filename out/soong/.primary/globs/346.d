@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/346: \
+ art/libartbase/base/logging.h \
+ art/test/025-access-controller \
+ art/test/040-miranda/src \
+ art/test/101-fibonacci \
+ art/test/421-exceptions \
+ art/test/422-instanceof \
+ art/test/476-clinit-inline-static-invoke \
+ art/test/548-checker-inlining-and-dce/src \
+ art/test/610-arraycopy \
+ art/test/Interfaces \
+ bionic/libc/kernel/uapi/linux/isdn/capicmd.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_comment.h \
+ bionic/libc/kernel/uapi/linux/usb/gadgetfs.h \
+ bootable/recovery/updater_sample \
+ development/samples/AccelerometerPlay \
+ frameworks/av/services/audiopolicy/tests \
+ frameworks/base/packages/SettingsLib/BarChartPreference \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationCornerOverlay \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne/res \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne/res/layout \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne/res/values \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current/android \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current/android/frameworks \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current/android/frameworks/automotive \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current/android/frameworks/automotive/powerpolicy \
+ hardware/interfaces/audio/6.0/config \
+ hardware/interfaces/power/1.0/vts/functional \
+ prebuilts \
+ system/timezone \
+ system/timezone/input_tools/android/tzids

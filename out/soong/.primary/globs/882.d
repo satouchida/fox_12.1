@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/882: \
+ art/openjdkjvmti \
+ art/test/507-referrer \
+ art/test/597-deopt-new-string/src \
+ art/test/693-vdex-inmem-loader-evict \
+ art/tools \
+ bionic/libc/kernel/uapi/linux/cfm_bridge.h \
+ build/make/tools/releasetools \
+ development/samples/WiFiDirectServiceDiscovery/res \
+ development/samples/WiFiDirectServiceDiscovery/res/drawable-hdpi \
+ development/samples/WiFiDirectServiceDiscovery/res/drawable-ldpi \
+ development/samples/WiFiDirectServiceDiscovery/res/drawable-mdpi \
+ development/samples/WiFiDirectServiceDiscovery/res/drawable-xhdpi \
+ development/samples/WiFiDirectServiceDiscovery/res/layout \
+ development/samples/WiFiDirectServiceDiscovery/res/values \
+ external/icu/icu4c/source/i18n/unicode/measfmt.h \
+ external/zopfli/NOTICE \
+ frameworks/av/media/libshmem \
+ frameworks/base/core/sysprop \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Internal/src \
+ frameworks/base/tools/protologtool/src \
+ hardware/libhardware/modules/audio \
+ libnativehelper/header_only_include/nativehelper/scoped_utf_chars.h \
+ system/core/libusbhost \
+ system/sepolicy/private/compat/26.0/26.0.ignore.cil \
+ system/sepolicy/reqd_mask

@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/178: \
+ art/libartbase/base/scoped_arena_containers.h \
+ art/test/1989-transform-bad-monitor \
+ art/test/420-const-class/src \
+ art/test/905-object-free \
+ bionic/libc/include/sys/limits.h \
+ bionic/libc/kernel/uapi/linux/bpf_common.h \
+ bionic/libstdc++/include \
+ external/noto-fonts/other-vf \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v2 \
+ frameworks/base/tests/AmSlam \
+ frameworks/base/tests/AmSlam/res \
+ frameworks/base/tests/AmSlam/res/layout \
+ frameworks/base/tests/AmSlam/res/mipmap-hdpi \
+ frameworks/base/tests/AmSlam/res/mipmap-mdpi \
+ frameworks/base/tests/AmSlam/res/mipmap-xhdpi \
+ frameworks/base/tests/AmSlam/res/mipmap-xxhdpi \
+ frameworks/base/tests/AmSlam/res/mipmap-xxxhdpi \
+ frameworks/base/tests/AmSlam/res/values \
+ frameworks/base/tests/AmSlam/res/values-w820dp \
+ frameworks/base/tests/AmSlam/src \
+ frameworks/base/tests/AmSlam/src/test \
+ frameworks/base/tests/AmSlam/src/test/amslam \
+ frameworks/base/tests/AmSlam/src/test/amslam/subreceivers \
+ frameworks/base/tests/BootImageProfileTest/AndroidTest.xml \
+ hardware/interfaces/biometrics/fingerprint/2.2 \
+ hardware/interfaces/dumpstate/1.1/vts/functional \
+ hardware/interfaces/tv/tuner/1.1/vts/functional \
+ prebuilts/sdk/current/system \
+ system/core/trusty/apploader \
+ system/sepolicy/public \
+ system/sepolicy/vendor/vendor_install_recovery.te \
+ vendor/qcom/opensource/interfaces/btconfigstore/1.0

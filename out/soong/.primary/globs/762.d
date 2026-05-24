@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/762: \
+ art/test/1910-transform-with-default \
+ art/test/640-checker-integer-valueof \
+ art/test/662-regression-alias \
+ art/test/992-source-data \
+ bionic/libc/kernel/uapi/asm-x86/asm/byteorder.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_connlimit.h \
+ development/samples/SipDemo \
+ external/conscrypt/apex/com.android.conscrypt.avbpubkey \
+ external/rust/crates/rustc-hash \
+ frameworks/av/media/extractors/flac \
+ frameworks/av/media/extractors/mp3 \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/Car \
+ frameworks/base/core/tests/coretests/apks/overlay_config \
+ frameworks/base/media/lib/signer \
+ hardware/interfaces/audio/common/7.0 \
+ hardware/interfaces/automotive/sv/1.0/default \
+ hardware/interfaces/biometrics/fingerprint/2.1/vts/functional \
+ hardware/interfaces/wifi/supplicant/1.1/vts/functional \
+ packages/modules/StatsD/tests/apps/statsdapp \
+ system/apex/apexd/apexd_testdata/com.android.apex.test_package.postinstall.avbpubkey \
+ system/sepolicy/public/hal_bootctl.te \
+ system/tools/hidl/lint/lints \
+ system/tools/xsdc/tests/resources/predefined_types

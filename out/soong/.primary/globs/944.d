@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/944: \
+ art/test/489-current-method-regression \
+ art/test/997-single-step \
+ bionic/libc/kernel/uapi/linux/virtio_vsock.h \
+ frameworks/av/media/libstagefright/flac/dec/NOTICE \
+ frameworks/base/TestProtoLibraries.bp \
+ frameworks/base/cmds/idmap2 \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocVersionedTestApp_v1 \
+ frameworks/base/native/android/tests/activitymanager/nativeTests \
+ frameworks/base/packages/Shell/tests/src \
+ frameworks/base/packages/Shell/tests/src/com \
+ frameworks/base/packages/Shell/tests/src/com/android \
+ frameworks/base/packages/Shell/tests/src/com/android/shell \
+ frameworks/base/packages/overlays/NavigationBarMode2ButtonOverlay/res \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests \
+ frameworks/base/startop/view_compiler \
+ frameworks/base/telephony/java \
+ frameworks/base/tests/BatteryWaster \
+ hardware/interfaces/audio/common/7.0/example \
+ hardware/interfaces/automotive/occupant_awareness/aidl/vts/functional \
+ hardware/libhardware/modules/vr \
+ packages/modules/Scheduling/tests/unittests/src \
+ packages/modules/Scheduling/tests/unittests/src/com \
+ packages/modules/Scheduling/tests/unittests/src/com/android \
+ packages/modules/Scheduling/tests/unittests/src/com/android/server \
+ packages/modules/Scheduling/tests/unittests/src/com/android/server/scheduling \
+ packages/modules/StatsD/apex/tests/libstatspull \
+ prebuilts/sdk/21 \
+ system/core/run-as/NOTICE \
+ system/core/trusty/keymaster/fuzz/corpus \
+ system/sepolicy/vendor/hal_usb_default.te \
+ tools/platform-compat/javatest/com/android/annotationvisitor

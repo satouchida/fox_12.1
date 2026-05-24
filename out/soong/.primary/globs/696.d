@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/696: \
+ art/test/1907-suspend-list-self-twice \
+ art/test/626-set-resolved-string \
+ art/test/674-hotness-compiled \
+ art/test/707-checker-invalid-profile \
+ bootable/recovery/libpixelflinger \
+ development/apps/WidgetPreview \
+ development/samples/KeyChainDemo/assets \
+ external/e2fsprogs/lib \
+ external/libdrm/libkms \
+ external/nos/host/generic/libnos/generator \
+ frameworks/base/core/tests/coretests/BinderProxyCountingTestApp \
+ frameworks/base/core/tests/systemproperties \
+ frameworks/base/services/tests/servicestests/test-apps/PackageParserApp \
+ frameworks/native/libs/gui \
+ frameworks/native/opengl/tests/gl_jni \
+ frameworks/native/services/sensorservice/tests \
+ hardware/interfaces/gnss/measurement_corrections/1.1 \
+ hardware/interfaces/tv/tuner/1.0/vts/functional \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/6 \
+ prebuilts/misc/common/asm \
+ system/core/libstats/pull_rust \
+ system/core/libutils/NOTICE \
+ system/core/trusty/fuzz/test \
+ system/sepolicy/private/sgdisk.te \
+ system/sepolicy/public \
+ system/tools/hidl/c2hal \
+ system/tools/hidl/hidl2aidl/test/1.2

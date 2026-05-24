@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/914: \
+ art/test/013-math2/src \
+ art/test/072-precise-gc \
+ art/test/125-gc-and-classloading \
+ art/test/473-remove-dead-block \
+ art/test/568-checker-onebit \
+ art/test/572-checker-array-get-regression \
+ art/test/997-single-step/src \
+ development/samples/InlineFillService \
+ development/samples/LunarLander/res \
+ frameworks/av/media/libheif \
+ frameworks/base/cmds/vr \
+ frameworks/base/core/tests/bluetoothtests \
+ frameworks/base/mime/java \
+ frameworks/base/native/android \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src \
+ frameworks/base/tests/BiDiTests \
+ frameworks/base/tests/testables/tests \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/vts \
+ hardware/interfaces/broadcastradio/2.0/vts/functional \
+ hardware/interfaces/camera/metadata/3.2 \
+ hardware/interfaces/tests/baz/1.0/default \
+ libcore/luni/src/test/java/libcore/javax/net/ssl \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/8 \
+ system/core/fastboot \
+ system/extras/profcollectd/libprofcollectd/bindings/libflags \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4 \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/vendor \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/vendor/qti \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/vendor/qti/hardware \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/vendor/qti/hardware/display \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/vendor/qti/hardware/display/config

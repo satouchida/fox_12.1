@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/783: \
+ art/test/1920-suspend-native-monitor \
+ art/test/1961-obsolete-jit-multithread \
+ art/test/1988-multi-structural-redefine \
+ art/test/680-checker-deopt-dex-pc-0/src \
+ art/test/945-obsolete-native \
+ bionic/libc/kernel/uapi/linux/tc_ematch/tc_em_text.h \
+ external/icu/icu4c/source/common/bytesinkutil.h \
+ external/llvm/NOTICE \
+ frameworks/av/media/codec2/vndk \
+ frameworks/av/media/codecs/amrnb/enc/test \
+ frameworks/base/core/jni/NOTICE \
+ frameworks/native/opengl/tests/testLatency \
+ hardware/interfaces/bluetooth/1.0/vts/functional \
+ hardware/interfaces/thermal/1.0/vts/functional \
+ hardware/interfaces/tv/cec/1.0/vts/functional \
+ hardware/interfaces/usb/1.2 \
+ libnativehelper/tests/jni_gtest \
+ packages/modules/adb \
+ packages/modules/adb/tls/tests \
+ prebuilts/sdk/2/public/api \
+ prebuilts/sdk/31/test/api \
+ prebuilts/sdk/current/androidx \
+ system/core/debuggerd/crasher \
+ system/libhidl/transport/token/1.0/utils \
+ system/libufdt/tests/src \
+ system/memory/libmeminfo/vts \
+ test/vts/testcases/host/fastboot_test/src \
+ .

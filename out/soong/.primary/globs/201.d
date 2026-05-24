@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/201: \
+ art/test/072-precise-gc \
+ art/test/080-oom-fragmentation \
+ art/test/101-fibonacci \
+ art/test/125-gc-and-classloading \
+ art/test/473-remove-dead-block \
+ art/test/559-checker-rtp-ifnotnull/src \
+ art/test/646-checker-arraycopy-large-cst-pos \
+ bionic/libc/include/sys/swap.h \
+ bionic/libc/kernel/android/uapi/linux/compiler_types.h \
+ development/apps/SdkSetup \
+ development/samples/InlineFillService \
+ external/icu/icu4c/source/common/unicode/udata.h \
+ frameworks/base/samples/demo/haptic-assessment/res \
+ frameworks/base/samples/demo/haptic-assessment/res/drawable \
+ frameworks/base/samples/demo/haptic-assessment/res/drawable-v24 \
+ frameworks/base/samples/demo/haptic-assessment/res/layout \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-anydpi-v26 \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-hdpi \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-mdpi \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-xhdpi \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-xxhdpi \
+ frameworks/base/samples/demo/haptic-assessment/res/mipmap-xxxhdpi \
+ frameworks/base/samples/demo/haptic-assessment/res/values \
+ frameworks/base/services/people \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC \
+ frameworks/base/tests/ServiceCrashTest \
+ hardware/interfaces/bluetooth/audio/2.1 \
+ hardware/interfaces/camera/device/3.3 \
+ hardware/interfaces/vibrator/1.2 \
+ libcore/luni/src/test/annotations \
+ packages/modules/Scheduling/tests/hostsidetests/AndroidTest.xml \
+ packages/providers/MediaProvider/errorprone \
+ prebuilts/sdk/29/public \
+ system/sepolicy/vendor/hal_cas_default.te \
+ vendor/qcom/opensource/interfaces/display/mapperextensions/1.2

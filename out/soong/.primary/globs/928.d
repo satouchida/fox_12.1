@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/928: \
+ art/test/422-instanceof/src \
+ art/test/478-checker-inliner-nested-loop \
+ art/test/711-checker-type-conversion \
+ bionic/libc/kernel/uapi/linux/openvswitch.h \
+ build/soong/scripts \
+ external/sqlite/dist \
+ frameworks/av/media/libshmem \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Internal \
+ frameworks/base/packages/ExternalStorageProvider/tests \
+ frameworks/base/test-mock/api/removed.txt \
+ frameworks/base/tests/SystemMemoryTest/host \
+ frameworks/base/tests/utils/StubIME/res \
+ frameworks/base/tests/utils/StubIME/res/xml \
+ frameworks/base/tools/protologtool \
+ hardware/interfaces/audio/common/all-versions/default/service \
+ hardware/interfaces/wifi/1.3/vts/functional \
+ system/core/trusty/storage/lib \
+ system/libhidl/transport/manager/1.0 \
+ system/sepolicy/private/compat/30.0/30.0.cil \
+ system/sepolicy/public/kernel.te \
+ test/vts/drivers/hal/libdatatype \
+ vendor/qcom/opensource/interfaces/bluetooth_audio/1.0

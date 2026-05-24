@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/774: \
+ art \
+ art/test/033-class-init-deadlock \
+ art/test/429-ssa-builder/src \
+ art/test/562-bce-preheader \
+ bionic/libc/kernel/uapi/asm-generic/types.h \
+ bionic/libc/kernel/uapi/linux/media.h \
+ bionic/libc/kernel/uapi/video/sisfb.h \
+ external/icu/icu4c/source/i18n/unicode/timezone.h \
+ external/llvm/lib/Target/AArch64/TargetInfo \
+ external/tinyxml2/resources \
+ external/tinyxml2/resources/out \
+ frameworks/av/media/libstagefright/foundation/tests \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Auto \
+ frameworks/base/libs/WindowManager/Shell/tests/flicker/test-apps/flickerapp \
+ frameworks/native \
+ frameworks/native/libs/gui/tests/AndroidTest.xml \
+ hardware/interfaces/camera/metadata/3.3 \
+ prebuilts/sdk/16 \
+ system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/current \
+ system/linkerconfig/contents/context \
+ system/tools/hidl/test/java_partial_test

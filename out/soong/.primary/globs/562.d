@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/562: \
+ art/test/128-reg-spill-on-implicit-nullcheck \
+ art/test/409-materialized-condition \
+ art/test/646-checker-arraycopy-large-cst-pos/src \
+ bionic/libc/kernel/uapi/linux/mpls.h \
+ bionic/libc/kernel/uapi/linux/usb/functionfs.h \
+ external/icu/icu4c/source/i18n/unicode/smpdtfmt.h \
+ frameworks/av/media/libeffects/lvm/lib/Bass/src \
+ frameworks/av/media/libmediatranscoding/transcoder \
+ frameworks/base/packages/SoundPicker \
+ frameworks/base/tests/AppLaunchWear \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC/src \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC/src/com \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC/src/com/android \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC/src/com/android/dummydpc \
+ frameworks/base/tests/ServiceCrashTest/src \
+ frameworks/base/tests/ServiceCrashTest/src/com \
+ frameworks/base/tests/ServiceCrashTest/src/com/android \
+ frameworks/base/tests/ServiceCrashTest/src/com/android/tests \
+ frameworks/base/tests/ServiceCrashTest/src/com/android/tests/servicecrashtest \
+ frameworks/native/libs/binderthreadstate \
+ frameworks/opt/telephony/testing \
+ hardware/interfaces/security/secureclock/aidl \
+ packages/modules/Connectivity/framework/src \
+ packages/modules/Connectivity/framework/src/android \
+ packages/modules/Connectivity/framework/src/android/net \
+ packages/modules/Connectivity/framework/src/android/net/apf \
+ packages/modules/Connectivity/framework/src/android/net/util \
+ packages/modules/Connectivity/tests/integration/res \
+ packages/providers/MediaProvider/tests/client \
+ prebuilts/gcc/linux-x86/host \
+ prebuilts/misc/common/robolectric/4.5.1 \
+ system/extras/runconuid \
+ vendor \
+ vendor/qcom/opensource/interfaces/camera/device/1.0 \
+ vendor/qcom/opensource/interfaces/display/config/1.15

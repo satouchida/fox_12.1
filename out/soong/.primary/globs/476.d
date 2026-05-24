@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/476: \
+ art/test/562-bce-preheader/src \
+ art/test/625-checker-licm-regressions \
+ art/test/919-obsolete-fields \
+ bionic/libc/include/bits/wait.h \
+ bootable/recovery/recovery_ui \
+ development/apps/BuildWidget \
+ development/vndk/tools/header-checker \
+ frameworks/av/media/codecs/amrwb/enc/fuzzer \
+ frameworks/base/apct-tests/perftests/core/apps/overlay \
+ frameworks/base/packages/ExternalStorageProvider/tests \
+ frameworks/base/services/tests/uiservicestests \
+ frameworks/base/startop/iorap \
+ frameworks/hardware/interfaces/sensorservice/libsensorndkbridge \
+ hardware/interfaces/media/c2/1.2 \
+ hardware/interfaces/radio/1.0/vts/functional \
+ prebuilts/sdk/32/public/api \
+ prebuilts/sdk/5/public/api \
+ system/sepolicy/private/blkid_untrusted.te \
+ system/sepolicy/private/service.te \
+ system/tools/aidl/build/aidl_api/test-piece-3/current \
+ system/tools/aidl/build/aidl_api/test-piece-3/current/other_package \
+ vendor

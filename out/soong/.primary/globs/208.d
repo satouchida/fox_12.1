@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/208: \
+ art/libartbase/base/atomic.h \
+ art/test/037-inherit \
+ art/test/045-reflect-array \
+ art/test/1975-hello-structural-transformation/src \
+ art/test/302-float-conversion \
+ art/test/476-checker-ctor-fence-redun-elim \
+ art/test/566-polymorphic-inlining \
+ art/test/989-method-trace-throw \
+ development/samples/SpellChecker/HelloSpellChecker \
+ external/icu/icu4c/source/common/sharedobject.h \
+ external/python/cpython2/Lib/plat-linux2 \
+ frameworks/base/cmds/am/NOTICE \
+ frameworks/base/core/tests/PackageInstallerSessions/src \
+ frameworks/base/core/tests/PackageInstallerSessions/src/android \
+ frameworks/base/core/tests/PackageInstallerSessions/src/android/content \
+ frameworks/base/core/tests/PackageInstallerSessions/src/android/content/pm \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp \
+ frameworks/base/packages/SettingsLib/ActionBarShadow \
+ frameworks/base/tests/OdmApps/app \
+ frameworks/native/services/gpuservice/tests/unittests \
+ frameworks/native/services/surfaceflinger/tests/fakehwc \
+ hardware/interfaces/bluetooth/1.1/default \
+ hardware/interfaces/wifi/1.4 \
+ packages/modules/adb/tools \
+ prebuilts \
+ system/tools/hidl/lint/test

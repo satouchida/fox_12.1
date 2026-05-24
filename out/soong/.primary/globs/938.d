@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/938: \
+ art/test/021-string2 \
+ art/test/2028-MultiBackward/src \
+ art/test/521-checker-array-set-null \
+ art/test/559-bce-ssa \
+ art/test/704-multiply-accumulate/src \
+ development/samples/USB/MissileLauncher/res \
+ development/samples/USB/MissileLauncher/res/layout \
+ development/samples/USB/MissileLauncher/res/values \
+ development/samples/USB/MissileLauncher/res/xml \
+ frameworks/base/services/robotests/backup \
+ frameworks/base/tests/AccessoryDisplay/common \
+ frameworks/base/tests/TtsTests \
+ hardware/interfaces/broadcastradio/2.0 \
+ hardware/interfaces/ir/1.0/vts/functional \
+ hardware/interfaces/radio/config/1.0/vts/functional \
+ hardware/interfaces/security/keymint/aidl/default \
+ packages/modules/StatsD/lib/libkll/encoding \
+ packages/modules/common \
+ prebuilts/misc/common/atf \
+ system/extras/slideshow/NOTICE \
+ system/extras/tests/binder/benchmarks

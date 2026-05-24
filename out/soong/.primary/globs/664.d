@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/664: \
+ art/test/017-float \
+ art/test/1931-monitor-events/src \
+ art/test/464-checker-inline-sharpen-calls \
+ art/test/479-regression-implicit-null-check/src \
+ bionic/libc/include/bits/fortify/unistd.h \
+ bionic/libc/kernel/uapi/linux/fd.h \
+ bionic/libc/kernel/uapi/rdma/ib_user_verbs.h \
+ bionic/libc/kernel/uapi/sound/firewire.h \
+ development/apps/SettingInjectorSample/res \
+ development/apps/SettingInjectorSample/res/drawable-hdpi \
+ development/apps/SettingInjectorSample/res/drawable-mdpi \
+ development/apps/SettingInjectorSample/res/drawable-xhdpi \
+ development/apps/SettingInjectorSample/res/drawable-xxhdpi \
+ development/apps/SettingInjectorSample/res/layout \
+ development/apps/SettingInjectorSample/res/values \
+ development/apps/SettingInjectorSample/res/xml \
+ external/fec/NOTICE \
+ frameworks/base/packages/BackupEncryption/test/robolectric-integration/src \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/src \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/src/com \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/src/com/android \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/src/com/android/settingslib/collapsingtoolbar \
+ frameworks/base/packages/StatementService/res \
+ frameworks/base/services/translation \
+ hardware/interfaces/gnss/common/utils/default \
+ prebuilts/sdk/29/system-server/api \
+ prebuilts/vndk/v31 \
+ system/core/property_service/libpropertyinfoparser

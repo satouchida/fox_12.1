@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/332: \
+ art/libartbase/base/to_str.h \
+ art/test/107-int-math2 \
+ art/test/122-npe \
+ art/test/1903-suspend-self \
+ art/test/1923-frame-pop \
+ art/test/436-shift-constant \
+ art/test/923-monitors \
+ bionic/libc/kernel/uapi/drm/vgem_drm.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_NFQUEUE.h \
+ bionic/libc/kernel/uapi/sound/compress_params.h \
+ build/make/tools/zipalign \
+ development/samples/SpellChecker/HelloSpellChecker \
+ development/samples/VoiceRecognitionService/src \
+ external/nos/host/generic/libnos_datagram \
+ frameworks/av/drm/mediacas/plugins/clearkey \
+ frameworks/av/media/libmedia/tests/fuzzer \
+ frameworks/base/packages/EasterEgg \
+ frameworks/base/packages/services/CameraExtensionsProxy/src \
+ frameworks/base/tools/obbtool \
+ frameworks/native/opengl/tests/hwc \
+ hardware/interfaces/audio/effect/5.0/xml \
+ hardware/interfaces/automotive/sv/1.0 \
+ hardware/interfaces/tv/input/1.0/vts/functional \
+ hardware/interfaces/wifi/supplicant/1.3/vts/functional \
+ packages/modules/Connectivity/tests/cts/hostside/app/src \
+ packages/modules/Connectivity/tests/cts/hostside/app/src/com \
+ packages/modules/Connectivity/tests/cts/hostside/app/src/com/android \
+ packages/modules/Connectivity/tests/cts/hostside/app/src/com/android/cts \
+ packages/modules/Connectivity/tests/cts/hostside/app/src/com/android/cts/net \
+ packages/modules/Connectivity/tests/cts/hostside/app/src/com/android/cts/net/hostside \
+ packages/modules/Gki \
+ system/core/fs_mgr/tests \
+ system/core/libsystem \
+ system/libbase/include/android-base/process.h \
+ vendor/qcom/opensource/interfaces/debugutils/1.0

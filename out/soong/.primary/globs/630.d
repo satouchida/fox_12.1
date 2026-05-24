@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/630: \
+ art/test/101-fibonacci \
+ art/test/2022-Invariantloops \
+ art/test/2026-DifferentMemoryLSCouples \
+ bionic/libc/kernel/uapi/asm-generic/mman-common.h \
+ bionic/libc/kernel/uapi/drm/v3d_drm.h \
+ development/apps/SdkSetup/NOTICE \
+ external/icu/icu4c/source/tools/ctestfw \
+ frameworks/av/media/libstagefright/mpeg2ts \
+ frameworks/av/media/libwatchdog \
+ frameworks/base/apex/media \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp/src \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp/src/com/android/framework/externallocallpermstestapp \
+ frameworks/base/services/midi/java \
+ frameworks/base/services/midi/java/com \
+ frameworks/base/services/midi/java/com/android \
+ frameworks/base/services/midi/java/com/android/server \
+ frameworks/base/services/midi/java/com/android/server/midi \
+ frameworks/base/services/people \
+ frameworks/base/services/tests/PackageManagerServiceTests/appenumeration \
+ frameworks/base/tests/UsesFeature2Test \
+ frameworks/native/libs/vr/libdvr/tests \
+ libcore/luni/src/test/annotations \
+ packages/modules/StatsD/service \
+ prebuilts/sdk/20 \
+ system/extras/tests/tcp_nuke_addr \
+ system/sepolicy/private/genfs_contexts \
+ system/sepolicy/public/hal_nfc.te \
+ vendor/qcom/opensource/interfaces/servicetracker/1.2

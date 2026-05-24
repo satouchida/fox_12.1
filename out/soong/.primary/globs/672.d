@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/672: \
+ art/libartbase/base/unix_file/random_access_file_utils.h \
+ art/test/1928-exception-event-exception/src \
+ art/test/660-checker-simd-sad/src \
+ art/test/730-checker-inlining-super \
+ development/samples/LunarLander/tests/src \
+ external/icu/icu4c/source/common/cmemory.h \
+ external/icu/icu4c/source/common/ucln.h \
+ frameworks/base/cmds/idmap2 \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocVersionedTestApp_v1 \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL \
+ frameworks/base/native/android/tests/activitymanager/nativeTests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/Overlay/res \
+ frameworks/base/startop/view_compiler \
+ frameworks/base/telephony/java \
+ frameworks/base/tests/BatteryWaster \
+ frameworks/native/opengl/tests/gldual \
+ frameworks/native/opengl/tests/gldual/jni \
+ frameworks/native/opengl/tests/gldual/res \
+ frameworks/native/opengl/tests/gldual/res/layout \
+ frameworks/native/opengl/tests/gldual/res/values \
+ frameworks/native/opengl/tests/gldual/src \
+ frameworks/native/opengl/tests/gldual/src/com \
+ frameworks/native/opengl/tests/gldual/src/com/android \
+ frameworks/native/opengl/tests/gldual/src/com/android/gldual \
+ hardware/interfaces/audio/common/7.0/example \
+ hardware/interfaces/tetheroffload/config/1.0 \
+ hardware/interfaces/tetheroffload/config/1.0/vts/functional \
+ hardware/libhardware/modules/vr \
+ prebuilts/sdk/25/system/api \
+ prebuilts/sdk/9/public/api \
+ system/extras/profcollectd/libprofcollectd/bindings/libbase \
+ system/libhidl/libhidlmemory \
+ system/tools/aidl/build/aidl_api/test-piece-3/current \
+ tools/platform-compat/javatest/com/android/annotationvisitor \
+ vendor

@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/802: \
+ art/libnativebridge/tests \
+ art/test/1339-dead-reference-safe \
+ art/test/422-instanceof \
+ art/test/931-agent-thread \
+ external/grpc-grpc-java/context \
+ external/icu/icu4c/source/i18n/csrmbcs.h \
+ external/icu/icu4c/source/i18n/unicode/ureldatefmt.h \
+ frameworks/av/media/mediaserver/NOTICE \
+ frameworks/base/cmds/hid/jni \
+ frameworks/base/cmds/uiautomator/cmds/uiautomator \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Internal \
+ frameworks/base/packages/services/CameraExtensionsProxy/src \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com/android \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com/android/cameraextensions \
+ frameworks/base/tests/NullHomeTest \
+ hardware/interfaces/audio/common/2.0 \
+ hardware/interfaces/automotive/audiocontrol/1.0/vts/functional \
+ hardware/interfaces/secure_element/1.2 \
+ prebuilts \
+ prebuilts/sdk/current/androidx \
+ system/extras/tests/storage \
+ system/hardware/interfaces/keystore2/aidl \
+ system/tools/hidl/test/system_api_test

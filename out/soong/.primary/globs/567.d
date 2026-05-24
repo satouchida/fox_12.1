@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/567: \
+ art/test/1982-no-virtuals-structural-redefinition \
+ art/test/422-type-conversion \
+ art/test/581-rtp \
+ bionic/libc/kernel/uapi/linux/qrtr.h \
+ bionic/libc/kernel/uapi/linux/v4l2-mediabus.h \
+ development/samples/VoicemailProviderDemo/NOTICE \
+ external/icu/icu4c/source/test/cintltst \
+ frameworks/av/media/libstagefright/codecs/aacdec \
+ frameworks/base/packages/SettingsLib/SettingsSpinner/src \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com/android \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com/android/server \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com/android/server/pm \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com/android/server/pm/test \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests/src/com/android/server/pm/test/override \
+ frameworks/base/services/tests/mockingservicestests/jni \
+ frameworks/native/services/utils/tests \
+ hardware/interfaces/automotive/audiocontrol/aidl \
+ hardware/interfaces/tests/bar/1.0 \
+ hardware/interfaces/usb/gadget/1.1/default/lib \
+ hardware/interfaces/vr/1.0/default \
+ hardware/libhardware/modules/camera/3_0 \
+ packages/modules/SdkExtensions/framework/api/system-current.txt \
+ packages/modules/common/build/allowed_deps.txt \
+ system/ca-certificates/google \
+ system/core/rootdir \
+ system/extras/alloc-stress \
+ system/sepolicy/vendor \
+ system/tools/aidl/build/aidl_api/test-piece-2/current \
+ system/tools/aidl/build/aidl_api/test-piece-2/current/some_package \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/3

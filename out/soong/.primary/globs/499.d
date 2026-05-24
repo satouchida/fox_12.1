@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/499: \
+ art/test/1953-pop-frame/src \
+ art/test/1953-pop-frame/src/art \
+ art/test/1960-checker-bounds-codegen \
+ art/tools/jvmti-agents/enable-vlog \
+ development/apps/SdkSetup \
+ external/icu/icu4c/source/i18n/unicode/utmscale.h \
+ external/rust/crates/hashlink \
+ frameworks/av/media/codecs/m4v_h263/enc/test \
+ frameworks/av/media/libmedia/tests/codeclist \
+ frameworks/av/services/audiopolicy/engine/config/tests/resources \
+ frameworks/base/packages/SettingsLib/SchedulesProvider \
+ frameworks/base/tests/BiDiTests/res \
+ frameworks/hardware/interfaces/cameraservice/device/2.1 \
+ frameworks/native/libs/gui/sysprop \
+ frameworks/native/services/inputflinger/sysprop \
+ frameworks/native/services/vr/bufferhubd \
+ hardware/interfaces/soundtrigger/2.3 \
+ hardware/interfaces/wifi/1.2 \
+ prebuilts/sdk/31/public/api \
+ prebuilts/sdk/6/public/api \
+ prebuilts/sdk/current/androidx-legacy \
+ system/apex/apexd/apexd_testdata \
+ system/gsid \
+ system/timezone/output_data/iana \
+ system/tools/aidl/build/tests_transitive_parcel/a

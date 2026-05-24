@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/885: \
+ art/runtime \
+ art/test/993-breakpoints \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_NFLOG.h \
+ bionic/libc/kernel/uapi/linux/rpmsg.h \
+ external/grpc-grpc-java/context \
+ external/icu/icu4c/source/common/unicode/std_string.h \
+ external/llvm/lib/Target/AArch64 \
+ external/nos/host/generic/nugget/proto/nugget/app/weaver \
+ frameworks/base/apct-tests/perftests/autofill \
+ frameworks/base/media/lib/signer/api/current.txt \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src/com \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src/com/android \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src/com/android/systemui \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src/com/android/systemui/plugin \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/src/com/android/systemui/plugin/testoverlayplugin \
+ frameworks/base/services/tests/servicestests/aidl \
+ frameworks/base/services/tests/servicestests/test-apps/PackageParserApp/res \
+ frameworks/native/opengl/tests/gl_jni/res \
+ frameworks/native/services/utils \
+ hardware/interfaces/automotive/vehicle/2.0 \
+ hardware/interfaces/gnss/2.1 \
+ hardware/interfaces/tests/memory/1.0 \
+ packages/modules/DnsResolver/tests/dns_metrics_listener \
+ packages/modules/Permission/service/api/system-server-current.txt \
+ packages/providers/MediaProvider/tests/client \
+ sdk/dumpeventlog/NOTICE \
+ system/extras/toolchain-extras \
+ system/libbase/include/android-base/off64_t.h \
+ system/sepolicy/public/fastbootd.te \
+ system/unwinding/libunwindstack/tests/files/offline/jit_debug_arm \
+ tools/platform-compat/java/android/compat/testing \
+ vendor/qcom/opensource/interfaces/display/config/1.16

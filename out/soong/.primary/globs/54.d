@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/54: \
+ art/dex2oat \
+ art/test/1951-monitor-enter-no-suspend \
+ art/test/2019-constantcalculationsinking/src \
+ art/test/476-checker-ctor-memory-barrier \
+ art/tools/ahat/src \
+ art/tools/jfuzz \
+ external/apache-xml/NOTICE \
+ external/clang/lib/StaticAnalyzer/Checkers \
+ external/clang/lib/Tooling \
+ frameworks/av/media/codec2/faultinjection \
+ frameworks/av/media/libstagefright/renderfright \
+ frameworks/av/media/libstagefright/timedtext \
+ frameworks/base/apex/jobscheduler/service \
+ frameworks/base/packages/SettingsLib/SettingsTransition \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayNarrowBack \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp/src \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp/src/com \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp/src/com/android \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp/src/com/android/apkverity \
+ frameworks/base/tests/testables/tests/src \
+ frameworks/base/tests/testables/tests/src/android \
+ frameworks/base/tests/testables/tests/src/android/testing \
+ frameworks/base/tools/preload-check/device \
+ frameworks/native/libs/vr/libvrflinger \
+ hardware/interfaces/automotive/can/1.0/hidl-utils \
+ libcore/luni/src/test/java9language \
+ packages/modules/Wifi/service/tests/mts \
+ prebuilts/sdk/current/core \
+ system/core/libasyncio \
+ system/core/reboot \
+ test/vts/drivers/resource

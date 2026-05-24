@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/472: \
+ frameworks/av/media/bufferpool/1.0/vts \
+ frameworks/base/apex/blobstore/framework \
+ frameworks/base/packages/Shell/tests \
+ frameworks/base/tests/DozeTest/src \
+ frameworks/base/tests/DozeTest/src/com \
+ frameworks/base/tests/DozeTest/src/com/android \
+ frameworks/base/tests/DozeTest/src/com/android/dreams \
+ frameworks/base/tests/DozeTest/src/com/android/dreams/dozetest \
+ frameworks/base/tests/LowStorageTest \
+ frameworks/base/tests/SystemMemoryTest/device \
+ frameworks/native/services/surfaceflinger/tests/vsync \
+ hardware/interfaces/audio/effect/5.0 \
+ hardware/interfaces/bluetooth/a2dp/1.0/vts/functional \
+ hardware/interfaces/sensors/2.1/default \
+ hardware/interfaces/tests/hash/1.0 \
+ hardware/interfaces/wifi/hostapd/1.3 \
+ libcore/non_openjdk_java_files.bp \
+ libnativehelper/tests_mts \
+ packages/modules/Connectivity/tests/cts/net/appForApi23 \
+ packages/modules/Scheduling/tests/unittests \
+ prebuilts/sdk/14 \
+ prebuilts/sdk/16 \
+ system/extras/tests/schedtest \
+ system/nfc/src/fuzzers/ndef \
+ test/vts/runners/target/vts_hal_hidl_target \
+ tools/platform-compat/javatest/com/android/class2nonsdklist

@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/186: \
+ art/libartpalette/include/palette/palette_method_list.h \
+ art/test/488-checker-inline-recursive-calls \
+ art/test/559-bce-ssa \
+ bionic/libc/include/bits/elf_x86_64.h \
+ bionic/libc/kernel/uapi/linux/can/isotp.h \
+ development/samples/JetBoy/res \
+ development/samples/JetBoy/res/drawable \
+ development/samples/JetBoy/res/layout \
+ development/samples/JetBoy/res/raw \
+ development/samples/JetBoy/res/values \
+ frameworks/av/media/codecs/mp3dec/test \
+ frameworks/av/services/audiopolicy/fuzzer/resources \
+ frameworks/base/apex/media/framework/api/current.txt \
+ hardware/interfaces/broadcastradio/2.0 \
+ hardware/interfaces/ir/1.0/vts/functional \
+ hardware/interfaces/security/keymint/aidl/default \
+ packages/modules/StatsD/framework \
+ packages/modules/common \
+ prebuilts/misc/common/atf \
+ prebuilts/sdk/current/system-server \
+ system/extras/tests/binder/benchmarks \
+ system/sepolicy/private/dnsmasq.te \
+ system/timezone/distro/installer/src

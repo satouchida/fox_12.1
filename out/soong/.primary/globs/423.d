@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/423: \
+ art/test/1960-obsolete-jit-multithread-native \
+ art/test/1978-regular-obsolete-then-structural-obsolescence \
+ art/test/413-regalloc-regression/src \
+ art/test/464-checker-inline-sharpen-calls \
+ art/test/469-condition-materialization \
+ art/test/557-checker-instruct-simplifier-ror \
+ art/test/717-integer-value-of \
+ bionic/libc/system_properties/include/system_properties/prop_area.h \
+ external/clang/include \
+ frameworks/base/identity \
+ frameworks/base/packages/SystemUI/monet \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationWaterfallOverlay \
+ hardware/interfaces/dumpstate/1.0 \
+ hardware/interfaces/gnss/1.1/vts/functional \
+ hardware/interfaces/graphics/composer/2.1/utils/hwc2on1adapter \
+ hardware/interfaces/light/2.0/vts/functional \
+ hardware/interfaces/tests/safeunion/cpp/1.0 \
+ hardware/libhardware/modules/nfc-nci \
+ packages/providers/MediaProvider/legacy \
+ prebuilts/sdk/23/public \
+ system/extras/memtrack \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/4/.hash

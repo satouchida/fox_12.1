@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/715: \
+ art/libdexfile/dex/descriptors_names.h \
+ art/test/027-arithmetic/src \
+ art/test/030-bad-finalizer \
+ art/test/1967-get-set-local-bad-slot \
+ art/test/1992-retransform-no-such-field \
+ art/test/2025-ChangedArrayValue \
+ art/test/418-const-string \
+ art/test/477-checker-bound-type \
+ art/test/530-checker-loops4/src \
+ art/test/645-checker-abs-simd \
+ external/icu/libicu/ndk_headers/unicode/ustring.h \
+ external/pcre \
+ frameworks/base/core/tests/featureflagtests/src \
+ frameworks/base/core/tests/featureflagtests/src/android \
+ frameworks/base/core/tests/featureflagtests/src/android/util \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference \
+ frameworks/native/libs/math/NOTICE \
+ hardware/interfaces/camera/provider/2.5 \
+ hardware/interfaces/graphics/composer/2.3 \
+ hardware/interfaces/memtrack/aidl \
+ hardware/interfaces/radio/deprecated/1.0 \
+ system/incremental_delivery/libdataloader \
+ system/sepolicy/apex/com.android.scheduling-file_contexts \
+ system/tools/hidl/hidl2aidl/test/1.1

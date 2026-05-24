@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/999: \
+ art/test/178-app-image-native-method \
+ art/test/477-checker-bound-type/src \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_ah.h \
+ build/make/tools/fs_get_stats \
+ build/make/tools/signapk/src \
+ build/make/tools/signapk/src/com \
+ build/make/tools/signapk/src/com/android \
+ build/make/tools/signapk/src/com/android/signapk \
+ external/compiler-rt \
+ external/icu/icu4c/source/i18n/numrange_impl.h \
+ external/llvm/lib/Analysis \
+ external/rust/crates/thiserror \
+ frameworks/av/media/libmediaplayerservice/tests \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src/com \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src/com/android \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference/src/com/android/settingslib/widget \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationDoubleOverlay \
+ frameworks/base/services/backup/backuplib \
+ frameworks/native/libs/nativedisplay \
+ hardware/interfaces/drm/1.0/vts/functional \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current/android \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current/android/hardware \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current/android/hardware/graphics \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/current/android/hardware/graphics/common \
+ hardware/interfaces/media/omx/1.0 \
+ hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint \
+ hardware/interfaces/tests/extension/light/2.0 \
+ hardware/interfaces/thermal/1.1 \
+ hardware/libhardware/modules/sensors \
+ packages/modules/Connectivity/Tethering/tests/mts/AndroidTest.xml \
+ packages/modules/Connectivity/tests/common \
+ system/core/libcutils

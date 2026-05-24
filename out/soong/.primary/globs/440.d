@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/440: \
+ art/test/1988-multi-structural-redefine/src \
+ art/test/1988-multi-structural-redefine/src/art \
+ build/soong/cc/libbuildversion \
+ development/samples/MultiWindow \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest \
+ frameworks/av/media/tests/benchmark/src/native/common \
+ frameworks/base/cmds/content \
+ frameworks/base/cmds/content/src \
+ frameworks/base/cmds/content/src/com \
+ frameworks/base/cmds/content/src/com/android \
+ frameworks/base/cmds/content/src/com/android/commands \
+ frameworks/base/cmds/content/src/com/android/commands/content \
+ frameworks/base/cmds/incident_helper/tests \
+ frameworks/base/core/tests/BroadcastRadioTests \
+ frameworks/base/packages/WallpaperBackup \
+ frameworks/base/services/tests/servicestests/apks/install_intent_filters \
+ frameworks/base/tests/ActivityManagerPerfTests/tests \
+ frameworks/base/tests/BackgroundDexOptServiceIntegrationTests \
+ frameworks/base/tests/TouchLatency \
+ frameworks/native/libs/nativewindow/include \
+ frameworks/native/opengl/tests/gldual/res \
+ frameworks/native/opengl/tests/gldual/res/layout \
+ frameworks/native/opengl/tests/gldual/res/values \
+ hardware/interfaces/graphics/composer/2.2 \
+ hardware/interfaces/neuralnetworks/1.0/vts/functional/AndroidTest.xml \
+ hardware/interfaces/sensors/2.0/vts/functional \
+ hardware/interfaces/sensors/common/utils \
+ hardware/interfaces/tv/tuner/1.0 \
+ prebuilts/misc/common/frameworks \
+ prebuilts/sdk/current/extras/constraint-layout \
+ system/core/trusty/storage/proxy \
+ system/logging/liblog/include/android/log.h

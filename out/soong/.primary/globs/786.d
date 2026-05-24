@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/786: \
+ art/test/1979-threaded-structural-transformation \
+ art/test/538-checker-embed-constants \
+ bionic/libc/kernel/uapi/linux/posix_acl_xattr.h \
+ development/samples/AppNavigation/res \
+ development/samples/AppNavigation/res/layout \
+ development/samples/AppNavigation/res/values \
+ development/samples/AppNavigation/res/values-v11 \
+ development/samples/AppNavigation/res/values-v14 \
+ development/samples/SkeletonApp/tests \
+ external/rust/crates/rand_chacha \
+ frameworks/av \
+ frameworks/base/media/tests/AudioPolicyTest \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/res \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/res/layout \
+ frameworks/base/tools/codegen/src \
+ frameworks/base/tools/codegen/src/com \
+ frameworks/base/tools/codegen/src/com/android \
+ frameworks/base/tools/codegen/src/com/android/codegen \
+ frameworks/native/opengl/tests/gl_basic \
+ hardware/interfaces/atrace/1.0 \
+ hardware/interfaces/biometrics/fingerprint/2.3 \
+ hardware/interfaces/bluetooth/1.1/vts/functional \
+ hardware/interfaces/drm/1.4/vts/functional \
+ hardware/interfaces/usb/1.0 \
+ hardware/interfaces/weaver/aidl/aidl_api/android.hardware.weaver/1 \
+ hardware/interfaces/wifi/1.2/vts/functional \
+ packages/modules/Scheduling/framework \
+ packages/modules/StatsD/lib/libstatssocket/include/stats_event.h \
+ prebuilts/sdk/2/public \
+ system/extras/boottime_tools/bootanalyze/stressfs

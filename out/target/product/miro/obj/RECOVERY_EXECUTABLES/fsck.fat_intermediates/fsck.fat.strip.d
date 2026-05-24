@@ -1,0 +1,2 @@
+/home/sato/fox_14.1/out/target/product/miro/obj/RECOVERY_EXECUTABLES/fsck.fat_intermediates/fsck.fat:   /home/sato/fox_14.1/out/target/product/miro/obj/RECOVERY_EXECUTABLES/fsck.fat_intermediates/LINKED/fsck.fat   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
+

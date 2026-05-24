@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/911: \
+ art/test/1970-force-early-return-long \
+ art/test/951-threaded-obsolete \
+ art/test/996-breakpoint-obsolete/src \
+ art/test/996-breakpoint-obsolete/src/art \
+ bionic/libc/kernel/android/scsi/scsi/scsi_ioctl.h \
+ bionic/libc/kernel/uapi/asm-arm64/asm/siginfo.h \
+ bionic/libc/kernel/uapi/linux/ppp_defs.h \
+ bionic/libc/kernel/uapi/linux/rseq.h \
+ development/samples/LceDemo \
+ development/samples/WiFiDirectServiceDiscovery/src \
+ development/samples/WiFiDirectServiceDiscovery/src/com \
+ development/samples/WiFiDirectServiceDiscovery/src/com/example \
+ development/samples/WiFiDirectServiceDiscovery/src/com/example/android \
+ development/samples/WiFiDirectServiceDiscovery/src/com/example/android/wifidirect \
+ development/samples/WiFiDirectServiceDiscovery/src/com/example/android/wifidirect/discovery \
+ development/samples/WiktionarySimple \
+ external/libevent \
+ external/nos/host/generic/libnos/test \
+ frameworks/base/tests/AppLaunchWear/src \
+ frameworks/native/libs/vr/libdvr/include \
+ frameworks/opt/telephony/testing/src \
+ hardware/interfaces/audio/common/6.0 \
+ hardware/interfaces/renderscript/1.0/vts/functional \
+ hardware/interfaces/security/secureclock/aidl \
+ hardware/interfaces/tests/extension/vibrator/aidl/aidl_api/android.hardware.tests.extension.vibrator/1/.hash \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatDefinesAdditionalPermission \
+ system/core/fs_mgr/libdm \
+ system/hardware/interfaces/net/netd/1.0

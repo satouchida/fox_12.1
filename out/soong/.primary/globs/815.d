@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/815: \
+ art/test/035-enum/src \
+ art/test/041-narrowing \
+ art/test/1909-per-agent-tls \
+ art/test/1942-suspend-raw-monitor-exit/src \
+ art/test/1942-suspend-raw-monitor-exit/src/art \
+ art/test/473-checker-inliner-constants \
+ art/test/565-checker-condition-liveness \
+ art/test/631-checker-get-class/src \
+ external/icu/icu4c/source/common/unicode/unistr.h \
+ external/icu/icu4c/source/common/utracimp.h \
+ external/llvm/lib/Target/AArch64/AsmParser \
+ external/perfetto \
+ frameworks/base/apct-tests/perftests/core/apps/reources_manager \
+ frameworks/base/packages/SystemUI/animation \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/DeviceSide/src \
+ frameworks/native/libs/adbd_auth \
+ hardware/interfaces/power/1.2 \
+ packages/modules/Connectivity/tests/unit \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/current \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/current/android \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/current/android/net \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/current/android/net/resolv \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/current/android/net/resolv/aidl \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.sharedlibs \
+ system/core/fs_mgr/libstorage_literals \
+ system/core/libsuspend \
+ system/libbase/include/android-base/strings.h \
+ system \
+ vendor/qcom/opensource/interfaces/display/config/1.14

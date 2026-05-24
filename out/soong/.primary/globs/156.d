@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/156: \
+ art/test/1949-short-dex-file \
+ art/test/514-shifts \
+ external/e2fsprogs/lib/ss \
+ frameworks/av/drm/libdrmframework/NOTICE \
+ frameworks/base/cmds/screencap \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL \
+ frameworks/base/core/tests/overlaytests/host \
+ frameworks/base/obex/api/system-current.txt \
+ frameworks/native/cmds/dumpsys/tests \
+ frameworks/native/libs/ui/tests \
+ frameworks/native/services/surfaceflinger/TimeStats \
+ hardware/interfaces/bluetooth/1.0/default \
+ hardware/interfaces/gnss/aidl/vts \
+ hardware/interfaces/tests/extension/vibrator/aidl/aidl_api/android.hardware.tests.extension.vibrator/current \
+ libcore/dalvik/src/test/java \
+ libcore/dalvik/src/test/java/libcore \
+ libcore/dalvik/src/test/java/libcore/dalvik \
+ libcore/dalvik/src/test/java/libcore/dalvik/system \
+ packages/modules/Connectivity/Tethering/tests/unit \
+ packages/modules/Permission \
+ packages/modules/Permission/PermissionController/tests/inprocess \
+ prebuilts/sdk/1 \
+ prebuilts/sdk/8/public \
+ system/unwinding/libunwindstack

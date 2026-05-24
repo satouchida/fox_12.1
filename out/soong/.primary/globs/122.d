@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/122: \
+ art/test/172-app-image-twice \
+ art/test/478-checker-inline-noreturn \
+ art/test/492-checker-inline-invoke-interface \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_connbytes.h \
+ development/apps/PushApiTestAppOne \
+ external/elfutils/libdwfl \
+ external/icu/libicu/ndk_headers/unicode/char16ptr.h \
+ external/llvm/lib/Target/AArch64/MCTargetDesc \
+ external/zlib/LICENSE \
+ frameworks/av/media/codecs/m4v_h263/enc \
+ frameworks/base/errorprone \
+ frameworks/base/tests/WindowAnimationJank/src \
+ frameworks/base/tests/WindowAnimationJank/src/android \
+ frameworks/base/tests/WindowAnimationJank/src/android/windowanimationjank \
+ frameworks/base/tools/processors/staledataclass/META-INF \
+ frameworks/base/tools/processors/staledataclass/META-INF/services \
+ frameworks/native/libs/nativebase \
+ hardware/interfaces/audio/5.0 \
+ hardware/interfaces/tests/lazy/1.0 \
+ packages/modules/Connectivity/tests/cts/net/appForApi23/src \
+ prebuilts/sdk/21 \
+ prebuilts/vndk/v28 \
+ system/sepolicy/private/idmap.te \
+ system/tools/aidl/tests/android/aidl/tests/unions \
+ test/vts/drivers/hal/libmeasurement \
+ vendor/qcom/opensource/interfaces/display/config/1.4 \
+ vendor/qcom/opensource/interfaces/display/config/1.5

@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/442: \
+ art/test/070-nio-buffer/src \
+ art/test/427-bitwise/src \
+ art/test/451-regression-add-float/src \
+ art/test/540-checker-rtp-bug \
+ bionic/libc/kernel/uapi/asm-x86/asm/termbits.h \
+ development/samples/ContactManager/res \
+ development/samples/ContactManager/res/drawable-hdpi \
+ development/samples/ContactManager/res/drawable-ldpi \
+ development/samples/ContactManager/res/drawable-mdpi \
+ development/samples/ContactManager/res/layout \
+ development/samples/ContactManager/res/values \
+ development/vndk/tools/definition-tool/datasets \
+ external/icu/icu4c/source/stubdata \
+ external/icu/icu4c/source/test/fuzzer \
+ frameworks/base/core/tests/coretests/apks/install_use_perm_good \
+ frameworks/base/core/xsd \
+ frameworks/base/packages/SettingsLib/RestrictedLockUtils/src \
+ frameworks/base/services/backup/backuplib \
+ frameworks/base/services/net \
+ frameworks/base/tests/GridLayoutTest \
+ frameworks/base/tests/Input/src \
+ frameworks/base/tests/Input/src/com \
+ frameworks/base/tests/Input/src/com/android \
+ frameworks/base/tests/Input/src/com/android/test \
+ frameworks/base/tests/Input/src/com/android/test/input \
+ frameworks/base/tools/preload/loadclass \
+ frameworks/hardware/interfaces/sensorservice/1.0 \
+ hardware/interfaces/camera/device/3.5/default \
+ hardware/interfaces/media/bufferpool/2.0 \
+ hardware/interfaces/oemlock/1.0/vts/functional \
+ hardware/interfaces/radio/1.2 \
+ packages/modules/Scheduling/tests/hostsidetests/testapp \
+ packages/modules/adb/proto \
+ prebuilts/misc/common/tools-common \
+ prebuilts/sdk/current/extras/app-toolkit \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.foo

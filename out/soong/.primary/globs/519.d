@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/519: \
+ art/test/159-app-image-fields \
+ art/test/2029-contended-monitors \
+ art/test/536-checker-intrinsic-optimization \
+ art/test/559-checker-rtp-ifnotnull/src \
+ bionic/libc/kernel/uapi/asm-x86/asm/ipcbuf.h \
+ bionic/libc/kernel/uapi/linux/ethtool.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_set.h \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_skbedit.h \
+ bionic/libc/kernel/uapi/scsi/fc/fc_fs.h \
+ development/samples/SkeletonApp/tests \
+ development/samples/SkeletonApp/tests/src \
+ development/samples/SkeletonApp/tests/src/com \
+ development/samples/SkeletonApp/tests/src/com/example \
+ development/samples/SkeletonApp/tests/src/com/example/android \
+ development/samples/SkeletonApp/tests/src/com/example/android/skeletonapp \
+ external/icu/icu4c/source/i18n/reldtfmt.h \
+ frameworks/av/media/codec2/sfplugin/utils \
+ frameworks/av/media/libstagefright/tests \
+ frameworks/base/apex/appsearch/framework/api/module-lib-removed.txt \
+ frameworks/base/media/tests/SoundPoolTest \
+ frameworks/base/packages/SettingsLib/AppPreference/src \
+ frameworks/base/tests/TouchLatency \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2 \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power \
+ hardware/interfaces/tv/tuner/1.0 \
+ prebuilts/sdk/32/module-lib/api \
+ prebuilts/sdk/5 \
+ system/libbase/include/android-base/mapped_file.h

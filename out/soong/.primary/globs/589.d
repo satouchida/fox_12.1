@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/589: \
+ art/test/1936-thread-end-events/src \
+ art/test/1984-structural-redefine-field-trace/src \
+ art/test/1984-structural-redefine-field-trace/src/art \
+ bionic/linker \
+ build/soong/cc/symbolfile \
+ development/samples/Home/src \
+ development/samples/SearchableDictionary \
+ development/samples/SkeletonApp \
+ external/e2fsprogs/resize \
+ frameworks/av/media/extractors/mpeg2 \
+ frameworks/av/media/mtp/tests/MtpFfsHandleTest/AndroidTest.xml \
+ frameworks/av/services/tuner \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good \
+ frameworks/base/tests/AccessoryDisplay/common \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src/com \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src/com/android \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src/com/android/frameworks \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src/com/android/frameworks/perftests \
+ frameworks/base/tests/ActivityManagerPerfTests/test-app/src/com/android/frameworks/perftests/amteststestapp \
+ frameworks/base/tests/HierarchyViewerTest/src \
+ frameworks/base/tests/SharedLibrary/lib \
+ frameworks/hardware/interfaces/cameraservice/vts/functional \
+ frameworks/hardware/interfaces/sensorservice/1.0/vts/functional \
+ hardware/interfaces/automotive/audiocontrol/aidl/aidl_api/android.hardware.automotive.audiocontrol/1 \
+ hardware/interfaces/camera/device/3.6 \
+ hardware/interfaces/graphics/mapper/4.0/vts/functional \
+ hardware/interfaces/health/2.0/utils/libhealthhalutils \
+ hardware/interfaces/radio/1.2/vts/functional/AndroidTest.xml \
+ hardware/interfaces/security/keymint/aidl/vts/performance \
+ system/sepolicy/public/usbd.te \
+ vendor/qcom/opensource/interfaces/display/config/1.1

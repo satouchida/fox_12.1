@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/452: \
+ art/libdexfile/dex/modifiers.h \
+ art/test/004-SignalTest \
+ art/test/143-string-value \
+ art/test/2005-pause-all-redefine-multithreaded \
+ art/test/532-checker-nonnull-arrayset/src \
+ art/test/564-checker-negbitwise \
+ art/test/605-new-string-from-bytes/src \
+ bionic/libc/kernel/uapi/linux/futex.h \
+ bionic/libc/kernel/uapi/linux/vmcore.h \
+ external/llvm/lib/Target/X86/AsmParser \
+ frameworks/base/services/tests/servicestests/test-apps/ConnTestApp \
+ frameworks/base/services/voiceinteraction \
+ frameworks/base/tests/SurfaceControlViewHostTest \
+ frameworks/native/libs/permission \
+ hardware/interfaces/audio/2.0 \
+ hardware/interfaces/graphics/bufferqueue/2.0 \
+ hardware/interfaces/health/2.0/utils/libhealthstoragedefault \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current \
+ hardware/interfaces/weaver/1.0 \
+ kernel/configs/r/android-4.19 \
+ packages/providers/MediaProvider/apex/framework \
+ prebuilts/misc/common/antlr \
+ prebuilts/sdk/11/public \
+ prebuilts/sdk/8 \
+ system/libbase/include/android-base/endian.h \
+ vendor/qcom/opensource/interfaces/display/config/1.2

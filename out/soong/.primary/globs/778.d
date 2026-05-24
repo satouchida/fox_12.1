@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/778: \
+ art/test/1336-short-finalizer-timeout \
+ bionic/libc/kernel/uapi/linux/fdreg.h \
+ bootable/recovery/install \
+ build/make/tools/atree \
+ development/samples/training/NsdChat/src \
+ development/samples/training/NsdChat/src/com \
+ development/samples/training/NsdChat/src/com/example \
+ development/samples/training/NsdChat/src/com/example/android \
+ development/samples/training/NsdChat/src/com/example/android/nsdchat \
+ external/magisk-prebuilt/prebuilt \
+ external/perfetto/src/trace_processor/python/perfetto \
+ external/perfetto/src/trace_processor/python/perfetto/trace_processor \
+ external/python/cpython3/Lib/collections \
+ frameworks/base/packages/ExtShared/NOTICE \
+ frameworks/base/packages/SettingsLib/SettingsSpinner \
+ hardware/interfaces/automotive/audiocontrol/aidl \
+ hardware/interfaces/vibrator/aidl/vts \
+ packages/modules/Connectivity/tests/cts/net/api23Test/AndroidTest.xml \
+ prebuilts/sdk/current/extras/app-toolkit \
+ system/tools/xsdc/tests/resources/nested_type \
+ test/vts/prebuilts/libvtswidevine/arm \
+ test/vts/testcases/host/firmware_dtbo_test/AndroidTest.xml

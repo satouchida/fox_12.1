@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/970: \
+ art/test/163-app-image-methods \
+ art/test/1922-owned-monitors-info \
+ art/test/1969-force-early-return-void \
+ art/test/461-get-reference-vreg/src \
+ art/test/656-checker-simd-opt/src \
+ art/test/687-deopt \
+ art/test/913-heaps \
+ art/test/937-hello-retransform-package/src \
+ bionic/libc/include/sys/_system_properties.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_addrtype.h \
+ development/tools/rmtypedefs \
+ frameworks/base/cmds/app_process \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v2_none \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference \
+ hardware/interfaces/cas/1.1 \
+ hardware/interfaces/memtrack/aidl/vts \
+ libcore/ojluni/src/test/javax \
+ libcore/ojluni/src/test/javax/xml \
+ libcore/ojluni/src/test/javax/xml/jaxp \
+ libcore/ojluni/src/test/javax/xml/jaxp/transform \
+ prebuilts/sdk/13 \
+ system/apex/apexer/testdata \
+ system/core/bootstat

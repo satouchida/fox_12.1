@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/760: \
+ art/libdexfile/dex/compact_dex_file.h \
+ art/test/1977-hello-structural-obsolescence \
+ art/test/581-rtp \
+ art/test/655-checker-simd-arm-opt \
+ art/test/997-single-step/src \
+ art/test/997-single-step/src/art \
+ art/tools/veridex \
+ external/nos/host/generic/libnos_transport \
+ frameworks/av/media/codec2/components/avc \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_None \
+ frameworks/base/libs/hwui/api/system-current.txt \
+ frameworks/native/services/utils/tests \
+ hardware/interfaces/biometrics/common/aidl \
+ hardware/interfaces/configstore/1.0/vts/functional \
+ hardware/interfaces/graphics/mapper/2.1/default \
+ hardware/interfaces/nfc/1.2/vts/functional \
+ hardware/interfaces/tests/trie/1.0 \
+ hardware/interfaces/vr/1.0/default \
+ libcore/metrictests/memory/host \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/1/.hash \
+ system \
+ system/security/ondevice-signing/proto \
+ system/sepolicy/public/hal_thermal.te

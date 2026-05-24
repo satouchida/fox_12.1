@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/622: \
+ art/test/403-optimizing-long \
+ art/test/636-arm64-veneer-pool/src \
+ art/test/658-fp-read-barrier \
+ art/test/696-loop \
+ external/clang/lib/Lex \
+ frameworks/av/media/ndk/include \
+ frameworks/base/cmds/sm \
+ frameworks/base/core/tests/coretests/apks/version_nosys/res \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocVersionedTestApp_v2 \
+ frameworks/base/tests/OdmApps/priv-app \
+ frameworks/base/tests/SerialChat \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest/res \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest/res/layout \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest/res/layout-v21 \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest/res/values \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest/res/values-v21 \
+ hardware/interfaces/biometrics/face/aidl \
+ hardware/interfaces/bluetooth/audio/2.1 \
+ hardware/interfaces/camera/device/3.3 \
+ hardware/interfaces/health/storage/aidl \
+ hardware/interfaces/tests/msgq/1.0/default \
+ hardware/interfaces/vibrator/1.2 \
+ packages/modules/Scheduling/tests/hostsidetests \
+ packages/modules/StatsD/statsd/tools/localtools/src/com/android/statsd/shelltools/testdrive \
+ system/tools/aidl/build/aidl_api/test-piece-2/current \
+ system/tools/aidl/build/message_check_equality.txt \
+ vendor/qcom/opensource/interfaces/display/mapperextensions/1.2 \
+ vendor/qcom/opensource/interfaces/perf/2.0

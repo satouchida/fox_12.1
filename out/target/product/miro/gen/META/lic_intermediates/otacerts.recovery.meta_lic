@@ -1,0 +1,7 @@
+license_package_name: "otacerts.recovery"
+license_kind: "legacy_restricted"
+license_condition: "restricted"
+is_container: true
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/ETC/otacerts.recovery_intermediates/otacerts.zip"
+target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/etc/security/otacerts.zip"
+effective_condition: "restricted"

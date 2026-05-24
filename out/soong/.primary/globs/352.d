@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/352: \
+ art/test/041-narrowing \
+ art/test/1909-per-agent-tls \
+ art/test/1923-frame-pop/src \
+ art/test/1923-frame-pop/src/art \
+ bionic/libc/kernel/uapi/drm/msm_drm.h \
+ dalvik/tools/dexdeps \
+ development/samples/LceDemo/res \
+ development/samples/LceDemo/res/layout \
+ development/samples/LceDemo/res/values \
+ development/samples/WiktionarySimple/res \
+ development/samples/WiktionarySimple/res/drawable \
+ development/samples/WiktionarySimple/res/layout \
+ development/samples/WiktionarySimple/res/values \
+ development/samples/WiktionarySimple/res/xml \
+ frameworks/av/media/libmediametrics \
+ frameworks/base/core/tests/coretests/apks/install_complete_package_info \
+ frameworks/base/packages/SystemUI/animation \
+ frameworks/base/sax/java \
+ frameworks/base/tools/powerstats \
+ hardware/interfaces/automotive/occupant_awareness/aidl/mock \
+ hardware/interfaces/cas/native/1.0 \
+ hardware/interfaces/graphics/allocator/2.0/utils/passthrough \
+ hardware/interfaces/power/stats/aidl \
+ packages/modules/Connectivity/Tethering/tests/integration \
+ packages/modules/Connectivity/Tethering/tests/unit \
+ packages/modules/StatsD/lib/libkll \
+ system/core/fs_mgr/libstorage_literals

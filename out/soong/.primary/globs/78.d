@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/78: \
+ art/test/1924-frame-pop-toggle \
+ art/tools/jvmti-agents/ti-fast \
+ bionic/libc/kernel/uapi/linux/raid/md_u.h \
+ bootable/recovery/minadbd/include \
+ external/googletest/googletest/include/gtest/gtest-param-test.h \
+ external/llvm \
+ frameworks/av/media/codec2/vndk \
+ frameworks/av/media/codecs/amrnb/enc/test \
+ frameworks/base/core/jni \
+ frameworks/base/services/tests/PackageManagerServiceTests/unit \
+ hardware/interfaces/automotive/evs/1.0/vts/functional \
+ hardware/interfaces/contexthub/1.0/default \
+ hardware/interfaces/neuralnetworks/1.3/utils/src \
+ packages/modules/Connectivity/tests/cts/hostside/app \
+ prebuilts \
+ prebuilts/sdk/26 \
+ system/security/keystore2/src/crypto \
+ vendor/qcom/opensource/interfaces/display/config/1.11

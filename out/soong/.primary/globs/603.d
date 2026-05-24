@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/603: \
+ art/test/035-enum \
+ art/test/043-privates \
+ art/test/158-app-image-class-table \
+ art/test/526-long-regalloc \
+ art/test/602-deoptimizeable \
+ art/test/636-arm64-veneer-pool \
+ bionic/libc/kernel/uapi/asm-arm/asm/unistd-common.h \
+ development/host/windows \
+ development/samples/WiFiDirectDemo \
+ frameworks/base/apct-tests/perftests/core/apps/reources_manager \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne \
+ frameworks/base/core/tests/utiltests/src \
+ frameworks/base/packages/SettingsLib/SearchWidget \
+ frameworks/base/packages/VpnDialogs \
+ frameworks/base/packages/WAPPushManager/tests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/DeviceSide \
+ frameworks/base/tests/RemoteDisplayProvider \
+ frameworks/native/libs/input/tests \
+ frameworks/native/libs/vr/libvrflinger/tests \
+ hardware/interfaces/biometrics/face/aidl \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/.hash \
+ prebuilts/misc/gdbserver

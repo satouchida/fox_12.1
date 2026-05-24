@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/75: \
+ art/test/036-finalizer \
+ art/test/1908-suspend-native-resume-self \
+ art/test/1936-thread-end-events/src \
+ art/test/1936-thread-end-events/src/art \
+ art/test/406-fields \
+ art/test/565-checker-condition-liveness/src \
+ art/test/616-cha-miranda \
+ bionic/libc/include/sys/types.h \
+ bionic/libc/kernel/uapi/linux/netfilter_bridge/ebt_pkttype.h \
+ bionic/tests/headers/posix \
+ development/samples/Snake \
+ frameworks/base/core/java \
+ frameworks/base/keystore/tests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget \
+ frameworks/base/tests/UsbHostExternalManagmentTest/AoapTestDevice \
+ hardware/interfaces/neuralnetworks/1.0/utils \
+ libcore \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/7 \
+ packages/modules/common/proto \
+ system/apex/libs/libapexutil \
+ system/core/debuggerd/include \
+ system/core/fs_mgr/libfiemap \
+ system/core/libqtaguid \
+ system/core/property_service/libpropertyinfoparser/include/property_info_parser/property_info_parser.h \
+ system/libbase/include/android-base/parsenetaddress.h \
+ system/update_engine/stable \
+ vendor/qcom/opensource/interfaces/display/config/1.14

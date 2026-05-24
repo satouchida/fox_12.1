@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/121: \
+ art/test/080-oom-throw \
+ art/test/2008-redefine-then-old-reflect-field/src \
+ art/test/576-polymorphic-inlining/src \
+ art/test/674-HelloWorld-Dm/src \
+ bionic/libc/kernel/uapi/asm-arm/asm/mman.h \
+ bionic/libc/kernel/uapi/rdma/rdma_user_cm.h \
+ development/samples/Compass \
+ development/samples/Wiktionary/src \
+ frameworks/av/media/libeffects/lvm/lib/SpectrumAnalyzer/lib \
+ frameworks/av/services/audiopolicy/common \
+ frameworks/base/core/tests/coretests/BstatsTestApp/src \
+ frameworks/base/core/tests/coretests/apks/install \
+ frameworks/base/core/tests/coretests/apks/install_jni_lib_open_from_apk/src \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocTestApp \
+ frameworks/base/packages/BackupRestoreConfirmation/src \
+ frameworks/base/packages/BackupRestoreConfirmation/src/com \
+ frameworks/base/packages/BackupRestoreConfirmation/src/com/android \
+ frameworks/base/packages/BackupRestoreConfirmation/src/com/android/backupconfirm \
+ frameworks/base/tools/lock_agent \
+ frameworks/native/include/android \
+ frameworks/opt/net/voip/src/jni/rtp \
+ hardware/interfaces/automotive/vehicle/2.0/vts/functional \
+ hardware/interfaces/broadcastradio/common/vts/utils \
+ hardware/interfaces/gnss/visibility_control/1.0 \
+ hardware/interfaces/vr/1.0 \
+ packages/modules/StatsD/framework/test/AndroidTest.xml \
+ system/nfc/conf \
+ .

@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/335: \
+ art/test/176-app-image-string \
+ art/test/2004-double-virtual-structural-abstract \
+ art/test/411-checker-hdiv-hrem-pow2/src \
+ art/test/806-TooWideClassInstanceOf/src \
+ art/tools/create_minidebuginfo \
+ bionic/libc/include/bits/fortify/strings.h \
+ bootable/recovery/tests \
+ development/samples/SearchableDictionary \
+ development/samples/SkeletonApp \
+ external/googletest/googletest/test \
+ external/llvm/utils/TableGen \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationDoubleOverlay/res \
+ frameworks/base/services/usb \
+ frameworks/base/tests/FixVibrateSetting \
+ frameworks/base/tests/utils/StubIME \
+ frameworks/native/cmds/service/NOTICE \
+ hardware/interfaces/security/secureclock/aidl/android/hardware/security/secureclock \
+ packages/modules/StatsD/statsd/tools/localtools/src/com/android/statsd/shelltools/localdrive \
+ prebuilts/sdk/25 \
+ tools/platform-compat/java/android/processor/compat

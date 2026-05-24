@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/759: \
+ art/test/039-join-main \
+ art/test/201-built-in-except-detail-messages \
+ art/test/421-exceptions/src \
+ art/test/473-checker-inliner-constants/src \
+ art/test/551-implicit-null-checks \
+ art/test/994-breakpoint-line \
+ art/tools/dmtracedump \
+ bionic/libc/include/sys/ttydefaults.h \
+ bionic/libc/kernel/uapi/linux/sockios.h \
+ bionic/libc/kernel/uapi/linux/uinput.h \
+ bootable/recovery/updater_sample/src \
+ build/soong/cc/libbuildversion \
+ external/icu/icu4c/LICENSE \
+ external/icu/libandroidicu/include/unicode/uconfig.h \
+ external/llvm/lib/Transforms/Scalar \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v1 \
+ frameworks/base/packages/WallpaperBackup \
+ frameworks/base/tests/BackgroundDexOptServiceIntegrationTests \
+ frameworks/base/tests/RollbackTest/RollbackTest/src \
+ frameworks/base/tests/RollbackTest/RollbackTest/src/com \
+ frameworks/base/tests/RollbackTest/RollbackTest/src/com/android \
+ frameworks/base/tests/RollbackTest/RollbackTest/src/com/android/tests \
+ frameworks/base/tests/RollbackTest/RollbackTest/src/com/android/tests/rollback \
+ frameworks/opt/net/ims/tests/AndroidTest.xml \
+ hardware/interfaces/compatibility_matrices \
+ hardware/interfaces/sensors/2.0/vts/functional \
+ hardware/interfaces/usb/1.3/vts/functional \
+ prebuilts/sdk/current/extras/constraint-layout \
+ system/core/trusty/storage/proxy \
+ system/sepolicy/public/hwservice.te \
+ system/timezone/input_tools/android/tzids/src

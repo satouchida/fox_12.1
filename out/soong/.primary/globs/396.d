@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/396: \
+ art/test/115-native-bridge \
+ bionic/libc/include/alloca.h \
+ external/grpc-grpc/test/cpp/common \
+ external/rust/crates/thiserror-impl/LICENSE \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto \
+ frameworks/base/packages/SystemUI/shared/src/com/android/systemui/flags \
+ frameworks/base/tests/MemoryUsage \
+ frameworks/native/libs/gralloc/types \
+ frameworks/native/opengl/tests/gl2_copyTexImage \
+ frameworks/opt/net/voip/src/java \
+ frameworks/opt/net/voip/src/java/android \
+ frameworks/opt/net/voip/src/java/android/net \
+ frameworks/opt/net/voip/src/java/android/net/rtp \
+ frameworks/opt/net/voip/src/java/android/net/sip \
+ frameworks/opt/net/voip/src/java/com \
+ frameworks/opt/net/voip/src/java/com/android \
+ frameworks/opt/net/voip/src/java/com/android/server \
+ frameworks/opt/net/voip/src/java/com/android/server/sip \
+ hardware/interfaces/camera/device/3.5 \
+ hardware/interfaces/health/2.1 \
+ hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/current \
+ hardware/interfaces/tv/input/1.0 \
+ packages/modules/SdkExtensions/derive_classpath \
+ system/core/init/test_kill_services \
+ system/hardware/interfaces/wifi/keystore/1.0/vts/functional \
+ tools/platform-compat/java/com/android/javac

@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/256: \
+ art/test/1970-force-early-return-long \
+ art/test/1990-structural-bad-verify \
+ art/test/590-checker-arr-set-null-regression \
+ art/test/617-clinit-oome \
+ art/test/697-checker-string-append/src \
+ development/samples/USB/AdbTest/res \
+ external/icu/icu4c/source/i18n/coptccal.h \
+ external/llvm/lib/CodeGen/MIRParser \
+ external/llvm/lib/Target/AArch64 \
+ external/nos/host/generic/libnos/test \
+ external/nos/host/generic/nugget/proto/nugget/app/weaver \
+ frameworks/av/drm/mediacas/plugins/clearkey \
+ frameworks/av/media/libeffects/downmix/benchmark \
+ frameworks/base/core/tests/hdmitests \
+ frameworks/base/services/tests/servicestests/aidl \
+ hardware/interfaces/graphics/common/aidl/aidl_api/android.hardware.graphics.common/1/.hash \
+ hardware/interfaces/vibrator/1.1 \
+ hardware/libhardware/tests/camera3 \
+ packages/modules/SdkExtensions/derive_sdk \
+ packages/providers/MediaProvider/apex/framework/api/current.txt \
+ prebuilts/sdk/9 \
+ sdk/dumpeventlog \
+ system/sepolicy/private/initial_sids \
+ vendor/qcom/opensource/interfaces/display/config/1.16

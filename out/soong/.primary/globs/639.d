@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/639: \
+ art/test/078-polymorphic-virtual \
+ art/test/1970-force-early-return-long \
+ art/test/951-threaded-obsolete \
+ external/icu/libandroidicu/include/unicode/urename.h \
+ external/nos/host/generic/libnos/test \
+ frameworks/base/core/tests/uwbtests/src \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src/com \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src/com/android \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src/com/android/settingslib/emergencynumber \
+ frameworks/base/tests/LotsOfApps \
+ hardware/interfaces/gnss/2.1 \
+ hardware/interfaces/neuralnetworks/aidl/utils/test \
+ hardware/interfaces/tests/memory/1.0 \
+ packages/modules/DnsResolver \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.foo/com.android.apex.test.foo.pem \
+ system/core/fs_mgr/libsnapshot/corpus \
+ system/sepolicy/private/file_contexts_overlayfs \
+ vendor/qcom/opensource/interfaces/display/config/2.0

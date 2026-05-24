@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/800: \
+ art/test/150-loadlibrary \
+ art/test/577-checker-fp2int \
+ art/tools/ahat \
+ bionic/libc/kernel/uapi/mtd/mtd-user.h \
+ external/clang/lib/CodeGen \
+ external/icu/icu4c/source/common/unicode/uenum.h \
+ external/icu/icu4j \
+ external/icu/libandroidicuinit \
+ external/icu/tools/srcgen \
+ external/libdrm/intel \
+ external/llvm/lib/Linker \
+ external/llvm/lib/Target/Mips/TargetInfo \
+ frameworks/av/drm/mediadrm/plugins/clearkey/default/tests \
+ frameworks/av/media/codecs/mp3dec \
+ frameworks/av/media/libmedia/include \
+ frameworks/av/services/audiopolicy \
+ frameworks/base/core/tests/mockingcoretests/AndroidTest.xml \
+ frameworks/base/services/startop \
+ frameworks/native/libs/attestation/tests \
+ frameworks/native/opengl/tests/gl2_cameraeye/res \
+ frameworks/native/opengl/tests/lighting1709 \
+ hardware/interfaces/oemlock/aidl \
+ hardware/interfaces/soundtrigger/2.2 \
+ libnativehelper/include_platform \
+ libnativehelper/include_platform/nativehelper \
+ packages/modules/Permission/service \
+ prebuilts/misc/common/robolectric/3.6.2 \
+ system/extras/verity \
+ system/hardware/interfaces/net/netd/1.0/vts/functional \
+ system/tools/aidl/build/tests_transitive_parcel/b \
+ system/tools/hidl/test \
+ tools/platform-compat/javatest/android/processor/compat/unsupportedappusage \
+ vendor/qcom/opensource/interfaces/btconfigstore/2.0

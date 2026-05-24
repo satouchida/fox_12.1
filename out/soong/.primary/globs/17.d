@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/17: \
+ art/test/048-reflect-v8 \
+ art/test/414-static-fields \
+ art/test/921-hello-failure \
+ bionic/libc/include/arpa/ftp.h \
+ bionic/libc/include/bits/pthread_types.h \
+ bionic/libc/kernel/uapi/asm-arm/asm/unistd-eabi.h \
+ build/soong/bloaty \
+ development/samples/AndroidBeamDemo/src \
+ development/samples/AndroidBeamDemo/src/com \
+ development/samples/AndroidBeamDemo/src/com/example \
+ development/samples/AndroidBeamDemo/src/com/example/android \
+ development/samples/AndroidBeamDemo/src/com/example/android/beam \
+ external/icu/libandroidicu \
+ external/llvm/lib/Target/X86 \
+ external/rust/crates/bindgen/android/bindgen_cmd \
+ frameworks/av/services/audiopolicy/managerdefault \
+ frameworks/base/core/tests/coretests/apks/version \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v1_ext \
+ frameworks/base/media/lib/remotedisplay \
+ frameworks/base/media/tests/TunerTest/AndroidTest.xml \
+ frameworks/base/services/tests/PackageManager/packageinstaller \
+ frameworks/base/tests/FeatureSplit/base \
+ frameworks/base/tests/FeatureSplit/feature2 \
+ frameworks/base/tests/UsageReportingTest/res \
+ hardware/interfaces/drm/1.1 \
+ hardware/interfaces/graphics/composer/2.4/utils/vts \
+ hardware/interfaces/wifi/supplicant/1.3 \
+ prebuilts/sdk/2/public \
+ prebuilts/sdk/20 \
+ system/unwinding/libunwindstack/benchmarks/files \
+ vendor/qcom/opensource/interfaces/display/composer/3.1

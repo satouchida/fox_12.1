@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/538: \
+ art/imgdiag \
+ art/test/149-suspend-all-stress \
+ art/test/655-checker-simd-arm-opt/src \
+ bootable/recovery/crypto/scrypt/sources.bp \
+ development/samples/BusinessCard/src \
+ external/e2fsprogs/contrib/android \
+ external/icu/android_icu4j/libcore_bridge/src/native \
+ frameworks/av/services/mediatranscoding/tests \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v2_none \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayTwo \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference \
+ frameworks/base/tests/NativeProcessesMemoryTest \
+ frameworks/base/tests/TransformTest \
+ frameworks/base/tests/WallpaperTest/src \
+ frameworks/base/tools/streaming_proto \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current/android \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current/android/frameworks \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current/android/frameworks/automotive \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current/android/frameworks/automotive/telemetry \
+ frameworks/native/libs/vr/libbroadcastring \
+ hardware/interfaces/contexthub/1.2 \
+ hardware/interfaces/tests/trie/1.0 \
+ packages/modules/Scheduling/apex \
+ prebuilts/sdk/12 \
+ system/nfc/src/nfa/dm

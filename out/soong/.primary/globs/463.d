@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/463: \
+ art/libartbase/base/stl_util.h \
+ art/test/1919-vminit-thread-start-timing \
+ art/test/1960-checker-bounds-codegen/src \
+ art/test/529-long-split/src \
+ development/samples/ReceiveContentDemo \
+ external/libbrillo/NOTICE \
+ frameworks/av/drm/libdrmframework/plugins/forward-lock/internal-format/common \
+ frameworks/av/services/mediametrics/tests \
+ frameworks/base/packages/SettingsLib/BannerMessagePreference \
+ frameworks/base/packages/SettingsLib/Tile/lint-baseline.xml \
+ frameworks/base/tests/ActivityManagerPerfTests/stub-app/src \
+ frameworks/base/tools/preload/loadclass \
+ frameworks/native/opengl/tests/testFramerate \
+ hardware/interfaces/automotive/can/1.0/vts/functional \
+ hardware/interfaces/radio/config/1.1 \
+ prebuilts/sdk/12/public \
+ prebuilts/sdk/current/module-lib \
+ test/vts/testcases/host/kernel_proc_file_api_test \
+ vendor/qcom/opensource/interfaces/fstman/1.0

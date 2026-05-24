@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/130: \
+ art/test/035-enum \
+ art/test/530-checker-loops2 \
+ art/test/641-checker-arraycopy \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink_log.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_hl.h \
+ bionic/libc/kernel/uapi/linux/stddef.h \
+ build/make \
+ external/icu/icu4c/source/i18n/number_usageprefs.h \
+ external/icu/icu4c/source/i18n/number_utils.h \
+ external/rust/crates/bindgen \
+ frameworks/base/apct-tests/perftests/core/apps/reources_manager \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExtToIntLocTestApp_v1_ext \
+ frameworks/base/media/mca/tests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/DeviceSide \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl \
+ frameworks/native/libs/input/tests \
+ hardware/interfaces/gnss/aidl \
+ hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1 \
+ hardware/interfaces/usb/gadget/1.2/default/lib \
+ libnativehelper/include_jni \
+ system/libhidl/transport/memory/token/1.0 \
+ system/nfc/src/nfc/tags

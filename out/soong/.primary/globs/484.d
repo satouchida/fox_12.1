@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/484: \
+ art/libartbase/base/metrics/metrics.h \
+ art/test/078-polymorphic-virtual \
+ art/test/449-checker-bce-rem \
+ art/test/667-checker-simd-alignment \
+ art/test/951-threaded-obsolete \
+ bionic/libc/include/bits/getopt.h \
+ bionic/libc/kernel/uapi/linux/efs_fs_sb.h \
+ development/samples/HoneycombGallery/src \
+ development/samples/HoneycombGallery/src/com \
+ development/samples/HoneycombGallery/src/com/example \
+ development/samples/HoneycombGallery/src/com/example/android \
+ development/samples/HoneycombGallery/src/com/example/android/hcgallery \
+ frameworks/av/services/mediaresourcemanager/aidl_api \
+ frameworks/base/apct-tests/perftests/textclassifier/src \
+ frameworks/base/apct-tests/perftests/textclassifier/src/android \
+ frameworks/base/apct-tests/perftests/textclassifier/src/android/view \
+ frameworks/base/apct-tests/perftests/textclassifier/src/android/view/textclassifier \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference/res \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference/res/drawable \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference/res/layout \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference/res/values \
+ frameworks/base/tests/AccessoryDisplay/source/src \
+ hardware/interfaces/common/fmq/aidl \
+ kernel/configs/android-4.19 \
+ packages/modules/DnsResolver \
+ packages/modules/Wifi/service/ServiceWifiResources \
+ system/apex/tests \
+ system/core/trusty/utils/trusty-ut-ctrl \
+ system/sepolicy/private/vehicle_binding_util.te \
+ system/sepolicy/vendor/hal_weaver_default.te \
+ system/tools/aidl/build/aidl_api \
+ test/vts/drivers/hal/libcodecoverage \
+ vendor/qcom/opensource/interfaces/display/config/2.0

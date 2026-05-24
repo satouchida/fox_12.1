@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/690: \
+ art/test/1922-owned-monitors-info \
+ art/test/521-checker-array-set-null \
+ art/test/567-checker-builder-intrinsics/src \
+ art/test/913-heaps \
+ development/apps/launchperf/res \
+ development/apps/launchperf/res/layout \
+ development/apps/launchperf/res/values \
+ external/icu/icu4c/source/tools/toolutil \
+ frameworks/av/media/codecs/amrwb/enc/SampleCode \
+ frameworks/base/cmds/incidentd \
+ frameworks/base/keystore/java \
+ frameworks/base/packages/ExternalStorageProvider \
+ frameworks/base/tests/DataIdleTest/src \
+ frameworks/base/tests/DataIdleTest/src/com \
+ frameworks/base/tests/DataIdleTest/src/com/android \
+ frameworks/base/tests/DataIdleTest/src/com/android/tests \
+ frameworks/base/tests/DataIdleTest/src/com/android/tests/dataidle \
+ frameworks/base/tests/TtsTests \
+ frameworks/base/tests/VoiceEnrollment/src \
+ hardware/interfaces/graphics/mapper/2.1/utils/hal \
+ system/core/fs_mgr/libsnapshot \
+ system/sepolicy/vendor/hal_identity_default.te

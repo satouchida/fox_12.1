@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/68: \
+ art/test/045-reflect-array \
+ art/test/302-float-conversion \
+ art/test/402-optimizing-control-flow \
+ art/test/521-regression-integer-field-set \
+ art/test/560-packed-switch/src \
+ art/test/989-method-trace-throw \
+ art/tools/jvmti-agents/simple-force-redefine \
+ bionic/libc/include/utmp.h \
+ bionic/libc/kernel/uapi/asm-arm/asm/signal.h \
+ bionic/libc/kernel/uapi/linux/l2tp.h \
+ development/apps/DevelopmentSettings \
+ development/samples/HoneycombGallery \
+ external/icu/libandroidicu/include/unicode/ugender.h \
+ external/llvm/lib/Support \
+ external/python/cpython3/Lib/concurrent \
+ external/python/cpython3/Lib/concurrent/futures \
+ external/rust/crates/nom \
+ frameworks/base/apct-tests/perftests/textclassifier \
+ frameworks/base/cmds/am \
+ frameworks/base/native/android/tests/activitymanager/UidImportanceHelperApps \
+ frameworks/base/packages/SettingsLib/ActionBarShadow \
+ frameworks/base/services/appwidget \
+ frameworks/base/tests/OdmApps/app \
+ frameworks/base/tests/SmokeTestApps \
+ libcore/ojluni/src/test/javax \
+ prebuilts/misc/common/droiddriver/NOTICE \
+ system/extras/checkpoint_gc \
+ system/linkerconfig/contents/common \
+ system/nfc/src/nfc/llcp \
+ system/sepolicy/public/profman.te \
+ system/tools/aidl/NOTICE

@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/534: \
+ art/test/1990-structural-bad-verify/src \
+ art/test/1995-final-virtual-structural-multithread/src \
+ art/test/1995-final-virtual-structural-multithread/src/art \
+ art/test/477-long-2-float-convers-precision/src \
+ art/test/505-simplifier-type-propagation \
+ art/test/662-regression-alias \
+ art/test/992-source-data \
+ art/test/ForClassLoaderB \
+ bionic/benchmarks/spawn \
+ bionic/libc/include/sys/errno.h \
+ bootable/libbootloader/vts \
+ development/samples/WeatherListWidget \
+ development/samples/apkcachetest/res \
+ frameworks/av/drm/mediacas/plugins/clearkey/tests \
+ frameworks/base/cmds/ime \
+ frameworks/base/core/sysprop/api/com.android.sysprop.watchdog-current.txt \
+ frameworks/base/packages/BackupEncryption/test/robolectric/src/com/android/server/testing/shadows \
+ frameworks/base/services/devicepolicy \
+ hardware/interfaces/automotive/audiocontrol/aidl/aidl_api/android.hardware.automotive.audiocontrol/current \
+ hardware/interfaces/biometrics/fingerprint/2.1/vts/functional \
+ hardware/interfaces/radio/config/1.0/default \
+ hardware/interfaces/security/keymint/support \
+ hardware/interfaces/vibrator/1.1 \
+ prebuilts/sdk/16 \
+ system/apex \
+ system/extras/vbmeta_tools \
+ system/libziparchive/include \
+ system/libziparchive/include/ziparchive \
+ system/nfc/src/nfc/ndef \
+ system/sepolicy/private/inputflinger.te

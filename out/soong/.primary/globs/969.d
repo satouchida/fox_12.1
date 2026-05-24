@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/969: \
+ art/test/178-app-image-native-method \
+ art/test/2022-Invariantloops/src \
+ art/test/589-super-imt \
+ art/test/640-checker-boolean-simd \
+ art/test/728-imt-conflict-zygote/src \
+ art/test/ImageLayoutB \
+ bionic/libc/kernel/uapi/asm-arm/asm/bitsperlong.h \
+ bionic/libc/kernel/uapi/asm-arm/asm/bpf_perf_event.h \
+ external/llvm/lib/ExecutionEngine \
+ frameworks/base/core/tests/coretests/BinderProxyCountingTestService/src \
+ frameworks/base/media/lib/tvremote \
+ frameworks/base/packages/StatementService \
+ frameworks/base/startop/iorap/stress \
+ frameworks/base/tests/permission \
+ frameworks/hardware/interfaces/stats/1.0/test_client \
+ frameworks/native/services/surfaceflinger/TimeStats/timestatsproto \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/current \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/current/android \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/current/android/hardware \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/current/android/hardware/common \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/current/android/hardware/common/fmq \
+ hardware/interfaces/graphics/composer/2.1 \
+ hardware/interfaces/media/omx/1.0 \
+ hardware/interfaces/wifi/hostapd/1.0/vts/functional \
+ libcore/ojluni/src/test/resources \
+ packages/modules/Connectivity/Tethering/tests/mts \
+ packages/modules/SdkExtensions/framework/api/module-lib-removed.txt \
+ prebuilts/jdk/jdk8/linux-x86/jre/lib/jce.jar \
+ system/core/libcutils/NOTICE \
+ system/sepolicy/public/hal_fingerprint.te \
+ vendor/qcom/opensource/interfaces/display/config/1.1

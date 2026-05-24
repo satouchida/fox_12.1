@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/841: \
+ art/test/033-class-init-deadlock/src \
+ art/test/420-const-class \
+ art/test/821-madvise-willneed \
+ art/test/996-breakpoint-obsolete \
+ bionic/libdl \
+ development/samples/VoiceRecognitionService \
+ development/samples/WiFiDirectServiceDiscovery \
+ external/icu/icu4c/source/common/restrace.h \
+ external/python/cpython3/Lib/xmlrpc \
+ frameworks/av/camera/cameraserver \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/64 \
+ frameworks/base/libs/protoutil \
+ frameworks/base/packages/BackupEncryption/test/robolectric/config \
+ frameworks/base/packages/services/CameraExtensionsProxy \
+ frameworks/base/services/tests/servicestests/apks/install_intent_filters/src \
+ frameworks/native/libs/gui/android \
+ frameworks/native/libs/gui/android/gui \
+ hardware/interfaces/audio/effect/5.0/xml \
+ hardware/interfaces/cas/1.0/vts/functional \
+ hardware/interfaces/security/keymint/aidl \
+ prebuilts/sdk/16 \
+ prebuilts/sdk/28/system/api \
+ system/sepolicy/public/otapreopt_chroot.te \
+ system/tools/aidl/aidl_api

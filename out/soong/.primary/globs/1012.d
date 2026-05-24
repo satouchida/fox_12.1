@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1012: \
+ art/test/456-baseline-array-set \
+ art/test/939-hello-transformation-bcp \
+ build/make/tools/fs_config \
+ external/icu/libandroidicu/include/unicode/utmscale.h \
+ external/libdrm/amdgpu/Android.sources.bp \
+ external/llvm/lib/Target/ARM/InstPrinter \
+ external/rust/crates/syn \
+ external/zlib/contrib/minizip/crypt.h \
+ frameworks/av/media/libeffects/dynamicsproc \
+ frameworks/av/services/audiopolicy/service \
+ frameworks/av/services/mediaresourcemanager \
+ frameworks/base/libs/input/tests \
+ frameworks/base/packages/SettingsLib/ProgressBar \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationWideOverlay \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget \
+ frameworks/base/tests/UsbHostExternalManagmentTest/AoapTestDevice \
+ frameworks/hardware/interfaces/stats/1.0/vts/functional \
+ frameworks/native/cmds/surfacereplayer/proto \
+ hardware/interfaces/audio/4.0/config \
+ hardware/interfaces/configstore/1.1 \
+ packages/modules/Connectivity/tests/cts/net \
+ system/libhidl/transport/base/1.0/vts/functional \
+ system/netd/libnetdbpf/include \
+ system/timezone/distro/tools \
+ vendor/qcom/opensource/interfaces/display/config/1.6

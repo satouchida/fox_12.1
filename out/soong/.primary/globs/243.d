@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/243: \
+ art/test/593-checker-long-2-float-regression \
+ art/test/805-TooDeepClassInstanceOf/src \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv4/ipt_REJECT.h \
+ device/qcom/common/gpt-utils \
+ external/icu/icu4c/source/common/unormimp.h \
+ external/magisk-prebuilt/utils \
+ external/zlib/contrib/tests/infcover.h \
+ frameworks/av/services/audiopolicy/engine/config/tests \
+ frameworks/av/services/mediatranscoding/tests/TranscodingUidPolicyTestApp/src \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/core/tests/coretests/apks/install_loc_internal \
+ frameworks/base/packages/SettingsLib/tests/robotests/res \
+ frameworks/base/packages/SettingsLib/tests/robotests/res/layout \
+ frameworks/base/tests/Compatibility \
+ frameworks/base/tests/UsbManagerTests/lib \
+ frameworks/native/opengl/tests/gralloc \
+ hardware/interfaces/wifi/1.5 \
+ hardware/libhardware/modules/audio_remote_submix \
+ kernel/configs/r/android-4.14 \
+ prebuilts \
+ prebuilts/sdk/24/public \
+ system/extras/toolchain-extras \
+ system/sepolicy/apex/com.android.runtime-file_contexts

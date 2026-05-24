@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/900: \
+ art/libdexfile/dex/compact_offset_table.h \
+ art/libdexfile/dex/dex_file_loader.h \
+ art/tools/jvmti-agents/dump-jvmti-state \
+ bionic/libc/kernel/uapi/asm-x86/asm/ist.h \
+ development/apps/CustomLocale/res \
+ external/grpc-grpc/test/cpp/common \
+ frameworks/av/media/codec2/components/amr_nb_wb/NOTICE \
+ frameworks/av/media/libmediaplayerservice/tests/stagefrightRecorder \
+ frameworks/av/media/libstagefright/xmlparser \
+ frameworks/av/services/audioflinger/NOTICE \
+ frameworks/base/tests/MemoryUsage \
+ frameworks/base/tests/SharedLibrary/client/res \
+ frameworks/base/tests/SurfaceComposition \
+ frameworks/base/tests/SystemUIDemoModeController \
+ hardware/interfaces/audio/2.0/config \
+ hardware/interfaces/configstore/utils \
+ hardware/interfaces/radio/config/1.0 \
+ hardware/interfaces/weaver/1.0/vts/functional \
+ packages/modules/SdkExtensions/derive_classpath \
+ prebuilts/sdk/current/extras/material-design \
+ system/extras/partition_tools/aidl \
+ system/extras/tests/framebuffer \
+ system/hardware/interfaces/wifi/keystore/1.0/vts/functional \
+ system/sepolicy/private/service_contexts \
+ system/sepolicy/vendor/hal_memtrack_default.te

@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/591: \
+ art/test/090-loop-formation/src \
+ art/test/1925-self-frame-pop/src \
+ art/test/495-checker-checkcast-tests/src \
+ art/test/582-checker-bce-length \
+ art/test/635-checker-arm64-volatile-load-cc \
+ development/gsi/gsi_util \
+ external/fmtlib/include/fmt/os.h \
+ external/llvm/lib/Target/AArch64/Disassembler \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src/com/android/framework/autolocversionedtestapp \
+ frameworks/base/tests/permission \
+ frameworks/native/libs/nativewindow \
+ frameworks/native/services/surfaceflinger/layerproto \
+ hardware/interfaces/health/utils/libhealthloop \
+ hardware/interfaces/power/aidl \
+ hardware/interfaces/tests/inheritance/1.0/default \
+ prebuilts/sdk/11/public \
+ system/apex/apexd/apexd_testdata/com.android.apex.compressed.avbpubkey \
+ system/core/rootdir/avb \
+ system/linkerconfig

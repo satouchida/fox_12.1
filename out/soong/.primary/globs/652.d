@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/652: \
+ art/libartbase/base/hash_map.h \
+ art/test/105-invoke \
+ art/test/1962-multi-thread-events/src \
+ art/test/908-gc-start-finish/src \
+ art/test/908-gc-start-finish/src/art \
+ art/test/925-threadgroups/src \
+ art/test/996-breakpoint-obsolete \
+ bionic/libc/async_safe \
+ development/samples/WiFiDirectServiceDiscovery \
+ development/samples/apkcachetest \
+ external/llvm/lib/Bitcode/Reader \
+ external/llvm/lib/Target \
+ frameworks/av/media/libstagefright/codecs/raw \
+ frameworks/base/libs/protoutil \
+ frameworks/base/packages/PrintSpooler \
+ frameworks/base/tests/UsbHostExternalManagmentTest/AoapTestHost \
+ frameworks/base/tests/UsesFeature2Test \
+ hardware/interfaces/automotive/audiocontrol/aidl \
+ hardware/interfaces/security/keymint/aidl \
+ prebuilts/sdk/current/extras/material-design-x \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.sharedlibs/com.android.apex.test.sharedlibs.avbpubkey \
+ system/libvintf/include \
+ system/sepolicy/private/coredomain.te \
+ vendor/qcom/opensource/interfaces/servicetracker/1.2

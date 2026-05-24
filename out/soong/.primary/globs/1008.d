@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1008: \
+ art/test/535-deopt-and-inlining \
+ art/test/901-hello-ti-agent \
+ bootable/recovery/tools/recovery_l10n \
+ development/samples/Vault/tests \
+ external/openssh \
+ external/perfetto/test/cts/test_apps \
+ frameworks/av/media/codecs/m4v_h263/dec/test \
+ frameworks/av/media/libaaudio/examples/loopback \
+ frameworks/base/apct-tests/perftests/blobstore/src \
+ frameworks/base/apct-tests/perftests/blobstore/src/com \
+ frameworks/base/apct-tests/perftests/blobstore/src/com/android \
+ frameworks/base/apct-tests/perftests/blobstore/src/com/android/perftests \
+ frameworks/base/apct-tests/perftests/blobstore/src/com/android/perftests/blob \
+ frameworks/base/core/tests/coretests/EnabledTestApp \
+ frameworks/base/core/tests/notificationtests \
+ frameworks/base/packages/FusedLocation/src \
+ frameworks/base/packages/FusedLocation/src/com \
+ frameworks/base/packages/FusedLocation/src/com/android \
+ frameworks/base/packages/FusedLocation/src/com/android/location \
+ frameworks/base/packages/FusedLocation/src/com/android/location/fused \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/Generic \
+ frameworks/base/tests/UsbTests \
+ frameworks/base/tools/aapt2/integration-tests/AutoVersionTest \
+ frameworks/native/libs/sensor/tests \
+ hardware/interfaces/radio/1.3/vts/functional \
+ hardware/interfaces/wifi/supplicant/1.1 \
+ system/hardware/interfaces/suspend/1.0 \
+ system/sepolicy/apex/com.android.conscrypt-file_contexts \
+ system/timezone/input_tools/android/zone_compactor \
+ system/tools/hidl/test/build_variants/2.0

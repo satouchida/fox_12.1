@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/877: \
+ art/test/016-intern \
+ art/test/496-checker-inlining-class-loader \
+ art/test/622-checker-bce-regressions/src \
+ bionic/libc/kernel/uapi/linux/netfilter/nf_log.h \
+ development/samples/SipDemo/src \
+ development/samples/SipDemo/src/com \
+ development/samples/SipDemo/src/com/example \
+ development/samples/SipDemo/src/com/example/android \
+ development/samples/SipDemo/src/com/example/android/sip \
+ external/conscrypt/test-support \
+ external/elfutils/libcpu \
+ external/googletest/googletest/include/gtest/gtest-matchers.h \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32 \
+ frameworks/base/packages/SettingsLib/ProgressBar \
+ frameworks/base/services/restrictions \
+ frameworks/hardware/interfaces/cameraservice/device/2.0 \
+ hardware/interfaces/dumpstate/1.1/default \
+ hardware/interfaces/tetheroffload/control/1.1/vts/functional \
+ hardware/interfaces/wifi/1.3 \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src/com \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src/com/android \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src/com/android/tests \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src/com/android/tests/apex \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/test-src/com/android/tests/apex/sdkextensions \
+ packages/modules/StatsD/tests/apps/statsdapp/src \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com/android \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com/android/server \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com/android/server/cts \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com/android/server/cts/device \
+ packages/modules/StatsD/tests/apps/statsdapp/src/com/android/server/cts/device/statsd \
+ system/sepolicy/private/policy_capabilities \
+ system/timezone/testing \
+ vendor/qcom/opensource/interfaces/camera/postproc/1.0

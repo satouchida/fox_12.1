@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/316: \
+ art/test/1938-transform-abstract-single-impl/src \
+ art/test/426-monitor \
+ art/test/436-rem-float \
+ art/test/642-fp-callees/src \
+ art/test/717-integer-value-of \
+ bionic/libc/include/dirent.h \
+ development/samples/ShortcutSample/src \
+ development/samples/ShortcutSample/src/com \
+ development/samples/ShortcutSample/src/com/example \
+ development/samples/ShortcutSample/src/com/example/android \
+ development/samples/ShortcutSample/src/com/example/android/shortcutsample \
+ external/bouncycastle/NOTICE \
+ external/llvm/lib/Target/Mips \
+ frameworks/base/apct-tests/perftests/multiuser/apps/dummyapp \
+ frameworks/base/packages/AppPredictionLib \
+ frameworks/base/packages/SettingsLib/IllustrationPreference \
+ frameworks/base/tests/benchmarks/internal \
+ frameworks/native/libs/vr/libpdx_default_transport \
+ hardware/interfaces/boot/1.0/vts/functional \
+ hardware/interfaces/dumpstate/1.0 \
+ hardware/interfaces/nfc/1.1 \
+ hardware/interfaces/power/aidl/vts \
+ hardware/interfaces/secure_element/1.0 \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatDefinesAdditionalPermission \
+ prebuilts/misc \
+ system/extras/profcollectd/libprofcollectd \
+ system/security/keystore2/selinux

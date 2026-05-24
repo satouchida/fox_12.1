@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/709: \
+ art/test/627-checker-unroll \
+ art/test/983-source-transform-verify \
+ bionic/libc/include/syslog.h \
+ bionic/libc/kernel/uapi/linux/qnx4_fs.h \
+ build/make/target/product/security \
+ external/apache-http \
+ frameworks/base/apct-tests/perftests/inputmethod \
+ frameworks/base/packages/SettingsLib/search \
+ frameworks/base/services/core \
+ frameworks/base/services/tests/inprocesstests \
+ frameworks/native/services/sensorservice \
+ hardware/interfaces/automotive/audiocontrol/aidl/default \
+ hardware/interfaces/automotive/occupant_awareness/aidl/mock \
+ hardware/interfaces/graphics/allocator/2.0/utils/passthrough \
+ hardware/interfaces/input/classifier/1.0 \
+ hardware/interfaces/secure_element/1.0/vts/functional \
+ hardware/interfaces/tests/extension/vibrator/aidl \
+ packages/modules/Connectivity/Tethering/tests/integration \
+ packages/modules/StatsD/statsd \
+ system/core/fs_mgr/tools

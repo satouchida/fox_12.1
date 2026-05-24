@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/127: \
+ art/test/1957-error-ext \
+ art/test/437-inline \
+ art/test/445-checker-licm \
+ art/test/579-inline-infinite/src \
+ art/test/672-checker-throw-method/src \
+ external/rust/crates/lazy_static \
+ frameworks/base/cmds/vr \
+ frameworks/base/cmds/vr/src \
+ frameworks/base/cmds/vr/src/com \
+ frameworks/base/cmds/vr/src/com/android \
+ frameworks/base/cmds/vr/src/com/android/commands \
+ frameworks/base/cmds/vr/src/com/android/commands/vr \
+ frameworks/base/core/tests/utiltests \
+ frameworks/base/packages/AppPredictionLib/src \
+ frameworks/base/packages/AppPredictionLib/src/com \
+ frameworks/base/packages/AppPredictionLib/src/com/android \
+ frameworks/base/packages/AppPredictionLib/src/com/android/app \
+ frameworks/base/packages/AppPredictionLib/src/com/android/app/prediction \
+ frameworks/base/packages/SettingsLib/UsageProgressBarPreference \
+ frameworks/base/packages/services/PacProcessor/res \
+ frameworks/base/packages/services/Proxy/res \
+ frameworks/base/tests/JobSchedulerPerfTests \
+ hardware/interfaces/audio/7.0 \
+ hardware/interfaces/automotive/vehicle/2.0/utils \
+ hardware/interfaces/boot/1.0/default \
+ packages/modules/Wifi/framework/tests \
+ system/libhidl/transport/memory/1.0 \
+ system/timezone/input_tools/android/tzids/src/test/java \
+ system/timezone/input_tools/android/tzids/src/test/java/com \
+ system/timezone/input_tools/android/tzids/src/test/java/com/android \
+ system/timezone/input_tools/android/tzids/src/test/java/com/android/timezone \
+ system/timezone/input_tools/android/tzids/src/test/java/com/android/timezone/tzids \
+ vendor/qcom/opensource/interfaces/camera/aon/1.0 \
+ vendor/qcom/opensource/interfaces/display/mapper/2.0
