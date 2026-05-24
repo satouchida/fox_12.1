@@ -1,0 +1,13 @@
+commands: <
+  copy_before: <
+    from: "external/minijail/gen_constants.sh"
+    to: "tools/src/external/minijail/gen_constants.sh"
+  >
+  command: "__SBOX_SANDBOX_DIR__/tools/src/external/minijail/gen_constants.sh /home/sato/fox_14.1/out/soong/.intermediates/external/minijail/libminijail_gen_constants_obj/android_arm64_armv8-a/obj/external/minijail/gen_constants.o __SBOX_SANDBOX_DIR__/out/libconstants.c"
+  copy_after: <
+    from: "out/libconstants.c"
+    to: "/home/sato/fox_14.1/out/soong/.intermediates/external/minijail/libminijail_gen_constants/android_arm64_armv8-a/gen/libconstants.c"
+  >
+  input_hash: "2749bbbb9b0fd8990df4e058cc5832b11541af6c6b78fb52509e58ec3573d5b6"
+>
+

@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/323: \
+ art/test/112-double-math \
+ art/test/1941-dispose-stress \
+ art/test/410-floats \
+ art/test/447-checker-inliner3 \
+ art/test/646-checker-simd-hadd/src \
+ art/test/815-invokeinterface-default/src \
+ art/test/920-objects \
+ art/test/982-ok-no-retransform/src \
+ art/test/982-ok-no-retransform/src/art \
+ external/conscrypt/api/intra/removed.txt \
+ external/perfetto/test/cts/producer \
+ external/squashfs-tools \
+ frameworks/av/media/libstagefright/rtsp \
+ frameworks/base/apct-tests/perftests/core/apps/reources_manager \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_External \
+ frameworks/base/services/tests/PackageManagerServiceTests/host \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/DeviceSide \
+ frameworks/native/opengl/tests/gl2_java \
+ hardware/interfaces/sensors/2.1/vts/functional \
+ hardware/interfaces/tv/input/1.0/default \
+ hardware/interfaces/weaver/aidl \
+ hardware/libhardware/modules/sensors/dynamic_sensor/HidUtils \
+ packages/providers/MediaProvider/apex/framework/api/system-removed.txt \
+ prebuilts/sdk/tools/jetifier/jetifier-standalone \
+ system/core/libsysutils \
+ system/extras/multinetwork \
+ system/hardware/interfaces/net/netd/1.1 \
+ system/sepolicy/tools

@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/199: \
+ art/test/1985-structural-redefine-stack-scope \
+ art/test/610-arraycopy/src \
+ art/test/618-checker-induction \
+ bionic/libc/kernel/uapi/linux/atmioc.h \
+ bionic/libc/kernel/uapi/linux/auto_fs4.h \
+ development/tools/mkstubs/src \
+ development/tools/mkstubs/src/com \
+ development/tools/mkstubs/src/com/android \
+ development/tools/mkstubs/src/com/android/mkstubs \
+ development/tools/mkstubs/src/com/android/mkstubs/sourcer \
+ development/tools/mkstubs/src/com/android/mkstubs/stubber \
+ frameworks/av/camera/ndk \
+ frameworks/base/core/tests/coretests/apks/overlay_config \
+ frameworks/base/packages/SettingsLib/SettingsTransition \
+ frameworks/base/test-runner/tests \
+ hardware/interfaces/graphics/mapper/2.0/utils/vts \
+ hardware/interfaces/oemlock/1.0 \
+ hardware/libhardware/modules/thermal \
+ libcore/ojluni \
+ packages/modules/Connectivity/framework/api/system-removed.txt \
+ prebuilts \
+ system/apex/apexd/apexd_testdata/com.android.apex.test_package.preinstall.avbpubkey \
+ system/extras/f2fs_utils/NOTICE \
+ system/sepolicy/private/mdnsd.te \
+ system/sepolicy/vendor/hal_tv_input_default.te \
+ . \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/NOTICE

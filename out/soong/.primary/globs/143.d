@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/143: \
+ art/dalvikvm \
+ art/test/2031-zygote-compiled-frame-deopt \
+ art/test/486-checker-must-do-null-check \
+ art/test/661-checker-simd-reduc \
+ art/test/708-jit-cache-churn \
+ art/test/931-agent-thread/src \
+ bionic/libc/include/sys/poll.h \
+ bionic/libc/kernel/uapi/linux/patchkey.h \
+ external/icu/icu4c/source/i18n/regexst.h \
+ external/icu/libandroidicu/include/unicode/utf.h \
+ external/rust/crates/fallible-iterator/LICENSE \
+ external/selinux \
+ frameworks/av/media/codec2/components/mp3/NOTICE \
+ frameworks/av/media/libmediaplayerservice/tests/stagefrightRecorder/AndroidTest.xml \
+ frameworks/av/media/libstagefright/http \
+ frameworks/base/cmds/incidentd/src \
+ frameworks/base/cmds/uiautomator/cmds/uiautomator/src \
+ frameworks/base/core/tests/utillib \
+ frameworks/base/libs/WindowManager/Shell \
+ frameworks/base/services/tests/servicestests/test-apps/JobTestApp \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl/aidl_api/android.frameworks.automotive.powerpolicy/current \
+ hardware/interfaces/camera/provider/2.7 \
+ hardware/interfaces/tests/multithread/1.0/default \
+ hardware/interfaces/usb/gadget/1.2/default \
+ packages/modules/IPsec/tests/iketests \
+ prebuilts/sdk/28/public \
+ system/netd/server/aidl_api/netd_aidl_interface/3 \
+ system/netd/server/aidl_api/netd_aidl_interface/3/android \
+ system/netd/server/aidl_api/netd_aidl_interface/3/android/net \
+ system/tools/aidl/build/aidl_api/test-piece-1/4 \
+ system/tools/aidl/build/aidl_api/test-root-package/current \
+ vendor/qcom/opensource/interfaces/display/config/1.3

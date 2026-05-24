@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/448: \
+ art/test/1910-transform-with-default/src \
+ art/test/1927-exception-event \
+ art/test/1947-breakpoint-redefine-deopt/src \
+ art/test/1947-breakpoint-redefine-deopt/src/art \
+ art/test/2004-double-virtual-structural-abstract \
+ art/test/616-cha-abstract/src \
+ art/test/991-field-trace-2/src \
+ art/test/991-field-trace-2/src/art \
+ bionic/libc/kernel/uapi/asm-x86/asm/ldt.h \
+ bootable/recovery/tests/AndroidTest.xml \
+ development/samples/WiFiDirectServiceDiscovery \
+ external/conscrypt/openjdk/src/main/java \
+ external/conscrypt/openjdk/src/main/java/org \
+ external/conscrypt/openjdk/src/main/java/org/conscrypt \
+ external/googletest/googletest/test \
+ external/llvm/lib/DebugInfo/PDB/Raw \
+ external/llvm/lib/LTO \
+ external/oj-libjdwp/make/src/classes/build/tools/jdwpgen \
+ frameworks/av/apex/testing \
+ frameworks/base/tests/FixVibrateSetting \
+ frameworks/base/tests/UsbManagerTests/lib \
+ hardware/interfaces/audio/6.0 \
+ hardware/interfaces/audio/common/7.0 \
+ hardware/interfaces/biometrics/fingerprint/aidl/default \
+ hardware/interfaces/neuralnetworks/1.1/utils \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/9/.hash \
+ prebuilts/sdk/13 \
+ system/sepolicy/public/simpleperf.te \
+ tools/platform-compat/build

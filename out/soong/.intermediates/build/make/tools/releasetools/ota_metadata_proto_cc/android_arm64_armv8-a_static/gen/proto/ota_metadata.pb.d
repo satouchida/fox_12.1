@@ -1,0 +1,1 @@
+/home/sato/fox_14.1/out/soong/.intermediates/build/make/tools/releasetools/ota_metadata_proto_cc/android_arm64_armv8-a_static/gen/proto/ota_metadata.pb.cc: build/make/tools/releasetools//ota_metadata.proto

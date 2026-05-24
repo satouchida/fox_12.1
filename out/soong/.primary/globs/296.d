@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/296: \
+ art/dexoptanalyzer \
+ art/libprofile \
+ art/test/054-uncaught \
+ art/test/597-deopt-invoke-stub \
+ art/test/604-hot-static-interface \
+ bionic/libc/system_properties/include/system_properties/contexts.h \
+ development/apps/PushApiTestAppTwo \
+ development/samples/BrokenKeyDerivation \
+ development/samples/JetBoy \
+ external/googletest/googletest/include/gtest/gtest-test-part.h \
+ external/icu/libandroidicu/include/unicode/uformattedvalue.h \
+ external/python/cpython2/Lib/hotshot \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/libs/IntentVerifyUtils \
+ frameworks/base/tests/UsbHostExternalManagmentTest/UsbHostExternalManagmentTestApp/src \
+ hardware/interfaces/audio/effect/7.0 \
+ hardware/interfaces/light/aidl \
+ hardware/interfaces/light/aidl/vts/functional \
+ system/libufdt/NOTICE \
+ system/timezone/input_tools/android/tzlookup_generator

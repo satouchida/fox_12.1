@@ -1,0 +1,89 @@
+license_package_name: "external_libbrillo_license"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_kind: "SPDX-license-identifier-BSD"
+license_condition: "notice"
+license_text: "external/libbrillo/NOTICE"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/SHARED_LIBRARIES/libbrillo-stream.recovery_intermediates/libbrillo-stream.recovery.so"
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libbrillo-stream.recovery_intermediates/libbrillo-stream.recovery.a"
+target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/lib64/libbrillo-stream.so"
+effective_condition: "notice"
+effective_condition: "restricted"
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libc++_static.recovery.meta_lic
+  dep_package_name:  "external_libcxx_license"
+  dep_license_kind: "SPDX-license-identifier-Apache-2.0"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_kind: "SPDX-license-identifier-MIT"
+  dep_license_kind: "SPDX-license-identifier-NCSA"
+  dep_license_condition: "notice"
+  dep_license_text:  "external/libcxx/NOTICE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libc++_static.recovery_intermediates/libc++_static.recovery.a"
+  dep_sub_dep: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libc++abi.recovery.meta_lic
+  dep_sub_dep: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libclang_rt.builtins-aarch64-android.recovery.meta_lic
+  dep_effective_condition: "notice"
+  dep_effective_condition: "restricted"
+}
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libc++demangle.recovery.meta_lic
+  dep_package_name:  "external_libcxxabi_license"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_kind: "SPDX-license-identifier-MIT"
+  dep_license_kind: "SPDX-license-identifier-NCSA"
+  dep_license_condition: "notice"
+  dep_license_text:  "external/libcxxabi/NOTICE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libc++demangle.recovery_intermediates/libc++demangle.recovery.a"
+  dep_sub_dep: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libclang_rt.builtins-aarch64-android.recovery.meta_lic
+  dep_effective_condition: "notice"
+  dep_effective_condition: "restricted"
+}
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libclang_rt.builtins-aarch64-android.recovery.meta_lic
+  dep_package_name:  "prebuilts_clang_host_linux-x86_license"
+  dep_license_kind: "SPDX-license-identifier-Apache-2.0"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_kind: "SPDX-license-identifier-GPL"
+  dep_license_kind: "SPDX-license-identifier-LGPL"
+  dep_license_kind: "SPDX-license-identifier-MIT"
+  dep_license_kind: "SPDX-license-identifier-NCSA"
+  dep_license_kind: "SPDX-license-identifier-PSF-2.0"
+  dep_license_kind: "SPDX-license-identifier-Zlib"
+  dep_license_kind: "legacy_unencumbered"
+  dep_license_condition: "notice"
+  dep_license_condition: "restricted"
+  dep_license_condition: "unencumbered"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libclang_rt.builtins-aarch64-android.recovery_intermediates/libclang_rt.builtins-aarch64-android.recovery.a"
+  dep_effective_condition: "notice"
+  dep_effective_condition: "restricted"
+  dep_effective_condition: "unencumbered"
+}
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libgtest_prod_headers.recovery.meta_lic
+  dep_package_name:  "external_googletest_license"
+  dep_license_kind: "SPDX-license-identifier-Apache-2.0"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_condition: "notice"
+  dep_license_text:  "external/googletest/googletest/LICENSE"
+  dep_license_text:  "external/googletest/googletest/NOTICE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libgtest_prod_headers.recovery_intermediates/libgtest_prod_headers.recovery.a"
+  dep_effective_condition: "notice"
+  dep_effective_condition: "restricted"
+}
+dep {
+  dep_name: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libc++abi.recovery.meta_lic
+  dep_package_name:  "external_libcxxabi_license"
+  dep_license_kind: "SPDX-license-identifier-BSD"
+  dep_license_kind: "SPDX-license-identifier-MIT"
+  dep_license_kind: "SPDX-license-identifier-NCSA"
+  dep_license_condition: "notice"
+  dep_license_text:  "external/libcxxabi/NOTICE"
+  dep_is_container: false
+  dep_target: "/home/sato/fox_14.1/out/target/product/miro/obj/STATIC_LIBRARIES/libc++abi.recovery_intermediates/libc++abi.recovery.a"
+  dep_sub_dep: /home/sato/fox_14.1/out/target/product/miro/gen/META/lic_intermediates/libclang_rt.builtins-aarch64-android.recovery.meta_lic
+  dep_effective_condition: "notice"
+  dep_effective_condition: "restricted"
+}

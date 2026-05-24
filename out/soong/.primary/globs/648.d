@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/648: \
+ art/test/039-join-main \
+ art/test/201-built-in-except-detail-messages \
+ art/test/530-regression-lse \
+ art/test/551-implicit-null-checks \
+ art/test/726-array-store/src \
+ art/test/994-breakpoint-line \
+ external/icu/icu4c/source/i18n \
+ external/nos/host/generic/nugget/proto \
+ frameworks/av/media/codec2/components/aom \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/Phone \
+ frameworks/base/apct-tests/perftests/autofill \
+ frameworks/base/libs/usb \
+ frameworks/base/packages/SettingsLib/HelpUtils \
+ frameworks/base/packages/SettingsLib/SearchProvider/src \
+ frameworks/base/services/tests/servicestests/test-apps/StubApp \
+ frameworks/base/tests/Assist \
+ hardware/interfaces/graphics/composer/2.2/vts/functional \
+ hardware/interfaces/wifi/hostapd/1.2/vts/functional \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesAdditionalPermission \
+ system/apex/shim \
+ system/core/libprocessgroup/cgrouprc \
+ vendor/qcom/opensource/interfaces/display/composer/2.0

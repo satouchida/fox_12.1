@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/813: \
+ art/test/559-bce-ssa/src \
+ bionic/libc/kernel/uapi/asm-x86/asm/a.out.h \
+ bionic/libc/kernel/uapi/linux/netfilter_bridge/ebt_ip6.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6.h \
+ bionic/libc/kernel/uapi/linux/ppdev.h \
+ bionic/libc/kernel/uapi/rdma/bnxt_re-abi.h \
+ development/apps/NinePatchLab/res \
+ development/apps/NinePatchLab/res/drawable \
+ external/llvm/lib/ExecutionEngine/MCJIT \
+ frameworks/av/media/codecs/amrwb/enc/SampleCode \
+ frameworks/av/services/audiopolicy/engine/config/tests \
+ frameworks/av/services/mediaextractor/NOTICE \
+ frameworks/av/services/tuner \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer \
+ frameworks/base/core/tests/mockingcoretests \
+ frameworks/base/services/core/java/com/android/server/speech \
+ frameworks/base/tools/powerstats \
+ frameworks/native/libs/binder/tests/unit_fuzzers \
+ hardware/interfaces/broadcastradio/1.0/vts/functional \
+ packages/modules/Connectivity/Tethering/tests/integration \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesAdditionalPermission \
+ prebuilts \
+ system/core/usbd

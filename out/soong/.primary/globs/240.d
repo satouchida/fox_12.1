@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/240: \
+ art/test/159-app-image-fields/src \
+ art/test/159-app-image-fields/src/AAA \
+ art/test/1957-error-ext \
+ art/test/1970-force-early-return-long \
+ art/test/491-current-method \
+ art/test/986-native-method-bind/src \
+ bionic/libc/include/signal.h \
+ development/apps/PushApiAuthenticator \
+ external/icu/icu4c/source/i18n/numparse_types.h \
+ external/okhttp/okio/okio/src/main/java \
+ external/okhttp/okio/okio/src/main/java/okio \
+ frameworks/base/apex/blobstore/framework/java \
+ frameworks/base/apex/blobstore/framework/java/android \
+ frameworks/base/apex/blobstore/framework/java/android/app \
+ frameworks/base/apex/blobstore/framework/java/android/app/blob \
+ frameworks/base/packages/CtsShim/build \
+ frameworks/base/services/print \
+ frameworks/base/tests/LocationTracker \
+ frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto \
+ frameworks/native/services/vibratorservice \
+ hardware/interfaces/audio/7.0 \
+ hardware/interfaces/boot/1.0/default \
+ hardware/interfaces/drm/1.2/vts/functional \
+ hardware/interfaces/gnss/2.0 \
+ hardware/interfaces/gnss/2.1/vts/functional \
+ libcore/api/module-lib-removed.txt \
+ packages/modules/Wifi/framework/tests \
+ packages/modules/adb/pairing_auth/tests \
+ prebuilts/sdk/12 \
+ system/sepolicy/public \
+ system/sepolicy/public/hal_wifi_hostapd.te

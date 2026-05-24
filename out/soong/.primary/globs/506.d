@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/506: \
+ art/test/017-float/src \
+ art/test/139-register-natives \
+ art/test/573-checker-checkcast-regression \
+ art/test/594-load-string-regression \
+ art/test/995-breakpoints-throw \
+ external/clang/lib/Format \
+ external/e2fsprogs/lib/uuid \
+ external/fmtlib/NOTICE \
+ external/icu/libandroidicu/include/unicode/ucnvsel.h \
+ external/llvm/lib/Target/ARM/Disassembler \
+ frameworks/av/media/libmediaformatshaper \
+ frameworks/base/apex/media/aidl \
+ frameworks/base/cmds/telecom \
+ frameworks/base/media/tests/ScoAudioTest \
+ frameworks/base/media/tests/audiotests \
+ hardware/interfaces/automotive/can/1.0 \
+ hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current \
+ hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current/android \
+ hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current/android/hardware \
+ hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current/android/hardware/light \
+ hardware/interfaces/media/omx/1.0/vts/functional/store \
+ system/libufdt/tests/libufdt_verify \
+ system/sepolicy/private/mediaprovider_app.te \
+ system/sepolicy/private/system_app.te \
+ system/tools/hidl/hidl2aidl/test/1.2

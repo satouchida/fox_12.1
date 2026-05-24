@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/731: \
+ art/test/034-call-null \
+ art/test/304-method-tracing/src \
+ art/test/604-hot-static-interface \
+ art/test/821-madvise-willneed \
+ art/test/947-reflect-method \
+ bionic/libc/kernel/uapi/linux/baycom.h \
+ development/apps/PushApiTestAppTwo \
+ frameworks/base/cmds/svc \
+ frameworks/base/cmds/svc/src \
+ frameworks/base/cmds/svc/src/com \
+ frameworks/base/cmds/svc/src/com/android \
+ frameworks/base/cmds/svc/src/com/android/commands \
+ frameworks/base/cmds/svc/src/com/android/commands/svc \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v1_ext \
+ frameworks/base/packages/overlays/NavigationBarMode2ButtonOverlay \
+ frameworks/base/services/tests/servicestests/apks/install-split-base/src \
+ frameworks/base/tools/aapt2 \
+ frameworks/native/opengl/tests/gl2_basic \
+ hardware/interfaces/automotive/audiocontrol/aidl/vts \
+ hardware/interfaces/gnss/1.1/default \
+ hardware/interfaces/radio/config/1.1/vts/functional \
+ hardware/interfaces/tests/baz/1.0 \
+ hardware/interfaces/wifi/hostapd/1.3 \
+ hardware/interfaces/wifi/supplicant/1.2 \
+ system/extras/module_ndk_libs/libnativehelper \
+ system/vold/tests \
+ test/vts-testcase/hal/usb/gadget/V1_1/host \
+ test/vts/utils/native/trace_processor

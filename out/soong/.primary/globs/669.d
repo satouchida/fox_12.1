@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/669: \
+ art/test/1936-thread-end-events \
+ art/test/530-checker-loops2 \
+ art/test/641-checker-arraycopy \
+ bionic/libc/include/wchar.h \
+ development/apps/NinePatchLab \
+ development/samples/Home/NOTICE \
+ development/samples/StackWidget \
+ external/clang/lib/Tooling/Core \
+ external/icu/icu4c/source/common/ucln_cmn.h \
+ external/icu/icu4c/source/i18n/fphdlimp.h \
+ external/llvm/lib/MC \
+ external/rust/crates/lazycell \
+ frameworks/av/media/codecs/amrnb/fuzzer \
+ frameworks/av/services/tuner \
+ frameworks/base/core/tests/benchmarks \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExtToIntLocTestApp_v1_ext \
+ frameworks/base/tests/HierarchyViewerTest \
+ frameworks/base/tests/libs-permissions/product/java \
+ frameworks/base/tests/libs-permissions/product/java/com \
+ frameworks/base/tests/libs-permissions/product/java/com/android \
+ frameworks/base/tests/libs-permissions/product/java/com/android/test \
+ frameworks/base/tests/libs-permissions/product/java/com/android/test/libs \
+ frameworks/base/tests/libs-permissions/product/java/com/android/test/libs/product \
+ frameworks/native/cmds/servicemanager \
+ hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/.hash \
+ hardware/interfaces/soundtrigger/2.0 \
+ hardware/interfaces/tests/memory/2.0 \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatDefinesAdditionalPermission/res \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.sharedlibs_secondary/com.android.apex.test.sharedlibs_secondary.pem \
+ system/timezone/testing/data/test3/apex \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.1

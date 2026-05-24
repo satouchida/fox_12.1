@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/560: \
+ art/test/685-deoptimizeable \
+ bionic/libc/kernel/uapi/linux/apm_bios.h \
+ external/conscrypt/openjdk/src/test/resources \
+ external/libdrm/data \
+ external/python/cpython2/Lib/wsgiref \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/src \
+ frameworks/base/location/java \
+ frameworks/base/packages/overlays/FontNotoSerifSourceOverlay/res \
+ frameworks/base/packages/overlays/FontNotoSerifSourceOverlay/res/values \
+ frameworks/base/packages/services/CameraExtensionsProxy/src \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com/android \
+ frameworks/base/packages/services/CameraExtensionsProxy/src/com/android/cameraextensions \
+ frameworks/base/services/core/java/com/android/server/speech \
+ frameworks/native/services/memtrackproxy \
+ hardware/interfaces/keymaster/4.0/default \
+ hardware/interfaces/vibrator/1.0/vts/functional \
+ hardware/interfaces/wifi/supplicant/1.0 \
+ sdk/hierarchyviewer/etc \
+ system/apex/tests/src \
+ system/apex/tests/src/com \
+ system/apex/tests/src/com/android \
+ system/apex/tests/src/com/android/tests \
+ system/apex/tests/src/com/android/tests/apex \
+ system/apex/tests/src/com/android/tests/apex/host \
+ system/apex/tests/testdata/com.android.apex.test.avbpubkey \
+ system/ca-certificates \
+ system/hardware/interfaces/net/netd/testutils \
+ system/netd/server/aidl_api/netd_event_listener_interface/current \
+ system/sepolicy/vendor/vndservicemanager.te \
+ vendor/qcom/opensource/interfaces/perf/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.3

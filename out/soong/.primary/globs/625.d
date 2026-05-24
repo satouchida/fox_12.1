@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/625: \
+ art/test/051-thread \
+ art/test/620-checker-bce-intrinsics/src \
+ bionic/libc/include/net/if_arp.h \
+ bionic/libc/kernel/uapi/linux/if_addr.h \
+ external/icu/icu4c/source/i18n/unicode/uspoof.h \
+ external/icu/icu4j \
+ external/selinux/secilc \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExternalLocTestApp_v2_none \
+ frameworks/base/media/jni/soundpool \
+ frameworks/base/packages/SettingsLib/RadioButtonPreference \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget/assets \
+ frameworks/base/services/tests/servicestests/test-apps/ConnTestApp \
+ hardware/interfaces/bluetooth/audio/2.1/vts/functional \
+ hardware/interfaces/neuralnetworks/1.3/vts/functional \
+ hardware/interfaces/vibrator/1.2/vts/functional \
+ prebuilts/sdk/tools \
+ system/nfc/src/nfa/p2p \
+ system/tools/hidl/hidl2aidl/test \
+ vendor/qcom/opensource/interfaces/display/mapper/4.0

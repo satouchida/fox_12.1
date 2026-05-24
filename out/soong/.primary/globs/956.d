@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/956: \
+ art/test/112-double-math/src \
+ art/test/133-static-invoke-super \
+ art/test/1958-transform-try-jit \
+ art/test/548-checker-inlining-and-dce \
+ art/test/632-checker-char-at-bounds \
+ bionic/libc/kernel/uapi/linux/wireguard.h \
+ frameworks/av/media/extractors/ogg/NOTICE \
+ frameworks/base/cmds/bu \
+ frameworks/base/cmds/svc/src \
+ frameworks/base/media/packages/BluetoothMidiService \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/UsesStaticLibrary \
+ frameworks/base/tests/FlickerTests/src \
+ frameworks/base/tests/FlickerTests/src/com \
+ frameworks/base/tests/FlickerTests/src/com/android \
+ frameworks/base/tests/FlickerTests/src/com/android/server \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/close \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/helpers \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/ime \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/launch \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/quickswitch \
+ frameworks/base/tests/FlickerTests/src/com/android/server/wm/flicker/rotation \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/AndroidTest.xml \
+ frameworks/native/vulkan \
+ hardware/interfaces/vibrator/1.3/example \
+ hardware/interfaces/vibrator/aidl/default \
+ packages/modules/IPsec/apex/testing \
+ packages/modules/IPsec/api/current.txt \
+ system \
+ system/netd/tests/benchmarks

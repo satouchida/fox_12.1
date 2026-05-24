@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/514: \
+ art/test/015-switch \
+ art/test/570-checker-select \
+ art/test/821-madvise-willneed \
+ art/test/944-transform-classloaders \
+ bionic/tests/headers/posix \
+ development/samples/CubeLiveWallpaper \
+ development/samples/RSSReader \
+ external/apache-http/api/system-removed.txt \
+ external/elfutils/libebl \
+ external/icing/java/tests/instrumentation \
+ external/icu/icu4c/source \
+ frameworks/base/packages/LocalTransport/src \
+ frameworks/base/packages/LocalTransport/src/com \
+ frameworks/base/packages/LocalTransport/src/com/android \
+ frameworks/base/packages/LocalTransport/src/com/android/localtransport \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference \
+ frameworks/base/packages/overlays/AvoidAppsInCutoutOverlay/res \
+ frameworks/base/services/robotests/src \
+ frameworks/base/tests/SurfaceViewBufferTests \
+ hardware/interfaces/contexthub/1.0/vts/functional \
+ hardware/libhardware/modules/input/evdev \
+ system/sepolicy/public/perfetto.te \
+ system/sepolicy/reqd_mask \
+ test/vts/utils/native/trace_processor

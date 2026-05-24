@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/337: \
+ art/test/070-nio-buffer \
+ art/test/427-bitwise \
+ art/test/451-regression-add-float \
+ art/test/696-loop/src \
+ bionic/benchmarks/spawn/AndroidTest.xml \
+ bionic/libc/kernel/uapi/linux/if_arcnet.h \
+ bootable/libbootloader/vts \
+ external/icing/LICENSE \
+ external/icu/libicu \
+ external/llvm/lib/Target/X86/AsmParser \
+ frameworks/av/media/mtp \
+ frameworks/base/media/tests/EffectsTest/res \
+ frameworks/base/packages/SettingsLib/EmergencyNumber/src \
+ frameworks/base/services \
+ frameworks/base/services/backup/backuplib \
+ frameworks/base/tests/CameraPrewarmTest/src \
+ frameworks/base/tests/Input \
+ frameworks/base/tests/SurfaceControlViewHostTest \
+ frameworks/native/libs/vr/libpdx_uds \
+ hardware/interfaces/audio/2.0 \
+ hardware/interfaces/automotive/audiocontrol/2.0/default \
+ hardware/interfaces/camera/device/1.0 \
+ prebuilts/misc/common/jython \
+ system/sepolicy/public/vendor_toolbox.te \
+ system/sepolicy/vendor/hal_power_default.te \
+ vendor/qcom/opensource/interfaces/display/config/1.0

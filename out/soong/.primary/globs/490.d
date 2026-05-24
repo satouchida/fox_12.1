@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/490: \
+ art/test/139-register-natives \
+ art/test/1975-hello-structural-transformation \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_HMARK.h \
+ external/clang/lib/Format \
+ external/e2fsprogs/lib/uuid \
+ external/icu/icu4c/source/i18n/decContext.h \
+ external/icu/libandroidicu/include/unicode/umsg.h \
+ external/llvm/lib/Target/ARM/Disassembler \
+ frameworks/av/media/libaudioclient \
+ frameworks/base/cmds/telecom \
+ frameworks/base/tests/DataIdleTest \
+ frameworks/base/tests/HugeBackup \
+ frameworks/base/tests/UsbHostExternalManagmentTest/UsbHostExternalManagmentTestApp \
+ frameworks/native/libs/binderdebug/tests \
+ hardware/interfaces/audio/effect/7.0 \
+ hardware/interfaces/media/omx/1.0/vts/functional/store \
+ packages/modules/Connectivity/tests/cts/net/jni \
+ packages/modules/Wifi/service/tests/mts/src \
+ packages/modules/Wifi/service/tests/mts/src/android \
+ packages/modules/Wifi/service/tests/mts/src/android/net \
+ packages/modules/Wifi/service/tests/mts/src/android/net/wifi \
+ packages/modules/Wifi/service/tests/mts/src/android/net/wifi/mts \
+ prebuilts \
+ prebuilts \
+ system/libufdt/tests/libufdt_verify \
+ system/sepolicy/private/profman.te \
+ system/sepolicy/vendor/hal_radio_config_default.te \
+ system/tools/aidl/tests/versioned

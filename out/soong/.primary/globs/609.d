@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/609: \
+ art/test/051-thread \
+ art/test/076-boolean-put/src \
+ art/test/108-check-cast \
+ art/test/139-register-natives \
+ art/test/1961-checker-loop-vectorizer \
+ art/test/VerifySoftFailDuringClinit \
+ bionic/libc/include/sys/timex.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/poll.h \
+ bionic/libc/kernel/uapi/linux/const.h \
+ bionic/libc/kernel/uapi/sound/sof/header.h \
+ external/selinux/secilc \
+ frameworks/av/media/libstagefright/codecs/on2/enc/NOTICE \
+ frameworks/av/media/tests/SampleVideoEncoder/app \
+ frameworks/base/cmds/telecom \
+ frameworks/base/media/jni/soundpool \
+ frameworks/base/services/searchui \
+ frameworks/base/tests/notification \
+ frameworks/hardware/interfaces/bufferhub/1.0 \
+ frameworks/native/opengl/tests/finish \
+ prebuilts/sdk/8 \
+ system/sepolicy/public/tee.te \
+ vendor/qcom/opensource/interfaces/display/mapper/4.0

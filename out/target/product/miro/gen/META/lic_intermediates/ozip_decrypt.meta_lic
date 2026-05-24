@@ -1,0 +1,7 @@
+license_package_name: "ozip_decrypt"
+license_kind: "legacy_by_exception_only"
+license_condition: "by_exception_only"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/EXECUTABLES/ozip_decrypt_intermediates/ozip_decrypt"
+target: "/home/sato/fox_14.1/out/target/product/miro/recovery/root/system/bin/ozip_decrypt"
+effective_condition: "by_exception_only"

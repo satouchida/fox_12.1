@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/167: \
+ art/test/2022-Invariantloops \
+ art/test/671-npe-field-opts/src \
+ art/test/923-monitors \
+ bionic/libc/kernel/uapi/linux/elf.h \
+ bionic/libc/kernel/uapi/linux/in_route.h \
+ bionic/libc/kernel/uapi/linux/nfc.h \
+ frameworks/av/media/libwatchdog \
+ frameworks/base/core/java/android/service/wallpaper \
+ frameworks/base/core/tests/bugreports \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/overlay_apex \
+ frameworks/native/libs/vr/libdvr/tests \
+ hardware/interfaces/automotive/sv/1.0 \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1 \
+ hardware/interfaces/graphics/bufferqueue/1.0 \
+ hardware/interfaces/tv/cec/1.1 \
+ hardware/interfaces/wifi/hostapd/1.2 \
+ system/extras/tests/tcp_nuke_addr \
+ system/nfc/src/nfa/hci \
+ system/sepolicy/vendor \
+ vendor/qcom/opensource/interfaces/debugutils/1.0

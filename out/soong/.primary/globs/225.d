@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/225: \
+ art/test/179-nonvirtual-jni \
+ art/test/446-checker-inliner2/src \
+ bootable/recovery/minadbd \
+ development/apps/BuildWidget/res \
+ external/googletest/googletest/include/gtest/gtest-message.h \
+ external/perfetto/test/cts/producer/res \
+ external/perfetto/test/cts/producer/res/mipmap-hdpi \
+ external/perfetto/test/cts/producer/res/mipmap-mdpi \
+ external/perfetto/test/cts/producer/res/mipmap-xhdpi \
+ external/perfetto/test/cts/producer/res/mipmap-xxhdpi \
+ external/perfetto/test/cts/producer/res/mipmap-xxxhdpi \
+ frameworks/av/include \
+ frameworks/base/NOTICE \
+ frameworks/base/apex/appsearch/framework/api/current.txt \
+ frameworks/base/packages/overlays/NavigationBarMode2ButtonOverlay \
+ hardware/interfaces/health/2.0/default \
+ hardware/interfaces/neuralnetworks/1.3 \
+ hardware/interfaces/tests/expression/1.0 \
+ packages/modules/StatsD/apex/tests/libstatspull/protos \
+ test/vts-testcase/hal/treble/platform_version \
+ vendor/qcom/opensource/interfaces/display/config/1.5 \
+ vendor/qcom/opensource/interfaces/perf/2.1

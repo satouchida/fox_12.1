@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/493: \
+ art/test/009-instanceof/src \
+ art/test/028-array-write/src \
+ art/test/534-checker-bce-deoptimization/src \
+ external/icu/libandroidicu/include/unicode/udata.h \
+ external \
+ frameworks/base/apex/media/service/api \
+ frameworks/base/cmds/uinput/src \
+ frameworks/base/libs/hwui/apex/java \
+ frameworks/base/libs/hwui/apex/java/android \
+ frameworks/base/libs/hwui/apex/java/android/graphics \
+ frameworks/base/packages/CompanionDeviceManager \
+ frameworks/base/tests/SmokeTest/tests/src \
+ frameworks/base/tests/SmokeTest/tests/src/com \
+ frameworks/base/tests/SmokeTest/tests/src/com/android \
+ frameworks/base/tests/SmokeTest/tests/src/com/android/smoketest \
+ frameworks/base/tests/StagedInstallTest/src \
+ hardware/interfaces/memtrack/aidl/default \
+ hardware/interfaces/tests/extension/vibrator/aidl/client \
+ packages/modules/Connectivity/Tethering/common/TetheringLib/api/system-removed.txt \
+ system/security/keystore2/legacykeystore \
+ system/timezone/input_tools/android/telephonylookup_generator

@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/641: \
+ art/build \
+ art/dex2oat \
+ art/test/004-InterfaceTest \
+ art/test/1917-get-stack-frame/src \
+ art/test/1917-get-stack-frame/src/art \
+ art/test/1930-monitor-info \
+ art/test/202-thread-oome \
+ art/test/476-checker-ctor-memory-barrier \
+ art/test/480-checker-dead-blocks/src \
+ art/test/552-checker-sharpening/src \
+ art/test/616-cha-regression-proxy-method \
+ art/test/918-fields \
+ bionic/libc/kernel/uapi/linux/usbip.h \
+ external/brotli/c/common \
+ external/elfutils/libcpu \
+ external/strace/LICENSE \
+ frameworks/av/media/libstagefright/codecs/g711/dec \
+ frameworks/base/media/tests/players \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayExtraWideBack/res \
+ frameworks/base/tests/SoundTriggerTestApp \
+ frameworks/native/opengl/libs \
+ system/apex/apexer \
+ system/security/keystore2/aidl/android/security/metrics \
+ system/sepolicy/public/gmscore_app.te \
+ system/tools/aidl/tests/stability_test/android/aidl/tests/nonvintf \
+ test/vts/drivers/resource \
+ tools/platform-compat/java/android/compat/testing/app \
+ vendor/qcom/opensource/interfaces/wifi/hostapd/1.1

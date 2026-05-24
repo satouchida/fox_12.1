@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/934: \
+ art/test/044-proxy \
+ art/test/1997-structural-shadow-method \
+ art/test/419-long-parameter \
+ art/test/943-private-recursive-jit/src \
+ bionic/libc/kernel/uapi \
+ external \
+ external/libdrm/tests/modetest \
+ external/nos/host/generic/LICENSE \
+ frameworks/av/media/libstagefright/writer_fuzzers \
+ frameworks/av/services/mediatranscoding/tests/TranscodingUidPolicyTestApp \
+ frameworks/base/apex/appsearch/testing \
+ frameworks/base/core/tests/coretests/apks/install_loc_internal \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocTestApp \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding \
+ frameworks/base/packages/SettingsLib/DisplayDensityUtils/src \
+ frameworks/base/packages/SettingsLib/SettingsTheme \
+ frameworks/base/tests/VoiceInteraction \
+ frameworks/base/wifi/tests \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/aidl_api/android.frameworks.automotive.telemetry/current \
+ frameworks/native/opengl/tests/gl2_cameraeye \
+ frameworks/native/services/inputflinger/reader \
+ hardware/interfaces/gnss/2.0/default \
+ hardware/interfaces/tv/tuner/config \
+ prebuilts/sdk/30/system/api \
+ prebuilts/sdk/7 \
+ system/core/init/AndroidTest.xml \
+ system/core/libsync/NOTICE \
+ system/memory/lmkd/libpsi \
+ vendor/qcom/opensource/interfaces/camera/aon/1.1

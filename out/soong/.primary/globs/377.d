@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/377: \
+ art/adbconnection \
+ art/test/1935-get-set-current-frame-jit/src \
+ art/test/304-method-tracing \
+ art/test/507-referrer \
+ bionic/libc/include/iconv.h \
+ bionic/libc/kernel/uapi/linux/pkt_sched.h \
+ bionic/libc/kernel/uapi/linux/tc_ematch/tc_em_meta.h \
+ external/apache-harmony/luni/src/test/impl \
+ external/googletest/googletest/include \
+ external/googletest/googletest/include/gtest \
+ external/googletest/googletest/include/gtest/internal \
+ external/googletest/googletest/include/gtest/internal/custom \
+ external/grpc-grpc-java/protobuf-lite \
+ frameworks/av/media/libnblog \
+ frameworks/base/tests/SurfaceComposition/res \
+ frameworks/base/tests/SystemUIDemoModeController/res \
+ hardware/interfaces/contexthub/1.2 \
+ hardware/interfaces/gatekeeper/1.0/software/tests \
+ hardware/interfaces/wifi/supplicant/1.2 \
+ hardware/libhardware/modules/vibrator \
+ sdk/hierarchyviewer \
+ system/linkerconfig/testmodules/vndkext \
+ system/netd/server/aidl_api/netd_aidl_interface/2/.hash \
+ system/sepolicy/apex/com.android.ipsec-file_contexts \
+ system/sepolicy/private/automotive_display_service.te \
+ vendor/qcom/opensource/interfaces/wifi/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.2

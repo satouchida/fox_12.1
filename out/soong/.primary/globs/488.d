@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/488: \
+ art/libdexfile/dex/standard_dex_file.h \
+ art/test/115-native-bridge \
+ art/test/132-daemon-locks-shutdown/src \
+ art/test/1961-obsolete-jit-multithread/src \
+ art/test/1961-obsolete-jit-multithread/src/art \
+ art/test/1972-jni-id-swap-indices \
+ art/test/530-checker-lse \
+ art/test/530-regression-lse \
+ art/test/963-default-range-smali/src \
+ art/tools/veridex \
+ bionic/libc/include/pthread.h \
+ bionic/libc/include/sys/reg.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_pkttype.h \
+ external/icu/icu4c/source/common/ucasemap_imp.h \
+ external/icu/icu4c/source/i18n/unicode/ufieldpositer.h \
+ external/nos/host/generic/libnos_transport \
+ external/okhttp \
+ frameworks/av/media/codec2/components/avc \
+ frameworks/base/apct-tests/perftests/autofill/AndroidTest.xml \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_None \
+ frameworks/base/tests/UsageStatsTest/res \
+ hardware/interfaces/automotive/audiocontrol/aidl/aidl_api/android.hardware.automotive.audiocontrol/1/.hash \
+ hardware/interfaces/configstore/1.0/vts/functional \
+ hardware/interfaces/graphics/mapper/2.1/default \
+ hardware/interfaces/input/classifier/1.0/vts/functional \
+ hardware/interfaces/nfc/1.2/vts/functional \
+ libcore/metrictests/memory/host \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/2 \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/2/android \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/2/android/net \
+ system/security/ondevice-signing/proto \
+ system/tools/sysprop \
+ system/tools/xsdc/tests/resources/simple_complex_content/simple_complex_content.xsd \
+ test/vts/tools/vts-core-tradefed/res \
+ test/vts/tools/vts-core-tradefed/res/config \
+ tools/platform-compat/java/android/compat/testing/app

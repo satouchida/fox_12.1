@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/234: \
+ art/test/165-lock-owner-proxy/src \
+ art/test/1933-monitor-current-contended \
+ art/test/408-move-bug \
+ art/test/478-checker-clinit-check-pruning \
+ art/test/519-bound-load-class \
+ art/test/603-checker-instanceof \
+ bionic/libfdtrack \
+ external/icu/icu4c/source/common/pluralmap.h \
+ external/icu/icu4c/source/common/unicode/putil.h \
+ external/icu/libandroidicu/include/unicode/uscript.h \
+ frameworks/base/sax/tests/saxtests/res \
+ frameworks/base/tools/processors/staledataclass/src \
+ frameworks/base/tools/processors/staledataclass/src/android \
+ frameworks/base/tools/processors/staledataclass/src/android/processor \
+ frameworks/base/tools/processors/staledataclass/src/android/processor/staledataclass \
+ frameworks/native/opengl/tests/linetex \
+ frameworks/native/services/powermanager/benchmarks \
+ hardware/interfaces/bluetooth/a2dp/1.0 \
+ hardware/interfaces/boot/1.2/vts/functional \
+ hardware/interfaces/graphics/common/aidl \
+ hardware/interfaces/input/common/1.0 \
+ prebuilts/misc/common/robolectric/3.6.1 \
+ system/libhwbinder/NOTICE \
+ system/sepolicy/private/compat/28.0/28.0.compat.cil \
+ system/sepolicy/vendor/mediacodec.te

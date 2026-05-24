@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/13: \
+ art/test/550-checker-multiply-accumulate \
+ external/avb/test/corpus \
+ frameworks/av/media/extractors/tests \
+ frameworks/av/media/libaudioclient/fuzzer \
+ frameworks/av/media/libmediatranscoding/transcoder/benchmark \
+ frameworks/base/tests/ProtoInputStreamTests/src \
+ frameworks/base/tests/ProtoInputStreamTests/src/com \
+ frameworks/base/tests/ProtoInputStreamTests/src/com/android \
+ frameworks/base/tests/ProtoInputStreamTests/src/com/android/test \
+ frameworks/base/tests/ProtoInputStreamTests/src/com/android/test/protoinputstream \
+ frameworks/base/tests/TouchLatency \
+ frameworks/native/opengl/tests/testViewport \
+ hardware/interfaces/bluetooth/1.0 \
+ hardware/interfaces/camera/common/1.0 \
+ hardware/interfaces/neuralnetworks/utils/service \
+ hardware/interfaces/tv/tuner/1.0 \
+ packages/modules/SdkExtensions/gen_sdk \
+ system/security/keystore-engine

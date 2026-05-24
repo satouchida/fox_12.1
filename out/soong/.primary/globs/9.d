@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/9: \
+ art/test/923-monitors \
+ art/test/987-agent-bind \
+ bionic/libc/kernel/uapi/asm-x86/asm/hw_breakpoint.h \
+ bionic/libc/kernel/uapi/linux/netfilter/nf_conntrack_tuple_common.h \
+ external/nos/host/generic/libnos_datagram/NOTICE \
+ frameworks/av/media/libmedia/tests/fuzzer \
+ frameworks/av/media/libnblog \
+ frameworks/base/packages/EasterEgg \
+ frameworks/base/tests/DpiTest \
+ frameworks/base/tools/obbtool \
+ hardware/interfaces/automotive/sv/1.0 \
+ hardware/interfaces/contexthub/1.2 \
+ hardware/interfaces/drm/1.0 \
+ hardware/interfaces/tests/lazy/1.1 \
+ hardware/libhardware/modules/vibrator \
+ sdk/hierarchyviewer \
+ system/apex/tests/src \
+ system/apex/tests/src/com \
+ system/apex/tests/src/com/android \
+ system/apex/tests/src/com/android/tests \
+ system/apex/tests/src/com/android/tests/apex \
+ system/apex/tests/src/com/android/tests/apex/host \
+ system/libbase/include/android-base/cmsg.h \
+ system/linkerconfig/testmodules/vndkext \
+ system/sepolicy/public \
+ vendor/qcom/opensource/interfaces/debugutils/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/1.0

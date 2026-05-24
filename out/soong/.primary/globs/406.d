@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/406: \
+ art/libartbase/base/bit_vector.h \
+ art/test/532-checker-nonnull-arrayset \
+ art/test/568-checker-onebit/src \
+ art/test/605-new-string-from-bytes \
+ art/test/642-fp-callees/src \
+ art/test/927-timers \
+ art/test/942-private-recursive \
+ bionic/libc/async_safe/include \
+ bionic/libc/async_safe/include/async_safe \
+ build/make/tools \
+ development/samples/ShortcutSample/src \
+ external/rust/crates/quote \
+ frameworks/av/media/extractors/midi/NOTICE \
+ frameworks/av/services/audiopolicy/engineconfigurable \
+ frameworks/base/keystore/tests \
+ frameworks/base/packages/DynamicSystemInstallationService \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/res \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/res/layout \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com/android \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com/android/server \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com/android/server/wm \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com/android/server/wm/flicker \
+ frameworks/base/tests/FlickerTests/test-apps/flickerapp/src/com/android/server/wm/flicker/testapp \
+ hardware/interfaces/graphics/composer/2.4/utils/passthrough \
+ hardware/interfaces/weaver/1.0 \
+ prebuilts/sdk/32/system \
+ prebuilts/sdk/5 \
+ system/core/libsparse \
+ system/sepolicy/private/preopt2cachename.te

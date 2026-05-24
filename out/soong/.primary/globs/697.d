@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/697: \
+ art/test/620-checker-bce-intrinsics \
+ art/test/658-fp-read-barrier \
+ art/test/DexToDexDecompiler \
+ bionic/libc/kernel/uapi/asm-x86/asm/unistd_32.h \
+ external/icu/icu4c/source/i18n/unicode/tzrule.h \
+ external/icu/icu4j \
+ external/zlib/google/compression_utils_portable.h \
+ frameworks/av/media/codec2/hidl/services \
+ frameworks/base/cmds/sm \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp \
+ frameworks/base/services/searchui \
+ frameworks/base/tests/DataIdleTest \
+ frameworks/base/tests/appwidgets/AppWidgetHostTest \
+ frameworks/base/tests/notification/src \
+ frameworks/native/libs/nativebase/include \
+ hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/current \
+ hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/current \
+ packages/modules/Connectivity/tests/cts/hostside/app \
+ system/extras/tests/NOTICE

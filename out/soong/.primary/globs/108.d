@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/108: \
+ art/test/1974-resize-array \
+ art/test/489-current-method-regression/src \
+ bionic/libc/include/bits/in_addr.h \
+ development/tools/etc1tool \
+ external/libcxx \
+ frameworks/base/core/tests/devicestatetests/src \
+ frameworks/base/tests/UsbManagerTests/lib \
+ frameworks/base/tests/utils/hostutils \
+ frameworks/native/services/surfaceflinger/sysprop \
+ hardware/interfaces/fastboot/1.1 \
+ hardware/interfaces/tetheroffload/control/1.1 \
+ kernel/configs/r/android-4.14 \
+ packages/modules/StatsD/apex/tests/libstatspull/src \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com/android \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com/android/internal \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com/android/internal/os \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com/android/internal/os/statsd \
+ packages/modules/StatsD/apex/tests/libstatspull/src/com/android/internal/os/statsd/libstats \
+ system/extras/simpleperf/runtest \
+ system/gatekeeper \
+ system/sepolicy/private/adbd.te

@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/258: \
+ art/test/084-class-init \
+ art/test/094-pattern \
+ art/test/1924-frame-pop-toggle \
+ art/test/476-checker-ctor-fence-redun-elim/src \
+ art/test/558-switch/src \
+ art/test/566-polymorphic-inlining/src \
+ bionic/libc/kernel/uapi/linux/netfilter/nf_conntrack_tcp.h \
+ bootable/recovery/NOTICE \
+ development/samples/StartingWindow/res \
+ external/scudo/standalone/include \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayTwo \
+ frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit/src \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit/src/com \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit/src/com/android \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit/src/com/android/bluetoothmidiservice \
+ frameworks/base/tests/TransformTest \
+ frameworks/base/tests/UsbTests/res \
+ frameworks/base/tests/UsbTests/res/raw \
+ frameworks/base/tools/processors/staledataclass \
+ hardware/interfaces/automotive/evs/1.0/vts/functional \
+ hardware/interfaces/graphics/composer/2.4 \
+ packages/modules/StatsD/framework/api/current.txt \
+ prebuilts/sdk/renderscript \
+ system/security/keystore2/src/crypto \
+ vendor/qcom/opensource/interfaces/display/config/1.11

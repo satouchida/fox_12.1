@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/937: \
+ art/test/430-live-register-slow-path/src \
+ art/test/514-shifts \
+ bionic/libc/kernel/uapi/linux/auto_fs.h \
+ development/samples/ShortcutSample \
+ external/icu/icu4c/source/i18n/csrecog.h \
+ external/libchrome/third_party/jinja2 \
+ external/python/cpython2/Lib/unittest \
+ external/python/cpython2/Lib/unittest/test \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL \
+ frameworks/base/core/tests/systemproperties \
+ frameworks/base/packages/SettingsLib/Utils/res \
+ frameworks/base/packages/SettingsLib/Utils/res/values \
+ frameworks/base/tests/ApkVerityTest/src \
+ frameworks/native/cmds/dumpsys/tests \
+ frameworks/native/services/inputflinger/sysprop \
+ hardware/interfaces/usb/gadget/1.1 \
+ packages/modules/Permission \
+ packages/modules/SdkExtensions/tests/cts/Extensions \
+ prebuilts/misc/common/robolectric \
+ system/sepolicy/vendor/hal_wifi_hostapd_default.te

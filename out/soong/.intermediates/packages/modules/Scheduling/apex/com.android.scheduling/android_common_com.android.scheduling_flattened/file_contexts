@@ -1,0 +1,4 @@
+/system/apex/com\.android\.scheduling(/.*)?           u:object_r:system_file:s0
+
+/system/apex/com\.android\.scheduling/apex_manifest\.pb u:object_r:system_file:s0
+/system/apex/com\.android\.scheduling/ u:object_r:system_file:s0

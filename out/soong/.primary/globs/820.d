@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/820: \
+ art/test/402-optimizing-control-flow \
+ art/test/524-boolean-simplifier-regression \
+ art/test/666-dex-cache-itf/src \
+ art/tools/jvmti-agents/simple-force-redefine \
+ bionic/apex/com.android.runtime.avbpubkey \
+ development/apps/DevelopmentSettings \
+ frameworks/base/apct-tests/perftests/utils \
+ frameworks/base/apct-tests/perftests/utils/src \
+ frameworks/base/apct-tests/perftests/utils/src/android \
+ frameworks/base/apct-tests/perftests/utils/src/android/perftests \
+ frameworks/base/apct-tests/perftests/utils/src/android/perftests/utils \
+ frameworks/base/core/tests/coretests/apks/install_complete_package_info/src \
+ frameworks/base/core/tests/overlaytests/device/test-apps/FrameworkOverlay \
+ frameworks/base/native/android/tests/activitymanager/UidImportanceHelperApps \
+ frameworks/base/tests/TaskOrganizerTest \
+ frameworks/native/services/surfaceflinger/sysprop \
+ hardware/interfaces/automotive/can/1.0/vts/utils \
+ hardware/interfaces/automotive/evs/common/utils/default \
+ hardware/interfaces/contexthub/1.2/vts/functional \
+ hardware/interfaces/tests/libhwbinder/1.0 \
+ packages/modules/Connectivity/tests/integration \
+ packages/modules/IPsec/apex/com.android.ipsec.avbpubkey \
+ system/extras/checkpoint_gc \
+ system/extras/squashfs_utils/NOTICE \
+ system/tools/xsdc/tests/resources/group

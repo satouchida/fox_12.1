@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/363: \
+ art/test/2033-shutdown-mechanics \
+ bionic/libc/kernel/uapi/linux/gfs2_ondisk.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_mh.h \
+ bionic/libc/kernel/uapi/linux/smc_diag.h \
+ bionic/libc/system_properties/include/system_properties/system_properties.h \
+ frameworks/av/services/mediametrics/benchmarks \
+ frameworks/base/services/tests/servicestests/apks/install_intent_filters \
+ frameworks/base/tests/SystemMemoryTest/device/src \
+ frameworks/base/tests/SystemMemoryTest/device/src/com \
+ frameworks/base/tests/SystemMemoryTest/device/src/com/android \
+ frameworks/base/tests/SystemMemoryTest/device/src/com/android/tests \
+ frameworks/base/tests/SystemMemoryTest/device/src/com/android/tests/sysmem \
+ frameworks/base/tests/SystemMemoryTest/device/src/com/android/tests/sysmem/device \
+ frameworks/base/tests/TaskOrganizerTest \
+ frameworks/base/tools/processors/view_inspector \
+ frameworks/native/libs/binder/ndk/tests \
+ frameworks/native/services/surfaceflinger/sysprop \
+ hardware/interfaces/automotive/can/1.0/vts/utils \
+ hardware/interfaces/automotive/evs/common/utils/default \
+ hardware/interfaces/contexthub/1.2/vts/functional \
+ hardware/interfaces/gnss/1.0 \
+ hardware/interfaces/tests/libhwbinder/1.0 \
+ packages/modules/SdkExtensions/tests/cts/Classpaths \
+ system/extras/squashfs_utils \
+ system/sepolicy/vendor \
+ vendor/qcom/opensource/interfaces/cryptfshw/1.0 \
+ vendor/qcom/opensource/interfaces/display/config/1.16

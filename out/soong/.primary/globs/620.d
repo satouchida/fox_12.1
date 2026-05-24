@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/620: \
+ art/test/637-checker-throw-inline \
+ art/test/676-proxy-jit-at-first-use \
+ art/test/914-hello-obsolescence \
+ art/test/927-timers/src \
+ frameworks/base/services/musicrecognition \
+ frameworks/base/services/tests/PackageManager/packageinstaller \
+ frameworks/base/tests/UsageReportingTest \
+ hardware/interfaces/biometrics/face/1.0/default \
+ hardware/interfaces/gatekeeper/1.0 \
+ hardware/interfaces/graphics/composer/2.2/utils/hal \
+ hardware/interfaces/light/2.0/default \
+ hardware/libhardware/modules/fingerprint \
+ prebuilts \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.baz/com.android.apex.test.baz.avbpubkey \
+ system/security/keystore \
+ system/tools/aidl/build/aidl_api/test-root-package/2 \
+ system/tools/xsdc/tests/resources/purchase_simple \
+ system/unwinding/libunwindstack/tests/files/offline/shared_lib_in_apk_arm64 \
+ test/vts/testcases/host/fastboot_getvar/src \
+ test/vts/testcases/host/fastboot_getvar/src/com \
+ test/vts/testcases/host/fastboot_getvar/src/com/android \
+ test/vts/testcases/host/fastboot_getvar/src/com/android/tests \
+ vendor/qcom/opensource/interfaces/display/demura/1.0

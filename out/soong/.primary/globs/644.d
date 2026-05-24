@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/644: \
+ art/test/103-string-append \
+ art/test/105-invoke \
+ art/test/477-checker-bound-type \
+ bionic/libc/kernel/uapi/linux/coff.h \
+ bionic/libc/kernel/uapi/linux/stm.h \
+ bionic/libc/kernel/uapi/linux/v4l2-common.h \
+ build/make/tools/signapk \
+ development/samples/apkcachetest \
+ frameworks/av/media/libstagefright/codecs/common/NOTICE \
+ frameworks/av/services/oboeservice/fuzzer \
+ frameworks/base/packages/BackupEncryption/test/robolectric-integration/config \
+ frameworks/base/packages/CtsShim/build \
+ frameworks/base/packages/SettingsLib/MainSwitchPreference \
+ frameworks/base/packages/SettingsLib/tests/integ \
+ frameworks/base/tests/AccessoryDisplay/sink \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl \
+ frameworks/opt/net/voip/src \
+ hardware/interfaces/dumpstate/1.1 \
+ packages/modules/adb/pairing_connection \
+ prebuilts/misc/common/androidx-test \
+ prebuilts/misc/common/tradefed \
+ system/libziparchive/include \
+ system/tools/hidl/hidl2aidl/test/1.1 \
+ test/vts-testcase/hal/treble/vintf/libvts_vintf_test_common

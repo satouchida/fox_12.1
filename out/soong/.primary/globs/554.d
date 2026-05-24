@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/554: \
+ art/libartbase/base/bit_utils.h \
+ art/runtime \
+ art/test/080-oom-throw \
+ art/test/102-concurrent-gc \
+ art/test/1339-dead-reference-safe/src \
+ art/test/1995-final-virtual-structural-multithread \
+ art/test/477-long-2-float-convers-precision \
+ art/test/485-checker-dce-switch/src \
+ art/test/917-fields-transformation/src \
+ art/test/926-multi-obsolescence/src \
+ development/samples/MultiDisplay \
+ external/libdrm/tests/util/Android.sources.bp \
+ external/llvm/lib/IR \
+ frameworks/base/core/tests/coretests/apks/install_verifier_bad \
+ frameworks/base/packages/InputDevices \
+ frameworks/base/tests/NullHomeTest/src \
+ frameworks/base/tests/NullHomeTest/src/com \
+ frameworks/base/tests/NullHomeTest/src/com/android \
+ frameworks/base/tests/NullHomeTest/src/com/android/test \
+ frameworks/base/tests/NullHomeTest/src/com/android/test/nullhome \
+ hardware/interfaces/automotive/occupant_awareness/aidl \
+ hardware/interfaces/biometrics/fingerprint/2.1 \
+ hardware/interfaces/bluetooth/1.1 \
+ hardware/interfaces/drm/1.4 \
+ hardware/interfaces/vr/1.0 \
+ packages/providers/MediaProvider/tests/client \
+ system/core/trusty \
+ system/libbase/include/android-base/errno_restorer.h

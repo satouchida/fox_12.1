@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/222: \
+ art/test/2031-zygote-compiled-frame-deopt \
+ bionic/libc/kernel/uapi/linux/nbd.h \
+ build/make/tools/product_config/src \
+ build/make/tools/product_config/src/com \
+ build/make/tools/product_config/src/com/android \
+ build/make/tools/product_config/src/com/android/build \
+ build/make/tools/product_config/src/com/android/build/config \
+ frameworks/av/media/codec2/components/mp3 \
+ frameworks/av/media/codec2/hidl/1.0/vts/functional/component \
+ frameworks/av/media/libstagefright/http \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src \
+ frameworks/av/services/camera/libcameraservice/fuzzer \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocAllPermsTestApp \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/64/jni \
+ frameworks/base/core/tests/screenshothelpertests \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayNarrowBack \
+ frameworks/base/tests/WindowAnimationJank \
+ hardware/interfaces/audio/core/all-versions/default/util \
+ hardware/interfaces/camera/provider/2.7 \
+ hardware/interfaces/cas/1.1 \
+ hardware/interfaces/tests/multithread/1.0/default \
+ hardware/interfaces/usb/gadget/1.2/default \
+ hardware/libhardware/modules/soundtrigger \
+ packages/modules/IPsec/tests/iketests \
+ system/libhidl/transport/base/1.0 \
+ test/vts/testcases/target/hal_lights

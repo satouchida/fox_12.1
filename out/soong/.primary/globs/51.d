@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/51: \
+ art/test/112-double-math \
+ art/test/1920-suspend-native-monitor/src \
+ art/test/1920-suspend-native-monitor/src/art \
+ art/test/410-floats \
+ art/test/641-iterations \
+ art/test/680-checker-deopt-dex-pc-0 \
+ art/test/IMTA \
+ bionic/libc/kernel/uapi/asm-arm/asm/unistd-oabi.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_tcpudp.h \
+ bionic/libc/kernel/uapi/linux/target_core_user.h \
+ development/samples/BrokenKeyDerivation/tests \
+ external/clang/tools/libclang \
+ external/icu/icu4c/source/common/messageimpl.h \
+ external/squashfs-tools \
+ frameworks/av/media/libaudiohal \
+ frameworks/av/media/libstagefright/rtsp \
+ frameworks/base/packages/PackageInstaller \
+ frameworks/base/tests/libs-permissions \
+ frameworks/native/opengl/tests/gl2_java \
+ hardware/interfaces/renderscript/1.0 \
+ hardware/interfaces/wifi/1.0 \
+ hardware/libhardware/modules/sensors/dynamic_sensor/HidUtils \
+ packages/modules/IPsec/tests/cts \
+ prebuilts/sdk/23 \
+ system/hardware/interfaces/net/netd/1.1 \
+ system/sepolicy/public/attributes \
+ system/sepolicy/tools \
+ system/tools/xsdc/tests/resources/enum_type/attr_enumtype.xsd \
+ .

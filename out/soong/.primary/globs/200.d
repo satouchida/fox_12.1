@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/200: \
+ art/test/637-checker-throw-inline \
+ art/test/914-hello-obsolescence \
+ bionic/libc/kernel/uapi/asm-generic/mman.h \
+ external/avb/test/data \
+ external/clang/lib/ARCMigrate \
+ external/llvm/lib/Target/AArch64/Utils \
+ external/sqlite \
+ frameworks/av/camera \
+ frameworks/base/data/etc \
+ frameworks/base/tests/AccessibilityEventsLogger \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest/app/DummyDPC/res \
+ frameworks/base/tests/ServiceCrashTest \
+ frameworks/hardware/interfaces/automotive/telemetry/aidl/android/frameworks/automotive/telemetry \
+ hardware/interfaces/atrace/1.0 \
+ hardware/interfaces/audio/policy/1.0/vts/functional \
+ hardware/interfaces/automotive/evs/common/utils/default/test/fuzz \
+ hardware/interfaces/biometrics/fingerprint/2.3 \
+ hardware/interfaces/graphics/common/1.0 \
+ hardware/interfaces/graphics/composer/2.4/default \
+ hardware/interfaces/neuralnetworks/1.2 \
+ system/libhidl/transport/allocator/1.0/vts/functional \
+ vendor \
+ vendor/qcom/opensource/interfaces/display/demura/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/hostapd/1.0

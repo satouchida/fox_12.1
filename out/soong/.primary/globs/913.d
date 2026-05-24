@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/913: \
+ art/test/006-args \
+ art/test/086-null-super \
+ art/test/1337-gc-coverage/src \
+ art/test/1339-dead-reference-safe \
+ art/test/140-dce-regression \
+ art/test/1986-structural-redefine-multi-thread-stack-scope \
+ art/test/478-checker-clinit-check-pruning \
+ art/test/500-instanceof \
+ art/test/519-bound-load-class \
+ bionic/libc/kernel/uapi/linux/dma-heap.h \
+ frameworks/av/drm/libdrmframework/plugins/common/util \
+ frameworks/base/apct-tests/perftests/core/apps/overlay/res \
+ frameworks/base/core/tests/hosttests/test-apps/SimpleTestApp \
+ frameworks/base/packages/SystemUI/plugin/src \
+ frameworks/base/services/companion \
+ frameworks/base/tests/NullHomeTest \
+ hardware/interfaces/gatekeeper/1.0/software \
+ hardware/interfaces/power/1.2/vts/functional \
+ hardware/interfaces/secure_element/1.2 \
+ hardware/interfaces/thermal/1.0 \
+ hardware/libhardware_legacy/audio \
+ packages/modules/Permission/PermissionController/tests/outofprocess \
+ prebuilts/misc/common/nimbus-jose-jwt \
+ prebuilts/sdk/9/public/framework.aidl \
+ system/core/fs_mgr/libsnapshot \
+ system/security/keystore/tests \
+ system/sepolicy/private/lmkd.te \
+ vendor/qcom/opensource/interfaces/display/config/1.7

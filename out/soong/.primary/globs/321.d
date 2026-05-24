@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/321: \
+ art/test/090-loop-formation/src \
+ art/test/149-suspend-all-stress \
+ art/test/165-lock-owner-proxy \
+ bionic/libc/include/byteswap.h \
+ bionic/libc/kernel/uapi/linux/nfs_idmap.h \
+ bionic/libc/kernel/uapi/linux/timerfd.h \
+ development/apps/launchperf/src \
+ frameworks/av/drm/libmediadrm \
+ frameworks/av/media/libstagefright/omx/tests/NOTICE \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1/src \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsDiffKey \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding/src \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding/src/com \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding/src/com/android \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/ActivityEmbedding/src/com/android/settingslib/activityembedding \
+ frameworks/base/services/profcollect \
+ frameworks/base/tools/streaming_proto \
+ frameworks/base/wifi/tests/src \
+ frameworks/base/wifi/tests/src/android \
+ frameworks/base/wifi/tests/src/android/net \
+ frameworks/base/wifi/tests/src/android/net/wifi \
+ frameworks/base/wifi/tests/src/android/net/wifi/nl80211 \
+ frameworks/native/libs/arect \
+ frameworks/native/opengl/tests/testPauseResume \
+ hardware/interfaces/bluetooth/audio/2.0 \
+ hardware/interfaces/camera/device/3.2 \
+ hardware/interfaces/power/stats/aidl/android/hardware/power/stats \
+ hardware/interfaces/vibrator/1.3 \
+ hardware/interfaces/wifi/1.1/vts/functional \
+ system/libbase \
+ system/security/keystore2/aaid

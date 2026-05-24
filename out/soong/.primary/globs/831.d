@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/831: \
+ art/test/043-privates \
+ art/test/136-daemon-jni-shutdown \
+ art/test/997-single-step \
+ bionic/libc/include/sys/vfs.h \
+ bionic/libc/kernel/uapi/linux/cec.h \
+ external/icu/icu4c/source/common/unicode/ptypes.h \
+ external/llvm/lib/DebugInfo/PDB \
+ frameworks/av/media/img_utils \
+ frameworks/av/media/libstagefright/codecs/aacenc \
+ frameworks/av/media/libstagefright/flac/dec \
+ frameworks/base/apex/media/service/api/system-server-current.txt \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/drawable-nodpi \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/layout \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/raw \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/values \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/values-sv \
+ frameworks/base/core/tests/overlaytests/device/test-apps/AppOverlayOne/res/xml \
+ frameworks/base/services/tests/PackageManagerComponentOverrideTests \
+ frameworks/base/tests/RemoteDisplayProvider \
+ packages/modules/SdkExtensions/testing/apis_for_tests/module-lib-current.txt \
+ system/core/run-as \
+ vendor/qcom/opensource/interfaces/perf/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.3

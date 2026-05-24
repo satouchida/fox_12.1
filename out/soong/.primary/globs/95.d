@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/95: \
+ art/test/095-switch-MAX_INT \
+ art/test/616-cha \
+ art/test/906-iterate-heap \
+ bionic/libc/include/sys/mtio.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_dccp.h \
+ external/icu/icu4c/source/common/locdistance.h \
+ external/icu/tools/srcgen \
+ external/llvm/lib/CodeGen/SelectionDAG \
+ frameworks/base/packages/SettingsLib/SettingsTransition \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget/res_overlayable \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayTarget/res_overlayable/values \
+ frameworks/base/services/tests/servicestests/utils-mockito \
+ frameworks/base/services/tests/servicestests/utils-mockito/com \
+ frameworks/base/services/tests/servicestests/utils-mockito/com/android \
+ frameworks/base/services/tests/servicestests/utils-mockito/com/android/server \
+ frameworks/base/services/tests/servicestests/utils-mockito/com/android/server/testutils \
+ frameworks/base/tests/ActivityTests/res \
+ frameworks/base/tests/ActivityTests/res/anim \
+ frameworks/base/tests/ActivityTests/res/drawable \
+ frameworks/base/tests/ActivityTests/res/drawable-hdpi \
+ frameworks/base/tests/ActivityTests/res/drawable-mdpi \
+ frameworks/base/tests/ActivityTests/res/drawable-xhdpi \
+ frameworks/base/tests/ActivityTests/res/interpolator \
+ frameworks/base/tests/ActivityTests/res/values \
+ frameworks/base/tests/BiDiTests/src \
+ hardware/interfaces/camera/metadata/3.2 \
+ hardware/libhardware/tests/hwc \
+ libcore/tools/upstream/src/main/java \
+ libcore/tools/upstream/src/main/java/libcore \
+ prebuilts/misc/common/robolectric/3.6.2 \
+ system/core/property_service/property_info_checker \
+ system/logging/liblog/include/log/log_main.h \
+ system/tools/hidl/test

@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/649: \
+ art/dexlayout \
+ art/test/087-gc-after-link/src \
+ art/test/1958-transform-try-jit \
+ bionic/libc/kernel/uapi/drm/exynos_drm.h \
+ bionic/libc/kernel/uapi/linux/net_namespace.h \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_csum.h \
+ bionic/libc/kernel/uapi/xen/gntalloc.h \
+ external/googletest/googletest/include/gtest/gtest-typed-test.h \
+ external/grpc-grpc-java/LICENSE \
+ external/icu/icu4c/source/i18n/collationtailoring.h \
+ external/icu/icu4c/source/i18n/unicode/region.h \
+ external/perfetto/test/cts/producer \
+ frameworks/av/services/medialog/fuzzer \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_External \
+ frameworks/base/keystore \
+ frameworks/base/media/packages/BluetoothMidiService \
+ frameworks/base/tests/GamePerformance \
+ frameworks/base/tests/LargeAssetTest \
+ frameworks/base/tests/notification/res \
+ frameworks/native/cmds/bugreport \
+ frameworks/native/vulkan \
+ hardware/interfaces/audio/core/all-versions/default \
+ hardware/interfaces/power/stats/aidl/default \
+ hardware/interfaces/radio/1.6 \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatUsesTwoAdditionalPermissions \
+ prebuilts/sdk/10/public

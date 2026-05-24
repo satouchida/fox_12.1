@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/284: \
+ art/test/013-math2/src \
+ art/test/076-boolean-put \
+ art/test/1977-hello-structural-obsolescence \
+ art/test/908-gc-start-finish \
+ bionic/libc/kernel/uapi/drm/qxl_drm.h \
+ dalvik/dx/junit-tests \
+ dalvik/dx/junit-tests/com \
+ dalvik/dx/junit-tests/com/android \
+ dalvik/dx/junit-tests/com/android/dex \
+ dalvik/dx/junit-tests/com/android/dx \
+ dalvik/dx/junit-tests/com/android/dx/merge \
+ dalvik/dx/junit-tests/com/android/dx/rop \
+ dalvik/dx/junit-tests/com/android/dx/rop/cst \
+ dalvik/dx/junit-tests/com/android/dx/rop/type \
+ dalvik/dx/junit-tests/com/android/dx/util \
+ external/llvm/lib/Target/AArch64/TargetInfo \
+ external/llvm/lib/Target/X86/MCTargetDesc \
+ frameworks/av/media/libdatasource \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocTestApp \
+ frameworks/native/cmds/lshal \
+ frameworks/native/libs/gralloc/types/fuzzer \
+ frameworks/opt/net/ims/tests \
+ hardware/interfaces/usb/1.3/vts/functional \
+ hardware/libhardware/modules/usbaudio \
+ prebuilts/sdk/11 \
+ system/security/keystore2/aidl \
+ system/sepolicy/reqd_mask

@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/224: \
+ art/test/300-package-override \
+ art/test/476-checker-ctor-fence-redun-elim \
+ art/test/491-current-method \
+ art/test/530-checker-lse-simd \
+ art/test/551-checker-clinit/src \
+ art/test/566-polymorphic-inlining \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_NPT.h \
+ external/apache-harmony/logging/src/test \
+ external/icu/icu4c/source/i18n/uspoof_impl.h \
+ external/zlib/contrib/minizip/ioapi.h \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java/com \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java/com/android \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java/com/android/media \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java/com/android/media/benchmark \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/src/androidTest/java/com/android/media/benchmark/tests \
+ frameworks/av/services/audiopolicy/fuzzer \
+ frameworks/base/tests/LocationTracker \
+ frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto \
+ frameworks/native/services/vibratorservice \
+ hardware/interfaces/drm/1.2/vts/functional \
+ hardware/interfaces/gnss/2.1/vts/functional \
+ hardware/interfaces/wifi/1.1 \
+ packages/modules/adb/pairing_auth/tests \
+ prebuilts/sdk/27 \
+ prebuilts/sdk/31/public/api \
+ system/logging/logd/fuzz \
+ system/tools/hidl/lint/test \
+ test/vts/prebuilts/libvtswidevine/arm64

@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/454: \
+ art/libartpalette \
+ art/test/527-checker-array-access-simd/src \
+ art/test/611-checker-simplify-if \
+ art/test/904-object-allocation \
+ art/test/940-recursive-obsolete \
+ art/tools/dexfuzz \
+ external/icu/icu4c/source/i18n/utf16collationiterator.h \
+ external/icu/libicu/ndk_headers/unicode/uchar.h \
+ external/llvm/lib/Transforms/Utils \
+ frameworks/av/media/codec2/hidl/1.0/vts/functional/master \
+ frameworks/av/services/audiopolicy/common/managerdefinitions \
+ frameworks/base/core/tests/overlaytests/remount \
+ frameworks/base/tests/LegacyAssistant \
+ frameworks/base/tests/LegacyAssistant/res \
+ frameworks/base/tests/LegacyAssistant/res/drawable \
+ frameworks/base/tests/LegacyAssistant/res/drawable-hdpi \
+ frameworks/base/tests/LegacyAssistant/res/drawable-mdpi \
+ frameworks/base/tests/LegacyAssistant/res/drawable-xhdpi \
+ frameworks/base/tests/LegacyAssistant/res/layout \
+ frameworks/base/tests/LegacyAssistant/res/values \
+ frameworks/base/tests/LegacyAssistant/src \
+ frameworks/base/tests/LegacyAssistant/src/com \
+ frameworks/base/tests/LegacyAssistant/src/com/google \
+ frameworks/base/tests/LegacyAssistant/src/com/google/android \
+ frameworks/base/tests/LegacyAssistant/src/com/google/android/test \
+ frameworks/base/tests/LegacyAssistant/src/com/google/android/test/legacyassistant \
+ frameworks/base/tests/utils/StubIME \
+ hardware/interfaces/graphics/mapper/3.0 \
+ hardware/interfaces/sensors/common/default/2.X/multihal \
+ packages/modules/SdkExtensions/tests/e2e/Extensions/apps-with-reqs \
+ system/core/healthd \
+ system/hardware/interfaces/net/netd/1.1/vts/functional \
+ system/linkerconfig/generator/tests \
+ system/sepolicy/public/vendor_shell.te \
+ system/sepolicy/vendor \
+ vendor/qcom/opensource/interfaces/display/config/1.9

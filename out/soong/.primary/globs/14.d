@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/14: \
+ art/test/1996-final-override-virtual-structural/src \
+ art/test/1998-structural-shadow-field/src \
+ art/test/1998-structural-shadow-field/src/art \
+ art/test/2231-checker-heap-poisoning \
+ art/test/446-checker-inliner2 \
+ art/test/573-checker-checkcast-regression \
+ art/test/995-breakpoints-throw \
+ bionic/libc/kernel/uapi/linux/bpfilter.h \
+ bionic/libc/kernel/uapi/linux/if_xdp.h \
+ build/make/tools/apicheck \
+ external/rust/crates/rand_core/LICENSE \
+ frameworks/av/media/libeffects/visualizer \
+ frameworks/base/apct-tests/perftests/core/jni \
+ hardware/interfaces/identity/support \
+ hardware/interfaces/media/c2/1.0 \
+ packages/modules/Connectivity/tests/cts/net \
+ system/apex/tools \
+ system/hardware/interfaces/suspend/1.0/default/api/SuspendProperties-current.txt \
+ tools/platform-compat/java/android/compat/annotation \
+ vendor/qcom/opensource/interfaces/bluetooth_audio/2.0

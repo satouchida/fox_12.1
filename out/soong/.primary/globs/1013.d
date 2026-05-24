@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1013: \
+ art/test/521-checker-array-set-null \
+ art/test/610-arraycopy \
+ bionic/libc/kernel/uapi/linux/netfilter_arp/arp_tables.h \
+ bionic/libc/kernel/uapi/linux/scc.h \
+ external/python/cpython3/Lib/multiprocessing \
+ external/python/cpython3/Lib/multiprocessing/dummy \
+ external/rust/crates/peeking_take_while \
+ frameworks/base/cmds/idmap2 \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocVersionedTestApp_v1/src \
+ frameworks/base/packages/SettingsLib/BannerMessagePreference \
+ frameworks/base/packages/SettingsLib/Tile \
+ frameworks/base/proto \
+ frameworks/base/tests/TtsTests \
+ frameworks/base/tools/xmlpersistence \
+ frameworks/native/aidl/gui \
+ frameworks/native/aidl/gui/android \
+ frameworks/native/aidl/gui/android/view \
+ frameworks/native/libs/graphicsenv \
+ frameworks/native/opengl/tests/swapinterval \
+ hardware/interfaces/automotive/occupant_awareness/aidl/aidl_api/android.hardware.automotive.occupant_awareness/1 \
+ hardware/interfaces/radio/config/1.0/vts/functional \
+ hardware/interfaces/radio/config/1.1 \
+ hardware/interfaces/tests/extension/light/2.0 \
+ packages/modules/StatsD/lib/libkll/encoding \
+ system/extras/slideshow \
+ system/linkerconfig/contents/configuration \
+ system/sepolicy/public/untrusted_app.te \
+ test/vts/utils/native/libcoverage \
+ tools/platform-compat/javatest/com/android/annotationvisitor

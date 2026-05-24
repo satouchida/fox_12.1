@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/118: \
+ art/build \
+ art/libartbase/base/stl_util_identity.h \
+ art/test/061-out-of-memory \
+ art/test/1906-suspend-list-me-first \
+ art/test/1930-monitor-info \
+ art/test/411-optimizing-arith \
+ art/test/616-cha-regression-proxy-method \
+ art/test/665-checker-simd-zero \
+ bionic/libc/kernel/uapi/asm-arm/asm/termbits.h \
+ bionic/libc/kernel/uapi/linux/pcitest.h \
+ external/icu/icu4c/source/common/unicode/ucnv_cb.h \
+ external/icu/libandroidicu/include/unicode/utypes.h \
+ external/okhttp/okhttp-urlconnection/src/main/java \
+ external/okhttp/okhttp-urlconnection/src/main/java/com \
+ external/okhttp/okhttp-urlconnection/src/main/java/com/squareup \
+ external/okhttp/okhttp-urlconnection/src/main/java/com/squareup/okhttp \
+ external/okhttp/okhttp-urlconnection/src/main/java/com/squareup/okhttp/internal \
+ external/okhttp/okhttp-urlconnection/src/main/java/com/squareup/okhttp/internal/huc \
+ external/xz-embedded \
+ frameworks/av/media/codecs/amrnb/dec/NOTICE \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2 \
+ frameworks/base/libs/input \
+ frameworks/base/packages/CarrierDefaultApp/assets \
+ frameworks/base/services/tests/PackageManagerServiceTests/unit \
+ frameworks/base/tests/benchmarks/src \
+ hardware/interfaces/boot/1.1/vts/functional \
+ hardware/qcom-caf/bootctrl/1.2/impl \
+ packages/modules/SdkExtensions/framework/api/system-removed.txt \
+ prebuilts/sdk/14 \
+ system/extras/libfec/test \
+ system/tools/hidl/build

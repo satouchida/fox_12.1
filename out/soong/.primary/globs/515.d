@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/515: \
+ art/test/1927-exception-event/src \
+ art/test/1927-exception-event/src/art \
+ art/test/475-simplify-mul-zero \
+ art/test/597-deopt-invoke-stub \
+ art/tools/jvmti-agents/enable-vlog \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_policy.h \
+ bionic/libc/kernel/uapi/linux/param.h \
+ bionic/libc/kernel/uapi/linux/pps.h \
+ external/icu/icu4c/source/i18n/collationdatareader.h \
+ external/rust/crates/hashlink/LICENSE \
+ frameworks/av/media/codecs/m4v_h263/enc/test \
+ frameworks/base/media/tests/TunerTest/src \
+ frameworks/base/packages/SettingsLib/SchedulesProvider \
+ frameworks/base/tests/AppResourcesLoaders/Overlay \
+ frameworks/base/tests/DataIdleTest \
+ frameworks/base/tests/FeatureSplit/feature2 \
+ frameworks/base/tests/appwidgets/AppWidgetHostTest \
+ frameworks/base/tests/utils/testutils \
+ hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1 \
+ packages/modules/SdkExtensions/framework \
+ system/extras/module_ndk_libs/libnativehelper/include/android \
+ system/logging/logwrapper/NOTICE \
+ system/security/keystore2/aidl/android/security/attestationmanager \
+ system/timezone/input_tools/android/tzlookup_generator \
+ system/timezone/output_data/iana

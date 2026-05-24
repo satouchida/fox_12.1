@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/676: \
+ art/test/034-call-null \
+ art/test/1339-dead-reference-safe/src \
+ art/test/1956-pop-frame-jit-calling \
+ art/test/1993-fallback-non-structural \
+ art/test/530-instanceof-checkcast/src \
+ art/test/552-checker-x86-avx2-bit-manipulation \
+ art/test/629-vdex-speed \
+ art/test/947-reflect-method \
+ bionic/libc/kernel/uapi/linux/netfilter/nf_nat.h \
+ development/samples/USB/MissileLauncher \
+ external/clang \
+ external/icu/icu4c/source/i18n/number_patternmodifier.h \
+ external/llvm/lib/ExecutionEngine/Orc \
+ external/scrypt \
+ frameworks/av/media/libstagefright/foundation/tests/OpusHeader \
+ frameworks/av/media/ndk/tests \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res \
+ frameworks/base/media/jni/audioeffect \
+ frameworks/base/packages/SettingsLib/HelpUtils \
+ frameworks/base/tests/Assist \
+ frameworks/base/tests/NullHomeTest/src \
+ hardware/interfaces/secure_element/1.2 \
+ hardware/interfaces/tests/baz/1.0 \
+ prebuilts/sdk/19 \
+ system/core/trusty/utils/acvp \
+ system/sepolicy/public/hal_dumpstate.te \
+ system/sepolicy/public/tombstoned.te \
+ system/sepolicy/reqd_mask \
+ vendor/qcom/opensource/interfaces/display/composer/2.1

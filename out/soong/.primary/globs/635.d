@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/635: \
+ art/test/095-switch-MAX_INT \
+ art/test/449-checker-bce-rem \
+ art/test/456-baseline-array-set \
+ art/test/529-long-split \
+ art/test/643-checker-bogus-ic \
+ art/test/667-checker-simd-alignment \
+ art/test/933-misc-events/src \
+ art/test/939-hello-transformation-bcp \
+ bionic/libc/include/sys/ptrace.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/vsyscall.h \
+ bionic/libc/kernel/uapi/linux/netfilter/ipset/ip_set_hash.h \
+ bionic/libc/kernel/uapi/linux/netfilter/ipset/ip_set_list.h \
+ development/samples/ThemedNavBarKeyboard/res \
+ development/samples/ThemedNavBarKeyboard/res/xml \
+ development/tools/line_endings \
+ external/python/cpython2/Lib/importlib \
+ external/zlib/contrib/minizip/iowin32.h \
+ frameworks/base/tests/ActivityManagerPerfTests/stub-app \
+ hardware/interfaces/gnss/measurement_corrections/1.0 \
+ hardware/libhardware/modules/hwcomposer \
+ kernel/configs/android-4.19 \
+ libcore/metrictests/memory/host/src \
+ libcore/metrictests/memory/host/src/libcore \
+ libcore/metrictests/memory/host/src/libcore/heapmetrics \
+ system/apex/apexd/apexd_testdata \
+ system/apex/tests \
+ system/sepolicy/private/modprobe.te \
+ system/sepolicy/public/atrace.te \
+ system/timezone/distro/tools \
+ system/tools/hidl/hidl2aidl/test/extension/1.2

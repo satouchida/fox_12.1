@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/654: \
+ art/runtime/interpreter/mterp/arm \
+ art/test/172-app-image-twice \
+ art/test/594-load-string-regression \
+ bionic/libc/kernel/uapi/asm-arm64/asm/sve_context.h \
+ bionic/libc/kernel/uapi/linux/nexthop.h \
+ development/apps/PushApiTestAppOne \
+ external/freetype/include \
+ external/icu/android_icu4c/include \
+ external/icu/icu4c/source/i18n \
+ frameworks/av/media/codecs/g711/fuzzer \
+ frameworks/base/cmds/device_config \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/certs \
+ frameworks/base/core/tests/utiltests \
+ frameworks/base/data/etc/car \
+ frameworks/base/media/tests/ScoAudioTest \
+ frameworks/base/packages/EncryptedLocalTransport/src \
+ frameworks/base/packages/SettingsLib/src \
+ frameworks/base/services/tests/servicestests/apks/install_uses_sdk \
+ frameworks/base/services/tests/servicestests/test-apps/SuspendTestApp \
+ frameworks/base/tests/UpdatableSystemFontTest/EmojiRenderingTestApp \
+ hardware/interfaces/automotive/can/1.0 \
+ hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/current \
+ hardware/interfaces/graphics/composer/2.3/default \
+ hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/.hash \
+ hardware/interfaces/sensors/1.0/default \
+ packages/modules/Connectivity/Tethering/apex/com.android.tethering.avbpubkey \
+ packages/modules/Connectivity/tests/cts/hostside/app2/src \
+ prebuilts/sdk/28/test \
+ system/security/keystore2/aidl/android/security/compat \
+ vendor/qcom/opensource/interfaces/servicetracker/1.1

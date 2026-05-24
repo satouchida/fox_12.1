@@ -1,0 +1,7 @@
+license_package_name: "system_update_engine_license"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_condition: "notice"
+license_text: "system/update_engine/NOTICE"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/HEADER_LIBRARIES/libupdate_engine_headers.recovery_intermediates/libupdate_engine_headers.recovery.a"
+effective_condition: "notice"

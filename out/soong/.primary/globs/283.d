@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/283: \
+ art/test/067-preemptive-unpark \
+ art/test/168-vmstack-annotated \
+ art/test/1971-multi-force-early-return \
+ art/test/436-shift-constant \
+ art/test/656-loop-deopt \
+ art/test/695-simplify-throws/src \
+ art/test/988-method-trace \
+ bionic/libc/include/fcntl.h \
+ bionic/libc/include/sys/msg.h \
+ bionic/libc/kernel/uapi/linux/llc.h \
+ build/make/tools/zipalign \
+ development/samples/HelloActivity/tests \
+ external/icu/libandroidicu/include/unicode/ucal.h \
+ external/python/cpython2/Lib/email \
+ external/python/cpython2/Lib/email/mime \
+ external/python/cpython2/Lib/email/test \
+ external/python/cpython2/Lib/email/test/data \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src/com \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src/com/android \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src/com/android/tests \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src/com/android/tests/rollback \
+ frameworks/base/tests/RollbackTest/NetworkStagedRollbackTest/src/com/android/tests/rollback/host \
+ hardware/interfaces/gnss/2.1 \
+ hardware/interfaces/tests/memory/1.0 \
+ prebuilts/misc/common/json \
+ system/libvintf/test \
+ system/tools/xsdc/tests/resources/reference

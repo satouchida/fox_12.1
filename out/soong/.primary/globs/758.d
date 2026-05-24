@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/758: \
+ art/test/177-visibly-initialized-deadlock \
+ art/test/2028-MultiBackward \
+ art/test/466-get-live-vreg \
+ art/test/595-profile-saving \
+ art/test/694-clinit-jit \
+ art/test/704-multiply-accumulate \
+ bionic/libc/include/android/legacy_sys_mman_inlines.h \
+ external/fmtlib/include/fmt/format-inl.h \
+ external/icu/icu4c/source/common/unicode/stringtriebuilder.h \
+ external/icu/icu4c/source/common/unicode/ucptrie.h \
+ external/icu/icu4c/source/i18n/unicode/utrans.h \
+ external/llvm/lib/DebugInfo/DWARF \
+ external/nos/host/generic/nugget/proto/nugget/app/identity \
+ frameworks/av/services/audiopolicy/engineconfigurable/config \
+ frameworks/base/core/tests/hosttests/test-apps/MultiDexLegacyTestServicesTests \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/dual \
+ frameworks/base/tests/TransitionTests \
+ frameworks/base/tests/WindowInsetsTests \
+ frameworks/native/libs/vr/libbufferhubqueue/benchmarks \
+ frameworks/native/opengl/tests/gldual \
+ hardware/interfaces/audio/core/all-versions/vts/functional \
+ hardware/interfaces/bluetooth/audio/2.1/vts/functional \
+ hardware/interfaces/camera/provider/2.4/default \
+ hardware/interfaces/health/storage/aidl/vts/functional \
+ hardware/interfaces/power/1.3/vts/functional \
+ hardware/interfaces/tests/inheritance/1.0 \
+ hardware/interfaces/vibrator/1.2/vts/functional \
+ libcore/tools/upstream \
+ packages/modules/Permission/PermissionController \
+ prebuilts \
+ prebuilts/sdk/1 \
+ system/apex/tests \
+ system/core/libnetutils \
+ system/sepolicy/private/hal_allocator_default.te

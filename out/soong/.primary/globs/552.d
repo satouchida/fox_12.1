@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/552: \
+ art/test/408-move-bug/src \
+ art/test/418-const-string \
+ art/test/618-checker-induction \
+ art/test/641-iterations \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_IDLETIMER.h \
+ development/samples/AutofillKeyboard \
+ development/samples/ContactManager \
+ external/icing/proto \
+ external/icu/icu4c/source/common/cpputils.h \
+ frameworks/av/media/utils/fuzzers \
+ frameworks/base/packages/CarrierDefaultApp \
+ hardware/interfaces/broadcastradio/1.1 \
+ hardware/interfaces/media/1.0 \
+ hardware/interfaces/oemlock/1.0 \
+ packages/modules/Connectivity/tests/cts/net/assets \
+ prebuilts \
+ system/core/libstats/pull_lazy \
+ system/libbase/include/android-base/memory.h \
+ system/sepolicy/private/rs.te \
+ vendor

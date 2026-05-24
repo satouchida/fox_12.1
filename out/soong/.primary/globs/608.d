@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/608: \
+ art/libdexfile/dex/class_reference.h \
+ art/test/140-field-packing \
+ art/test/1902-suspend/src \
+ art/test/1921-suspend-native-recursive-monitor \
+ bionic/libc/include/android/versioning.h \
+ development/samples/Obb \
+ external/f2fs-tools/tools/sg_write_buffer \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java/com \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java/com/android \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java/com/android/okhttp \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java/com/android/okhttp/internal \
+ external/okhttp/repackaged/okhttp-android-support/src/main/java/com/android/okhttp/internal/huc \
+ frameworks/av/media/libstagefright/xmlparser/vts \
+ frameworks/av/services/mediatranscoding \
+ frameworks/base/cmds/uinput/jni \
+ frameworks/base/services/usage \
+ frameworks/base/tests/UsesFeature2Test \
+ hardware/interfaces/automotive/audiocontrol/1.0/default \
+ hardware/interfaces/common/aidl \
+ hardware/interfaces/radio/config/1.1/vts/functional \
+ hardware/interfaces/soundtrigger/2.0/vts/functional \
+ hardware/interfaces/vibrator/bench \
+ packages/modules/Wifi/apex \
+ system/extras/libfec \
+ system/extras/sane_schedstat \
+ system/libhidl/minijail \
+ system/sepolicy/reqd_mask/property_contexts \
+ system/vold/tests \
+ vendor/qcom/opensource/interfaces/servicetracker/1.2

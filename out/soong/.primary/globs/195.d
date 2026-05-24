@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/195: \
+ art/test/2029-contended-monitors/src \
+ art/test/433-gvn \
+ art/test/521-regression-integer-field-set \
+ art/tools/jvmti-agents/breakpoint-logger \
+ bionic/benchmarks/suites \
+ bionic/libc/kernel/uapi/linux/dvb/frontend.h \
+ external/boringssl/sources.bp \
+ external/clang/lib/Sema \
+ external/golang-protobuf/LICENSE \
+ external/icing/java \
+ external/icu/icu4c/source/common/unicode/unorm2.h \
+ frameworks/av/media/codec2/components/aac \
+ frameworks/av/media/extractors/mp4 \
+ frameworks/av/services/medialog \
+ frameworks/base/libs/incident \
+ frameworks/base/packages/overlays/NoCutoutOverlay/res \
+ hardware/interfaces/automotive/can/1.0/default \
+ hardware/interfaces/biometrics/fingerprint/2.2/vts/functional \
+ hardware/interfaces/camera/metadata/3.4 \
+ hardware/interfaces/usb/1.0/default \
+ packages/modules/SdkExtensions/tests/e2e/Extensions \
+ system/core/libvndksupport \
+ system/nfc/src/nfc/tags \
+ vendor/qcom/opensource/interfaces/display/config/1.10

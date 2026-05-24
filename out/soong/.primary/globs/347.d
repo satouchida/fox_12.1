@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/347: \
+ art/test/012-math/src \
+ art/test/038-inner-null \
+ art/test/046-reflect/src \
+ art/test/491-current-method \
+ art/test/616-cha-miranda \
+ art/test/907-get-loaded-classes/src \
+ external/conscrypt/test-support/src/java \
+ external/conscrypt/test-support/src/java/org \
+ external/conscrypt/test-support/src/java/org/conscrypt \
+ frameworks/av/services/audiopolicy/enginedefault/config/example \
+ frameworks/base/apct-tests/perftests/core \
+ frameworks/base/keystore/tests \
+ frameworks/base/media/lib/tvremote/api/current.txt \
+ frameworks/base/services/tests/servicestests/assets \
+ frameworks/base/tests/HugeBackup/res \
+ frameworks/base/tests/LargeAssetTest/assets \
+ frameworks/base/tests/Split/assets \
+ frameworks/native/libs/sensor \
+ frameworks/native/services/powermanager/tests \
+ hardware/interfaces/drm/1.2/vts/functional/AndroidTest.xml \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/1/.hash \
+ hardware/interfaces/neuralnetworks/1.0/utils \
+ packages/modules/Connectivity/tests/common \
+ packages/modules/adb/pairing_auth/tests \
+ packages/modules/common/proto \
+ prebuilts/sdk/15 \
+ system/core/fs_mgr/libfiemap \
+ system/core/libqtaguid \
+ system/extras/cpustats/NOTICE \
+ system/sepolicy/reqd_mask \
+ system/tools/aidl/build/tests_1 \
+ system/update_engine/stable

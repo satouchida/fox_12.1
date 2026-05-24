@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/445: \
+ art/dt_fd_forward/NOTICE \
+ art/test/507-referrer \
+ art/test/550-checker-multiply-accumulate/src \
+ art/test/594-load-string-regression \
+ art/test/622-checker-bce-regressions \
+ bionic/libc/include/sys/unistd.h \
+ development/samples/SkeletonApp/tests \
+ development/samples/StackWidget/res \
+ development/samples/StackWidget/res/drawable-hdpi \
+ development/samples/StackWidget/res/drawable-ldpi \
+ development/samples/StackWidget/res/drawable-mdpi \
+ development/samples/StackWidget/res/drawable-nodpi \
+ development/samples/StackWidget/res/layout \
+ development/samples/StackWidget/res/values \
+ development/samples/StackWidget/res/values-v14 \
+ development/samples/StackWidget/res/xml \
+ external/clang/lib/StaticAnalyzer/Checkers/MPI-Checker \
+ external/rust/crates/rand_chacha/LICENSE \
+ frameworks/base/core/tests/utiltests \
+ frameworks/base/media/tests/ScoAudioTest \
+ frameworks/base/mms/java \
+ frameworks/base/packages/SettingsLib/ProgressBar \
+ frameworks/native/opengl/tests/gl_basic \
+ hardware/interfaces/automotive/can/1.0 \
+ hardware/interfaces/contexthub/1.1/vts/functional \
+ hardware/interfaces/graphics/composer/2.2/utils/command-buffer \
+ hardware/interfaces/usb/1.0 \
+ kernel/configs/r/android-5.4 \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/1 \
+ system/extras/boottime_tools/bootanalyze/stressfs

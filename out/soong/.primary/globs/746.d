@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/746: \
+ art/libartbase/base/hash_set.h \
+ art/test/156-register-dex-file-multi-loader \
+ art/test/637-checker-throw-inline/src \
+ art/test/640-checker-integer-valueof \
+ art/test/914-hello-obsolescence/src \
+ art/test/VerifierDeps \
+ development/samples/BluetoothChat \
+ external/arm-optimized-routines/math \
+ external/llvm/lib/Target/X86/TargetInfo \
+ frameworks/av/media/extractors/mp3 \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/Car \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/Target/res \
+ frameworks/base/media/lib/signer \
+ frameworks/base/tests/BandwidthTests \
+ hardware/interfaces/automotive/sv/1.0/default \
+ kernel/configs/s/android-4.19 \
+ packages/modules/Connectivity/tests/unit/jni \
+ prebuilts/sdk/16 \
+ system/tools/xsdc/tests/resources/predefined_types \
+ vendor/qcom/opensource/interfaces/display/demura/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/hostapd/1.2

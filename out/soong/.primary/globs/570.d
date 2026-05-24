@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/570: \
+ art/test/433-gvn \
+ art/test/697-checker-string-append \
+ bionic/libc/kernel/uapi/linux/toshiba.h \
+ external/icing/java \
+ external/toybox \
+ frameworks/av/media/libstagefright/timedtext \
+ frameworks/av/services/medialog \
+ frameworks/base/core/tests/ConnectivityManagerTest \
+ frameworks/base/packages/Shell/tests/src \
+ frameworks/base/packages/SystemUI \
+ frameworks/hardware/interfaces/automotive/display/1.0 \
+ hardware/interfaces/audio/effect/5.0 \
+ hardware/interfaces/biometrics/fingerprint/2.2/vts/functional \
+ hardware/interfaces/neuralnetworks/1.2/vts/functional/AndroidTest.xml \
+ hardware/interfaces/tests/hash/1.0 \
+ packages/modules/Scheduling/tests/unittests/src \
+ prebuilts/sdk/3 \
+ prebuilts/vndk/v30/common \
+ system/core/libvndksupport \
+ system/core/trusty/coverage \
+ system/logging/liblog/tests \
+ vendor/qcom/opensource/interfaces/display/config/1.10

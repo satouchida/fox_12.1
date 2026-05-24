@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/545: \
+ art/test/2008-redefine-then-old-reflect-field \
+ art/test/411-checker-hdiv-hrem-const \
+ art/test/536-checker-intrinsic-optimization/src \
+ art/test/576-polymorphic-inlining \
+ art/test/594-checker-array-alias \
+ art/test/674-HelloWorld-Dm \
+ art/test/942-private-recursive \
+ development/samples/FixedGridLayout \
+ development/samples/Wiktionary \
+ development/samples/training/NsdChat \
+ external/grpc-grpc-java/okhttp/src \
+ external/python/cpython3/Lib/encodings \
+ frameworks/av/media/codecs/amrwb/dec/test \
+ frameworks/av/media/libaudioprocessing/audio-resampler \
+ frameworks/av/media/libeffects/lvm/tests \
+ frameworks/av/services/oboeservice \
+ frameworks/base/core/tests/coretests/BstatsTestApp \
+ frameworks/base/core/tests/coretests/apks/install_jni_lib_open_from_apk \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/Overlay \
+ frameworks/base/tools/lock_agent \
+ hardware/interfaces/radio/1.2 \
+ hardware/interfaces/security/sharedsecret/aidl/android/hardware/security/sharedsecret \
+ packages/modules/Scheduling/tests/hostsidetests/testapp \
+ prebuilts/misc/common/layoutlib_api \
+ prebuilts/sdk/11 \
+ prebuilts/vndk/v31/common \
+ system/extras/ext4_utils/NOTICE \
+ system/extras/tests/suspend_stress \
+ system/tools/hidl/c2hal/test \
+ vendor/qcom/opensource/interfaces/display/mapper/1.1

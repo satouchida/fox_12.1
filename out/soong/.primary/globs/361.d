@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/361: \
+ build/make/target/product/gsi \
+ frameworks/av/drm/drmserver \
+ frameworks/av/media/codecs/amrnb/enc/test/AndroidTest.xml \
+ frameworks/av/services/audiopolicy/enginedefault \
+ frameworks/base/cmds/bmgr \
+ frameworks/base/core/tests/ConnectivityManagerTest \
+ frameworks/base/core/tests/batterystatstests/BatteryUsageStatsProtoTests \
+ frameworks/base/services/backup/backuplib/java \
+ frameworks/base/services/backup/backuplib/java/com \
+ frameworks/base/services/backup/backuplib/java/com/android \
+ frameworks/base/services/backup/backuplib/java/com/android/server \
+ frameworks/base/services/backup/backuplib/java/com/android/server/backup \
+ frameworks/base/services/backup/backuplib/java/com/android/server/backup/transport \
+ frameworks/hardware/interfaces/automotive/display/1.0 \
+ frameworks/native/libs/incidentcompanion \
+ frameworks/native/services/batteryservice \
+ hardware/interfaces/boot/1.1/default \
+ hardware/interfaces/keymaster/4.0/support \
+ hardware/interfaces/neuralnetworks/1.2/vts/functional \
+ hardware/interfaces/neuralnetworks/1.3/utils/test \
+ system/core/trusty/apploader \
+ system/core/trusty/coverage \
+ system/hardware/interfaces/suspend/aidl \
+ system/sepolicy/vendor/hal_camera_default.te \
+ system/tools/aidl/build/aidl_api/test-piece-1/2 \
+ system/tools/aidl/tests/android/aidl/tests \
+ tools/platform-compat/java/android/processor/compat/unsupportedappusage

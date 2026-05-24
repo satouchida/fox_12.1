@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/312: \
+ art/test/2020-InvokeVirtual-Inlining \
+ art/test/597-deopt-invoke-stub \
+ bionic/libc/include/nl_types.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_owner.h \
+ development/samples/BrokenKeyDerivation \
+ development/samples/Vault/tests/src \
+ development/samples/Vault/tests/src/com \
+ development/samples/Vault/tests/src/com/example \
+ development/samples/Vault/tests/src/com/example/android \
+ development/samples/Vault/tests/src/com/example/android/vault \
+ external/icu/icu4c/source/common/servloc.h \
+ frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/current \
+ frameworks/base/core/tests/PackageInstallerSessions \
+ frameworks/base/core/tests/devicestatetests \
+ frameworks/base/core/tests/notificationtests/src \
+ frameworks/base/core/tests/notificationtests/src/android \
+ frameworks/base/core/tests/notificationtests/src/android/app \
+ frameworks/base/sax/tests/saxtests \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/libs/IntentVerifyUtils \
+ hardware/interfaces/atrace/1.0/vts/functional \
+ hardware/interfaces/biometrics/fingerprint/2.3/vts/functional \
+ hardware/interfaces/light/aidl \
+ hardware/interfaces/light/aidl/vts/functional \
+ prebuilts/misc/common/ddmlib \
+ system/apex/apexd/apexd_testdata/com.android.apex.test_package_2.avbpubkey \
+ system/logging/logcat/tests \
+ system/sepolicy/public/hal_graphics_allocator.te \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/proto \
+ system/timezone/input_tools/android/tzlookup_generator \
+ system/tools/xsdc/tests \
+ system/unwinding/libunwindstack/tests/files/offline/debug_frame_load_bias_arm

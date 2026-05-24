@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/764: \
+ art/test/080-oom-fragmentation \
+ art/test/170-interface-init \
+ art/test/405-optimizing-long-allocator/src \
+ art/test/487-checker-inline-calls/src \
+ art/test/990-field-trace \
+ bionic/libc/kernel/uapi/linux/netfilter_bridge/ebtables.h \
+ external/clang/lib/AST \
+ external/icu/icu4c/source/common/utrie2_impl.h \
+ external/icu/libicu/ndk_headers/unicode/stringoptions.h \
+ external/llvm/lib/Target/Mips/AsmParser \
+ external/python/cpython3/Lib/html \
+ external/rust/crates/anyhow/NOTICE \
+ frameworks/base/libs/hwui \
+ frameworks/base/media/java \
+ frameworks/base/packages/InputDevices/res/raw \
+ frameworks/base/services/tests/servicestests/test-apps/StubApp/src \
+ frameworks/native/opengl/tests/gl2_basic \
+ hardware/interfaces/wifi/hostapd/1.3 \
+ packages/providers/MediaProvider/errorprone \
+ packages/providers/MediaProvider/tools/dialogs \
+ sdk/hierarchyviewer/src/resources \
+ sdk/hierarchyviewer/src/resources/images

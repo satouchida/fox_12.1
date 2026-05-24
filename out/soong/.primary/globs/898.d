@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/898: \
+ art/test/019-wrong-array-type \
+ art/test/055-enum-performance/src \
+ art/test/072-precise-gc \
+ art/test/125-gc-and-classloading \
+ art/test/151-OpenFileLimit \
+ art/test/473-remove-dead-block \
+ art/test/525-checker-arrays-fields2 \
+ development/samples/InlineFillService \
+ external/icu/tools/testing/test_harness \
+ frameworks/av/media/libeffects/loudness/NOTICE \
+ frameworks/base/apex/blobstore/framework \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto/res \
+ frameworks/base/core/tests/coretests/apks/install_loc_auto/res/values \
+ frameworks/base/mime/java \
+ frameworks/base/native/android \
+ frameworks/base/tests/BiDiTests \
+ frameworks/base/tests/LargeAssetTest/assets \
+ frameworks/native/opengl/tests/filter \
+ hardware/interfaces/broadcastradio/2.0/vts/functional \
+ hardware/interfaces/camera/metadata/3.2 \
+ hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/1 \
+ hardware/interfaces/radio/1.3 \
+ hardware/interfaces/tests/baz/1.0/default \
+ system/netd/bpf_progs \
+ system/sepolicy/vendor/hal_oemlock_default.te \
+ vendor/qcom/opensource/interfaces/display/config/1.13

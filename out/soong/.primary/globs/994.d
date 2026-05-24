@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/994: \
+ art/test/018-stack-overflow/src \
+ art/test/411-checker-hdiv-hrem-pow2 \
+ art/test/542-unresolved-access-check/src \
+ art/test/542-unresolved-access-check/src/p1 \
+ art/test/550-new-instance-clinit/src \
+ art/test/554-checker-rtp-checkcast/src \
+ art/test/664-aget-verifier/src \
+ art/test/818-clinit-nterp/src \
+ bionic/libc/kernel/uapi/asm-x86/asm/ioctls.h \
+ external/e2fsprogs/lib/e2p \
+ external/fmtlib/include/fmt/chrono.h \
+ external/llvm/lib/ExecutionEngine/MCJIT \
+ external/protobuf/java/util/src/main/java/com/google/protobuf/util \
+ external/rust/crates/unicode-xid/LICENSE \
+ frameworks/av/media/libstagefright/bqhelper/tests \
+ frameworks/av/services/mediametrics/benchmarks \
+ frameworks/base/core/tests/coretests/src \
+ frameworks/base/packages/PackageInstaller/src \
+ frameworks/base/packages/PackageInstaller/src/com \
+ frameworks/base/packages/PackageInstaller/src/com/android \
+ frameworks/base/packages/PackageInstaller/src/com/android/packageinstaller \
+ frameworks/base/packages/PackageInstaller/src/com/android/packageinstaller/handheld \
+ frameworks/base/packages/PackageInstaller/src/com/android/packageinstaller/television \
+ frameworks/base/packages/PackageInstaller/src/com/android/packageinstaller/wear \
+ frameworks/base/packages/SettingsLib/ActionBarShadow \
+ frameworks/base/tests/ActivityManagerPerfTests/stub-app \
+ frameworks/base/tests/ActivityManagerPerfTests/utils \
+ frameworks/base/tests/OdmApps/app \
+ frameworks/base/tools/powerstats \
+ frameworks/base/tools/processors/view_inspector \
+ hardware/interfaces/fastboot/1.0 \
+ hardware/interfaces/gnss/1.0 \
+ libcore/luni \
+ system/core/usbd \
+ system/sepolicy/vendor \
+ system/tools/aidl/build/message_check_compatibility.txt

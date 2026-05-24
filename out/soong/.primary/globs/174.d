@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/174: \
+ art/test/027-arithmetic \
+ art/test/1904-double-suspend \
+ art/test/1951-monitor-enter-no-suspend \
+ art/test/1972-jni-id-swap-indices/src \
+ art/test/530-checker-lse/src \
+ art/test/616-cha \
+ art/test/983-source-transform-verify/src \
+ art/test/983-source-transform-verify/src/art \
+ art/test/ErroneousInit \
+ bionic/libc/kernel/uapi/linux/nvme_ioctl.h \
+ external/apache-xml \
+ external/avb/LICENSE \
+ external/icu/icu4j/tools/misc/src/com/ibm/icu/dev/tool/locale \
+ external/llvm/lib/Target/ARM/TargetInfo \
+ frameworks/av/media/libstagefright/bqhelper/tests \
+ frameworks/base/packages/SettingsLib/SettingsTransition \
+ frameworks/base/services/tests/inprocesstests/src \
+ frameworks/base/services/tests/inprocesstests/src/com \
+ frameworks/base/services/tests/inprocesstests/src/com/android \
+ frameworks/base/services/tests/inprocesstests/src/com/android/frameworks \
+ frameworks/base/services/tests/inprocesstests/src/com/android/frameworks/inprocesstests \
+ frameworks/base/test-base/src/android \
+ frameworks/base/test-base/src/android/test \
+ frameworks/base/test-base/src/android/test/suitebuilder \
+ frameworks/base/test-base/src/android/test/suitebuilder/annotation \
+ frameworks/base/tests/ActivityManagerPerfTests/utils \
+ frameworks/base/tests/UsageStatsPerfTests \
+ frameworks/native/services/surfaceflinger/tests/unittests \
+ frameworks/opt/telephony/tests/telephonytests/AndroidTest.xml \
+ hardware/libhardware/tests/hwc \
+ packages/modules/Wifi/service/tests/wifitests/apex \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/1/.hash \
+ system/tools/sysprop

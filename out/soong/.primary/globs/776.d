@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/776: \
+ art/test/052-verifier-fun \
+ art/test/1939-proxy-frames \
+ art/test/485-checker-dce-switch \
+ art/test/551-checker-clinit \
+ art/test/821-many-args/src \
+ art/test/917-fields-transformation \
+ art/test/926-multi-obsolescence \
+ bionic/libc/kernel/uapi/linux/atmmpc.h \
+ external/icu/icu4c/source/i18n/dangical.h \
+ external/icu/icu4c/source/i18n/double-conversion-bignum.h \
+ external/icu/libandroidicu/include/unicode/ustring.h \
+ external/icu/libicu/src \
+ external/llvm/lib/ProfileData \
+ frameworks/av/media/libstagefright/tests/writer \
+ frameworks/base/core/tests/overlaytests/device/src \
+ frameworks/base/core/tests/overlaytests/device/src/com \
+ frameworks/base/core/tests/overlaytests/device/src/com/android \
+ frameworks/base/core/tests/overlaytests/device/src/com/android/overlaytest \
+ frameworks/base/core/tests/overlaytests/device/src/com/android/overlaytest/view \
+ frameworks/base/core/tests/overlaytests/device/test-apps/FrameworkOverlay \
+ frameworks/base/core/tests/privacytests \
+ frameworks/native/libs/input \
+ hardware/interfaces/biometrics/fingerprint/2.1 \
+ hardware/interfaces/cas/1.2 \
+ packages/modules/IPsec/lint-baseline.xml \
+ packages/modules/Permission/PermissionController/tests/outofprocess \
+ packages/modules/Permission/framework-s/api/current.txt \
+ packages/modules/Permission/framework-s/java \
+ packages/modules/Permission/framework-s/java/android \
+ packages/modules/Permission/framework-s/java/android/app \
+ packages/modules/Permission/framework-s/java/android/app/role \
+ system/core/libvndksupport/tests \
+ test/vts/proto

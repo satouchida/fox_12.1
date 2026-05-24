@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/333: \
+ art/test/545-tracing-and-jit \
+ bionic/libc/include/bits/elf_arm64.h \
+ bionic/libc/kernel/uapi/rdma/mlx5_user_ioctl_verbs.h \
+ bionic/tools \
+ external/llvm/lib/Transforms/Instrumentation \
+ frameworks/base/apct-tests/perftests/core/AndroidTest.xml \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_None/src \
+ frameworks/base/services/core/jni \
+ frameworks/base/services/robotests/backup/config \
+ frameworks/base/test-mock/src \
+ frameworks/base/test-mock/src/android \
+ frameworks/base/test-mock/src/android/test \
+ frameworks/base/test-mock/src/android/test/mock \
+ frameworks/base/tests/AmSlam/res \
+ frameworks/base/tests/FlickerTests \
+ frameworks/base/tests/GridLayoutTest/res \
+ frameworks/base/tests/GridLayoutTest/res/drawable \
+ frameworks/base/tests/GridLayoutTest/res/layout \
+ frameworks/native/services/powermanager/tests \
+ frameworks/opt/telephony \
+ hardware/interfaces/audio/5.0 \
+ prebuilts/vndk/v29 \
+ system/sepolicy/vendor \
+ system/tools/hidl/test/cpp_impl_test \
+ . \
+ vendor/qcom/opensource/interfaces/display/config/1.4

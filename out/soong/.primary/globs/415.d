@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/415: \
+ art/test/055-enum-performance \
+ art/test/402-optimizing-control-flow \
+ art/test/530-checker-lse-simd \
+ art/test/566-checker-codegen-select/src \
+ art/test/646-checker-simd-hadd \
+ art/test/815-invokeinterface-default \
+ art/test/933-misc-events \
+ art/test/982-ok-no-retransform \
+ bionic/libc/kernel/uapi/asm-x86/asm/posix_types_32.h \
+ development/python-packages/adb \
+ development/samples/BrokenKeyDerivation/tests/src \
+ development/samples/VoicemailProviderDemo/res \
+ development/samples/XmlAdapters/src \
+ development/samples/XmlAdapters/src/com \
+ development/samples/XmlAdapters/src/com/example \
+ development/samples/XmlAdapters/src/com/example/android \
+ development/samples/XmlAdapters/src/com/example/android/xmladapters \
+ frameworks/av/media/libaudioprocessing \
+ frameworks/av/media/libmediatranscoding/transcoder/tests \
+ frameworks/av/media/libstagefright/webm \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/res \
+ frameworks/av/media/tests/benchmark/MediaBenchmarkTest/res/values \
+ frameworks/base/tests/BandwidthTests \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibTwo/src \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1 \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1/android \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1/android/hardware \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1/android/hardware/common \
+ hardware/interfaces/common/fmq/aidl/aidl_api/android.hardware.common.fmq/1/android/hardware/common/fmq \
+ hardware/interfaces/keymaster/4.1/support \
+ hardware/interfaces/light/aidl/default \
+ hardware/interfaces/media/c2/1.1 \
+ hardware/interfaces/wifi/1.1 \
+ system/libbase/include/android-base/parsedouble.h \
+ system/tools/aidl/build/aidl_api/test-piece-1/3/.hash \
+ vendor/qcom/opensource/interfaces/display/config/1.13

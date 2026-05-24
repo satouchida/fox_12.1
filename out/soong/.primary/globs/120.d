@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/120: \
+ art/test/1985-structural-redefine-stack-scope \
+ art/test/2020-InvokeVirtual-Inlining \
+ art/test/2023-InvariantLoops_typecast \
+ bionic/libc/kernel/uapi/linux/smiapp.h \
+ bootable/recovery/fuse_sideload/include \
+ bootable/recovery/minuitwrp \
+ frameworks/av/media/libeffects/lvm/wrapper/NOTICE \
+ frameworks/base/identity/java \
+ frameworks/base/media/packages/BluetoothMidiService/tests/unit \
+ frameworks/base/proto/src \
+ frameworks/base/sax/tests/saxtests \
+ frameworks/base/tools/xmlpersistence/src \
+ hardware/interfaces/atrace/1.0/vts/functional \
+ hardware/interfaces/biometrics/fingerprint/2.3/vts/functional \
+ hardware/interfaces/camera/metadata/3.5 \
+ hardware/interfaces/sensors/common/vts/2_X \
+ packages/modules/Scheduling/service/reboot-stats-parser \
+ packages/modules/Wifi/service/tests/wifitests \
+ system/extras/profcollectd/libprofcollectd \
+ system/gsid/tests \
+ system/libfmq \
+ system/logging/logcat/tests \
+ system/tools/xsdc/tests

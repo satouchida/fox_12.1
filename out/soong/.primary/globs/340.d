@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/340: \
+ art/test/002-sleep \
+ art/test/602-deoptimizeable/src \
+ art/test/730-cha-deopt \
+ bionic/libc/kernel/uapi/linux/nl80211.h \
+ bootable/recovery/updater_sample/res \
+ bootable/recovery/updater_sample/res/layout \
+ bootable/recovery/updater_sample/res/mipmap-hdpi \
+ bootable/recovery/updater_sample/res/raw \
+ bootable/recovery/updater_sample/res/values \
+ dalvik/tools/dexdeps/src \
+ development/samples/SimpleJNI/jni \
+ external/icu/icu4c/source/i18n/unicode/udatpg.h \
+ frameworks/av/media/codecs/amrwb/dec \
+ frameworks/base/core/tests/PackageInstallerSessions \
+ frameworks/native/libs/vr/libpdx/fuzz \
+ frameworks/native/vulkan/nulldrv \
+ hardware/interfaces/automotive/vehicle/2.0/default \
+ hardware/interfaces/oemlock/aidl/vts \
+ libcore/ojluni/src/test/java \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/6 \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/6/android \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/6/android/net \
+ packages/providers/MediaProvider/lint-baseline.xml \
+ system/extras/tests/timetest \
+ system/incremental_delivery/libdataloader/NOTICE \
+ system/sepolicy/vendor/hal_bluetooth_default.te

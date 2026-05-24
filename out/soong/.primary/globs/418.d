@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/418: \
+ art/test/684-select-condition/src \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_frag.h \
+ external/icu/icu4c/source/common/patternprops.h \
+ external/llvm/lib/LTO \
+ frameworks/av/services/mediacodec/registrant \
+ frameworks/base/drm/jni \
+ frameworks/base/media/tests/MtpTests \
+ frameworks/base/packages/SystemUI/src-release \
+ frameworks/base/packages/SystemUI/src-release/com \
+ frameworks/base/packages/SystemUI/src-release/com/android \
+ frameworks/base/packages/SystemUI/src-release/com/android/systemui \
+ frameworks/base/packages/SystemUI/src-release/com/android/systemui/flags \
+ frameworks/base/services/core/xsd/platform-compat/config/platform-compat-config.xsd \
+ frameworks/base/services/startop \
+ frameworks/base/tests/AppLaunch \
+ frameworks/base/tests/Compatibility/src \
+ frameworks/base/tests/Compatibility/src/com \
+ frameworks/base/tests/Compatibility/src/com/android \
+ frameworks/base/tests/Compatibility/src/com/android/compatibilitytest \
+ frameworks/base/tests/DozeTest/res \
+ frameworks/native/aidl/binder \
+ hardware/interfaces/soundtrigger/2.2/default \
+ hardware/interfaces/tv/cec/1.1/vts/functional \
+ prebuilts/sdk/11 \
+ prebuilts/sdk/current/androidx \
+ system/core/toolbox \
+ system/hardware/interfaces/suspend/1.0 \
+ system/security/keystore2/aidl \
+ test/vts/testcases/host/fastboot_test

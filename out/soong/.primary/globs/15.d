@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/15: \
+ art/test/080-oom-fragmentation/src \
+ art/test/616-cha-interface \
+ bionic/libc/kernel/uapi/asm-arm64/asm/setup.h \
+ bionic/libc/kernel/uapi/asm-generic/stat.h \
+ external/expat \
+ external/icu/icu4c/source/i18n/double-conversion-fast-dtoa.h \
+ external/nos/host/generic/libnos \
+ frameworks/av/media/extractors/mkv/NOTICE \
+ frameworks/base/services/tests/shortcutmanagerutils \
+ frameworks/base/tests/SmokeTest \
+ frameworks/hardware/interfaces/bufferhub/1.0/vts/functional \
+ hardware/interfaces/audio/4.0 \
+ hardware/interfaces/audio/common/5.0 \
+ hardware/interfaces/camera/device/1.0/default \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/3 \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/3/android \
+ packages/modules/DnsResolver/aidl_api/dnsresolver_aidl_interface/3/android/net \
+ packages/providers/MediaProvider/errorprone/src \
+ packages/providers/MediaProvider/errorprone/src/com \
+ packages/providers/MediaProvider/errorprone/src/com/android \
+ packages/providers/MediaProvider/errorprone/src/com/android/providers \
+ packages/providers/MediaProvider/errorprone/src/com/android/providers/media \
+ packages/providers/MediaProvider/errorprone/src/com/google \
+ packages/providers/MediaProvider/errorprone/src/com/google/errorprone \
+ packages/providers/MediaProvider/errorprone/src/com/google/errorprone/matchers \
+ system/core/libcrypto_utils/tests \
+ system/core/libcutils/include \
+ system/tools/aidl/build/aidl_api/test-piece-4/1 \
+ system/tools/aidl/build/aidl_api/test-piece-4/1/another_package \
+ system/tools/hidl/test/system_api_test

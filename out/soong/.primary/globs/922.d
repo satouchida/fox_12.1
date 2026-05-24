@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/922: \
+ art/test/029-assert \
+ art/test/153-reference-stress \
+ art/test/1962-multi-thread-events \
+ art/test/1963-add-to-dex-classloader-in-memory \
+ art/test/2020-InvokeVirtual-Inlining/src \
+ art/test/530-checker-lse-ctor-fences \
+ art/test/916-obsolete-jit \
+ art/test/925-threadgroups \
+ build/soong/scripts/gen_ndk_backedby_apex.sh \
+ external/llvm/lib/Target \
+ frameworks/base/media/lib/tvremote/api/test-current.txt \
+ frameworks/base/sax/tests/saxtests/src \
+ hardware/interfaces/health/1.0/default \
+ hardware/interfaces/media/omx/1.0/vts/functional/audio \
+ hardware/interfaces/soundtrigger/2.1 \
+ hardware/interfaces/tests/bar/1.0/default \
+ prebuilts/sdk/17 \
+ prebuilts/sdk/32 \
+ prebuilts/sdk/5 \
+ system/core/init/sysprop/api/com.android.sysprop.init-latest.txt \
+ system/core/sdcard \
+ system/tools/xsdc/tests/src

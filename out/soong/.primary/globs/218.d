@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/218: \
+ art/test/551-checker-shifter-operand \
+ device/qcom/common/gpt-utils \
+ external/icu/icu4c/source/common/hash.h \
+ external/icu/icu4c/source/i18n/number_affixutils.h \
+ frameworks/av/media/codec2/hidl/client \
+ frameworks/base/services/startop \
+ frameworks/base/tests/notification/res \
+ frameworks/base/tests/notification/res/drawable-nodpi \
+ frameworks/base/tests/notification/res/drawable-xhdpi \
+ frameworks/base/tests/notification/res/layout \
+ frameworks/base/tests/notification/res/values \
+ frameworks/native/libs/ui/tools \
+ frameworks/native/opengl/tests/gl2_cameraeye/src \
+ frameworks/native/opengl/tests/gl2_cameraeye/src/com \
+ frameworks/native/opengl/tests/gl2_cameraeye/src/com/android \
+ frameworks/native/opengl/tests/gl2_cameraeye/src/com/android/gl2cameraeye \
+ hardware/interfaces/drm/1.0/vts/functional \
+ hardware/interfaces/wifi/1.5/vts/functional \
+ hardware/libhardware/modules/audio_remote_submix \
+ libcore/NativeCode.bp \
+ system/extras/toolchain-extras \
+ system/sepolicy/public/traced_probes.te \
+ system/tools/aidl/build/aidl_api/test-piece-3/1 \
+ vendor/qcom/opensource/interfaces/systemhelper/1.0

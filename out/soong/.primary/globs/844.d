@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/844: \
+ art/test/2024-InvariantNegativeLoop \
+ art/test/490-checker-inline \
+ art/test/530-checker-loops1 \
+ art/test/530-checker-lse2/src \
+ art/test/658-fp-read-barrier/src \
+ art/test/806-TooWideClassInstanceOf \
+ bionic/libc/kernel/uapi/drm/lima_drm.h \
+ frameworks/base/cmds/sm/src \
+ frameworks/base/core/java \
+ hardware/interfaces/authsecret/aidl \
+ hardware/interfaces/automotive/evs/1.0 \
+ hardware/interfaces/cas/1.1/vts/functional \
+ kernel/configs/p/android-4.4 \
+ libcore \
+ system/core/libappfuse \
+ system/security/keystore2/aidl \
+ system/tools/aidl/tests/java/src/android/aidl/service \
+ system/unwinding/libunwindstack/tests/files/offline/signal_fde_x86 \
+ vendor/qcom/opensource/interfaces/display/config/1.12

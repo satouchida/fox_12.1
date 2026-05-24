@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/756: \
+ art/test/006-args \
+ art/test/140-dce-regression \
+ art/test/1977-hello-structural-obsolescence/src \
+ art/test/1977-hello-structural-obsolescence/src/art \
+ art/test/1986-structural-redefine-multi-thread-stack-scope \
+ art/test/489-current-method-regression \
+ art/test/500-instanceof \
+ art/test/607-daemon-stress/src \
+ art/test/616-cha-interface \
+ art/test/730-checker-inlining-super \
+ external/e2fsprogs/e2fsck \
+ external/icu/libandroidicu/include/unicode/udisplaycontext.h \
+ external/llvm/lib/Object \
+ external/lzma/NOTICE \
+ frameworks/base/core/tests/coretests/apks/install_use_perm_good/res \
+ frameworks/base/core/tests/coretests/apks/install_use_perm_good/res/values \
+ frameworks/base/tests/ActivityTests \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne \
+ hardware/interfaces/gatekeeper/1.0/software \
+ hardware/interfaces/graphics/composer/2.1/vts/functional \
+ hardware/interfaces/power/1.2/vts/functional \
+ hardware/interfaces/power/stats/1.0/default \
+ hardware/interfaces/thermal/1.0 \
+ hardware/libhardware_legacy/audio \
+ libcore/dalvik/src/test/java \
+ libcore/dalvik/src/test/java/libcore \
+ libcore/dalvik/src/test/java/libcore/dalvik \
+ libcore/dalvik/src/test/java/libcore/dalvik/system \
+ packages/modules/Connectivity/framework \
+ packages/modules/Connectivity/tests/unit/res \
+ packages/modules/StatsD/apex/tests/libstatspull \
+ prebuilts/sdk/32 \
+ prebuilts/sdk/5 \
+ system/libhidl/transport/manager/1.2 \
+ vendor/qcom/opensource/interfaces/capabilityconfigstore/1.0

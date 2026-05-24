@@ -1,0 +1,2 @@
+/home/sato/fox_14.1/out/soong/.intermediates/system/core/libvndksupport/libvndksupport/android_recovery_arm64_armv8-a_shared/libvndksupport.so:   /home/sato/fox_14.1/out/soong/.intermediates/system/core/libvndksupport/libvndksupport/android_recovery_arm64_armv8-a_shared/unstripped/libvndksupport.so   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
+

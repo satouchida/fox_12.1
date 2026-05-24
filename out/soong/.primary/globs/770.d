@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/770: \
+ art/test/1979-threaded-structural-transformation \
+ art/test/538-checker-embed-constants \
+ art/test/697-checker-string-append \
+ bionic/libc/include/android/legacy_termios_inlines.h \
+ build/soong/python/tests \
+ frameworks/av \
+ frameworks/base/core/tests/ConnectivityManagerTest/src \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com/android \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com/android/connectivitymanagertest \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com/android/connectivitymanagertest/functional \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com/android/connectivitymanagertest/stress \
+ frameworks/base/core/tests/ConnectivityManagerTest/src/com/android/connectivitymanagertest/unit \
+ frameworks/base/libs/WindowManager/Jetpack/src/androidx/window/sidecar \
+ frameworks/base/media/tests/AudioPolicyTest \
+ frameworks/base/packages/Shell \
+ frameworks/base/tests/PlatformCompatGating/test-rules \
+ frameworks/native/opengl/tests/testLatency/res \
+ hardware/interfaces/bluetooth/1.1/vts/functional \
+ hardware/interfaces/drm/1.4/vts/functional \
+ hardware/interfaces/gnss/aidl/aidl_api/android.hardware.gnss/1 \
+ hardware/interfaces/radio/1.1 \
+ hardware/interfaces/wifi/1.2/vts/functional \
+ packages/modules/Scheduling/framework \
+ packages/modules/SdkExtensions/framework/api/removed.txt \
+ packages/modules/StatsD/framework/api/module-lib-removed.txt \
+ system/hardware/interfaces/suspend/1.0/default/api/SuspendProperties-latest.txt \
+ system/tools/hidl/test/host_utils_test

@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/556: \
+ art/test/076-boolean-put \
+ art/test/411-checker-instruct-simplifier-hrem \
+ art/test/426-monitor/src \
+ art/test/436-rem-float/src \
+ art/test/560-packed-switch \
+ bionic/libc/kernel/uapi/linux/close_range.h \
+ bionic/libc/kernel/uapi/linux/packet_diag.h \
+ external/llvm/lib/Target/AArch64/TargetInfo \
+ external/llvm/lib/Target/X86/MCTargetDesc \
+ external/zlib/crc32.h \
+ frameworks/av/media/libdatasource \
+ frameworks/av/media/libshmem \
+ frameworks/base/packages/SettingsLib/IllustrationPreference/src \
+ frameworks/base/packages/SettingsLib/IllustrationPreference/src/com \
+ frameworks/base/packages/SettingsLib/IllustrationPreference/src/com/android \
+ frameworks/base/packages/SettingsLib/IllustrationPreference/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/IllustrationPreference/src/com/android/settingslib/widget \
+ frameworks/base/tools/preload-check \
+ frameworks/hardware/interfaces/stats/aidl/vts/functional \
+ frameworks/native/headers \
+ frameworks/opt/net/ims/tests \
+ hardware/interfaces/boot/1.2 \
+ hardware/interfaces/neuralnetworks/1.1/utils/src \
+ hardware/interfaces/usb/1.3/vts/functional \
+ hardware/libhardware/modules/usbaudio \
+ prebuilts \
+ system/extras/tests/audio/alsa \
+ system/netd/server/aidl_api/netd_event_listener_interface/current \
+ system/netd/server/aidl_api/netd_event_listener_interface/current/android \
+ system/netd/server/aidl_api/netd_event_listener_interface/current/android/net \
+ system/netd/server/aidl_api/netd_event_listener_interface/current/android/net/metrics \
+ system/netd/server/binder/android/net/netd/aidl \
+ system/tools/hidl/test/vendor/1.1

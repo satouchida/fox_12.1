@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/879: \
+ art/test/014-math3 \
+ art/test/514-shifts/src \
+ art/test/614-checker-dump-constant-location \
+ art/test/987-agent-bind/src \
+ bionic/libc/include/bits/stdatomic.h \
+ bionic/libc/kernel/uapi/asm-arm/asm/hwcap.h \
+ bionic/libc/kernel/uapi/linux/fib_rules.h \
+ external/conscrypt/apex \
+ external/rust/crates/libc/LICENSE \
+ external/zlib/contrib/minizip/zip.h \
+ frameworks/base/core/tests/coretests/DisabledTestApp \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsFL/src/com/android/framework/externalsharedpermsfltestapp \
+ frameworks/base/packages/SettingsLib/tests/integ \
+ frameworks/base/tests/AccessoryDisplay/sink \
+ frameworks/base/tests/DpiTest/src \
+ frameworks/native/services/inputflinger/tests \
+ hardware/interfaces/camera/device/3.4 \
+ hardware/interfaces/dumpstate/1.1 \
+ hardware/interfaces/tests/lazy/1.1 \
+ hardware/interfaces/wifi/hostapd/1.0/vts/functional \
+ libnativehelper \
+ prebuilts/misc/common/androidx-test \
+ system/hardware/interfaces/wifi/keystore/1.0/default/test \
+ system/tools/hidl/test/build_variants \
+ system/tools/hidl/test/error_test \
+ vendor/qcom/opensource/interfaces/display/config/1.1

@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/39: \
+ art/test/072-reachability-fence \
+ art/test/1958-transform-try-jit \
+ art/test/578-polymorphic-inlining \
+ art/test/680-sink-regression \
+ art/test/985-re-obsolete \
+ bionic/libc/kernel/uapi/linux/if_plip.h \
+ development/apps/BluetoothDebug \
+ development/apps/BluetoothDebug/src \
+ development/apps/BluetoothDebug/src/com \
+ development/apps/BluetoothDebug/src/com/android \
+ development/apps/BluetoothDebug/src/com/android/bluetoothdebug \
+ external/clang/lib/CodeGen \
+ external/icu/libandroidicuinit \
+ external/llvm/lib/MC \
+ frameworks/av/media/extractors/wav/NOTICE \
+ frameworks/av/media/libmedia \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/examples/CarEmu \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/overlaid_apex \
+ frameworks/base/packages/SettingsLib/SearchProvider \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlay \
+ frameworks/base/tests/appwidgets/AppWidgetProviderTest/res \
+ hardware/interfaces/usb/gadget/1.0 \
+ prebuilts \
+ prebuilts/sdk/22 \
+ prebuilts/vndk/v28/common \
+ system/sepolicy/private/bluetooth.te \
+ system/sepolicy/public/hal_can.te \
+ system/sepolicy/public/mediaextractor.te \
+ vendor/qcom/opensource/interfaces/display/allocator/3.0

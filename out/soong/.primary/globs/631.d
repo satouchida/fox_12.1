@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/631: \
+ art/test/461-get-reference-vreg \
+ art/test/656-checker-simd-opt \
+ art/test/937-hello-retransform-package \
+ art/test/942-private-recursive \
+ bionic/libc/kernel/uapi/asm-x86/asm/termios.h \
+ bionic/libc/kernel/uapi/linux/pfkeyv2.h \
+ development/samples/LunarLander/tests \
+ development/samples/LunarLander/tests/src \
+ development/samples/LunarLander/tests/src/com \
+ development/samples/LunarLander/tests/src/com/example \
+ development/samples/LunarLander/tests/src/com/example/android \
+ development/samples/LunarLander/tests/src/com/example/android/lunarlander \
+ external/bsdiff/LICENSE \
+ external/puffin/LICENSE \
+ frameworks/av/services/audiopolicy/engineconfigurable \
+ frameworks/base/packages/DynamicSystemInstallationService/NOTICE \
+ frameworks/native/libs/ui/tests \
+ frameworks/native/opengl/tests/gl2_java/res \
+ frameworks/native/opengl/tests/gl2_java/res/values \
+ hardware/interfaces/usb/gadget/1.1/default \
+ system/core/libsparse \
+ system/core/trusty/libtrusty \
+ system/libvintf/xsd/halManifest/hal_manifest.xsd \
+ system/sepolicy/public/domain.te \
+ vendor/qcom/opensource/interfaces/display/composer/3.0

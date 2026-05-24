@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/171: \
+ art/test/136-daemon-jni-shutdown \
+ art/test/560-packed-switch \
+ bionic/libc/include/bits/seek_constants.h \
+ development/samples/LceDemo/src \
+ development/samples/WiktionarySimple/src \
+ external/apache-harmony/jdwp \
+ frameworks/base/apex/jobscheduler/service/jni \
+ frameworks/base/apex/media/framework/api/module-lib-current.txt \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src/com \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src/com/android \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src/com/android/frameworks \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src/com/android/frameworks/core \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsLoadTests/src/com/android/frameworks/core/batterystatsloadtests \
+ frameworks/base/packages/SettingsLib/EntityHeaderWidgets \
+ frameworks/base/rs/java \
+ hardware/interfaces/audio/common/6.0 \
+ hardware/interfaces/bluetooth/a2dp/1.0/default \
+ hardware/interfaces/health/storage/aidl \
+ hardware/interfaces/sensors/2.1 \
+ packages/modules/Scheduling/framework/api \
+ system/extras/tests/audio/alsa \
+ system/tools/hidl/test/vendor/1.0 \
+ system/unwinding/libunwindstack \
+ tools/metalava/src/main/resources \
+ tools/platform-compat/build

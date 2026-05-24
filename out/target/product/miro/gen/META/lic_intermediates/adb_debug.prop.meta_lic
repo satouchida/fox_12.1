@@ -1,0 +1,7 @@
+license_package_name: "adb_debug.prop"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_condition: "notice"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/debug_ramdisk/adb_debug.prop"
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/ETC/adb_debug.prop_intermediates/adb_debug.prop"
+effective_condition: "notice"

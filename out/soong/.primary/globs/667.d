@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/667: \
+ art/test/106-exceptions2 \
+ art/test/1972-jni-id-swap-indices \
+ art/test/530-checker-lse \
+ art/test/984-obsolete-invoke/src \
+ art/test/984-obsolete-invoke/src/art \
+ development/samples/CubeLiveWallpaper/NOTICE \
+ development/samples/HelloEffects \
+ development/samples/RSSReader \
+ frameworks/av/media/codecs/amrnb/dec/test \
+ frameworks/av/media/libaaudio \
+ frameworks/base/core/tests/hosttests/test-apps/UpdateExtToIntLocTestApp_v2_int \
+ frameworks/base/libs/usb/tests/AccessoryChat \
+ frameworks/base/media/tests/MediaDump \
+ frameworks/base/packages/SettingsLib/ActionButtonsPreference \
+ frameworks/base/services/backup \
+ frameworks/base/tests/BrowserPowerTest \
+ frameworks/base/tests/SurfaceViewBufferTests \
+ frameworks/base/tools/incident_section_gen \
+ frameworks/base/tools/powermodel/test-resource \
+ frameworks/native/services/surfaceflinger/CompositionEngine \
+ hardware/interfaces/tests/safeunion/1.0/default \
+ hardware/interfaces/wifi/offload/1.0 \
+ kernel/configs/p/android-4.9 \
+ libcore/benchmarks \
+ system/sepolicy/public/update_verifier.te \
+ system/tools/sysprop \
+ tools/metalava/src

@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/455: \
+ art/test/076-boolean-put \
+ art/test/087-gc-after-link/src \
+ bionic/libc/kernel/uapi/asm-x86/asm/prctl.h \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink_queue.h \
+ bionic/libc/kernel/uapi/linux/smc.h \
+ development/tools/rmtypedefs/src \
+ frameworks/base/packages/Shell/tests \
+ frameworks/base/packages/overlays/FontNotoSerifSourceOverlay/res \
+ frameworks/base/tools/locked_region_code_injection \
+ hardware/interfaces/audio/effect/5.0 \
+ hardware/interfaces/camera/metadata/3.4 \
+ hardware/interfaces/tests/hash/1.0 \
+ kernel/configs/q/android-4.19 \
+ packages/modules/Connectivity/Tethering \
+ packages/modules/Scheduling/tests/unittests \
+ system/apex/apexd/sysprop/api/com.android.sysprop.apex-latest.txt \
+ system/gatekeeper/tests \
+ system/libhidl \
+ system/memory/libmemtrack \
+ system/sepolicy/public/display_service_server.te \
+ test/vts/runners/target/vts_hal_hidl_target

@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/730: \
+ art/test/177-visibly-initialized-deadlock \
+ art/test/1916-get-set-current-frame \
+ art/test/673-checker-throw-vmethod \
+ art/test/694-clinit-jit \
+ bionic/libc/kernel/uapi/linux/atmbr2684.h \
+ external/icu/libicu/test \
+ external/python/cpython2/Lib/logging \
+ frameworks/av/apex/com.android.media.pem \
+ frameworks/base/core/tests/hosttests/test-apps/MultiDexLegacyTestServicesTests \
+ frameworks/base/core/tests/utiltests/jni \
+ frameworks/base/packages/SettingsLib/SettingsSpinner \
+ frameworks/base/startop/apps/test \
+ frameworks/base/tests/CoreTests/android \
+ frameworks/base/tests/HwAccelerationTest \
+ frameworks/base/tests/ProtoInputStreamTests \
+ frameworks/hardware/interfaces/cameraservice/common/2.0 \
+ frameworks/native/libs/vr/libbufferhubqueue/benchmarks \
+ hardware/interfaces/automotive/audiocontrol/1.0 \
+ hardware/interfaces/power/1.3/vts/functional \
+ hardware/interfaces/vibrator/aidl \
+ hardware/interfaces/wifi/offload/1.0/vts/functional \
+ kernel/configs/p/android-4.14 \
+ packages/modules/Connectivity/tests/cts/net/util \
+ packages/modules/IPsec/api/system-current.txt \
+ packages/modules/Scheduling/service/reboot-stats-parser \
+ system/extras/profcollectd/libprofcollectd \
+ system/security/keystore2 \
+ system/sepolicy/private/uncrypt.te \
+ system/sepolicy/reqd_mask/users

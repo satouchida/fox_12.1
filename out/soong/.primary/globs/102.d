@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/102: \
+ art/libdexfile/dex/dex_instruction_utils.h \
+ art/test/108-check-cast \
+ art/test/170-interface-init/src \
+ art/test/1961-checker-loop-vectorizer \
+ art/test/537-checker-jump-over-jump \
+ art/test/647-jni-get-field-id \
+ art/test/721-osr \
+ art/test/990-field-trace/src \
+ bionic/libc/kernel/uapi/linux/cycx_cfm.h \
+ bionic/libc/kernel/uapi/linux/if_macsec.h \
+ development/samples/BasicGLSurfaceView \
+ frameworks/av/media/codec2/hidl/1.2/utils \
+ frameworks/av/media/codec2/hidl/services \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good \
+ frameworks/base/tests/DataIdleTest \
+ frameworks/base/tests/appwidgets/AppWidgetHostTest \
+ frameworks/base/tests/benchmarks/internal/AndroidTest.xml \
+ frameworks/hardware/interfaces/bufferhub/1.0 \
+ frameworks/native/libs/binder/rust/tests/AndroidTest.xml \
+ hardware/interfaces/power/stats/1.0 \
+ system/sepolicy/private/otapreopt_slot.te \
+ system/sepolicy/vendor/hal_authsecret_default.te

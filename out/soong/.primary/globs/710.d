@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/710: \
+ art/test/174-escaping-instance-of-bad-class \
+ art/test/435-try-finally-without-catch \
+ art/test/911-get-stack-trace \
+ bootable/recovery/update_verifier \
+ external/conscrypt/api/intra/current.txt \
+ external/f2fs-tools \
+ external/llvm/utils/FileCheck \
+ external/rappor/client/java \
+ external/rappor/client/java/com \
+ external/rappor/client/java/com/google \
+ external/rappor/client/java/com/google/android \
+ external/rappor/client/java/com/google/android/rappor \
+ frameworks/av/media/libaudioclient \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src/com \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src/com/android \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src/com/android/frameworks \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src/com/android/frameworks/coretests \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp/src/com/android/frameworks/coretests/bdr_helper_app \
+ frameworks/base/core/tests/coretests/aidl \
+ frameworks/base/tests/WindowAnimationJank \
+ frameworks/native/cmds/dumpstate \
+ frameworks/native/services/surfaceflinger/FrameTimeline \
+ hardware/interfaces/authsecret/1.0/vts/functional \
+ hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/.hash \
+ hardware/interfaces/oemlock/aidl/default \
+ hardware/interfaces/power/1.1 \
+ hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/.hash \
+ packages/modules/Wifi/service \
+ packages/providers/MediaProvider/apex/framework/api/system-current.txt \
+ system/extras/showslab \
+ system/libhidl/transport/base/1.0 \
+ system/tools/aidl/build/apex/com.android.aidltest.pubkey

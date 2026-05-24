@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/422: \
+ art/test/059-finalizer-throw \
+ art/test/1959-redefine-object-instrument/src \
+ art/test/499-bce-phi-array-length \
+ art/test/697-checker-string-append/src \
+ development/apps/SettingInjectorSample \
+ frameworks/av/media/libaudiohal/impl \
+ frameworks/av/media/libstagefright/id3/test/AndroidTest.xml \
+ frameworks/base/apex/appsearch/framework \
+ frameworks/base/libs/hwui/NOTICE \
+ frameworks/base/packages/CtsShim/build/jni \
+ frameworks/base/packages/WAPPushManager \
+ frameworks/base/packages/overlays/tests \
+ frameworks/base/services/tests/servicestests/test-apps/StubApp \
+ frameworks/base/tests/UsageStatsPerfTests/src \
+ frameworks/base/tests/vcn \
+ frameworks/base/tools/codegen \
+ frameworks/native/libs/binderthreadstate \
+ packages/modules/Permission/tests \
+ packages/modules/StatsD/lib/libkll/proto \
+ system/core/diagnose_usb \
+ system/tools/hidl/test/utils_test

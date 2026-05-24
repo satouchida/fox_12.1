@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/188: \
+ art/libartbase/base/safe_copy.h \
+ art/test/121-simple-suspend-check \
+ art/test/542-inline-trycatch \
+ art/test/564-checker-negbitwise/src \
+ art/test/581-rtp \
+ bionic/libc/kernel/uapi/linux/signalfd.h \
+ bootable/recovery/applypatch \
+ bootable/recovery/minui \
+ development/samples/InlineFillService/res \
+ development/samples/InlineFillService/res/drawable \
+ development/samples/InlineFillService/res/drawable-hdpi \
+ development/samples/InlineFillService/res/drawable-ldpi \
+ development/samples/InlineFillService/res/drawable-mdpi \
+ development/samples/InlineFillService/res/drawable-xhdpi \
+ development/samples/InlineFillService/res/layout \
+ development/samples/InlineFillService/res/values \
+ development/samples/InlineFillService/res/xml \
+ development/samples/Snake/tests \
+ frameworks/av/media/codecs/amrwb/enc \
+ frameworks/av/media/libaaudio/src \
+ frameworks/av/media/tests/SampleVideoEncoder/app/AndroidTest.xml \
+ frameworks/base/core/tests/coretests/apks/keyset/res \
+ frameworks/base/libs/incident \
+ frameworks/base/tests/DataIdleTest/src \
+ frameworks/base/tests/appwidgets/AppWidgetHostTest/src \
+ hardware/interfaces/bluetooth/audio/2.0/vts/functional \
+ hardware/interfaces/graphics/common/1.1 \
+ hardware/interfaces/identity/aidl/vts \
+ hardware/interfaces/vibrator/1.3/vts/functional \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.bar/com.android.apex.test.bar.avbpubkey \
+ system/timezone/testing/data/test1/output_data/iana/NOTICE \
+ system/tools/hidl/test/lazy_test \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/1.0

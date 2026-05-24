@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/553: \
+ art/test/059-finalizer-throw/src \
+ art/test/1913-get-set-local-objects \
+ art/test/1915-get-set-local-current-thread \
+ art/test/414-static-fields/src \
+ art/test/654-checker-periodic \
+ art/test/921-hello-failure/src \
+ bionic/libc/kernel/uapi/linux/watchdog.h \
+ development/samples/NotePad \
+ external/icu/icu4c/source/i18n/unicode/unumberformatter.h \
+ external/rust/crates/hashbrown \
+ frameworks/av/camera/ndk/NOTICE \
+ frameworks/base/core/tests/coretests/apks/version/src \
+ frameworks/base/core/tests/devicestatetests \
+ frameworks/base/media/lib/remotedisplay \
+ frameworks/base/packages/WAPPushManager/src \
+ frameworks/base/packages/WAPPushManager/src/com \
+ frameworks/base/packages/WAPPushManager/src/com/android \
+ frameworks/base/packages/WAPPushManager/src/com/android/smspush \
+ frameworks/base/packages/overlays/tests/src \
+ frameworks/base/packages/overlays/tests/src/com \
+ frameworks/base/packages/overlays/tests/src/com/android \
+ frameworks/base/packages/overlays/tests/src/com/android/theme \
+ frameworks/base/packages/overlays/tests/src/com/android/theme/icon \
+ frameworks/base/test-runner/tests \
+ frameworks/base/tests/AppLaunchWear \
+ frameworks/native/services/vr/virtual_touchpad \
+ frameworks/opt/telephony/testing \
+ hardware/interfaces/camera/common/1.0/default \
+ hardware/interfaces/security/secureclock/aidl \
+ hardware/libhardware/tests/hardware \
+ system/sepolicy/public/mdnsd.te \
+ vendor/qcom/opensource/interfaces/cryptfshw/1.0

@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/32: \
+ art/test/030-bad-finalizer \
+ art/test/1967-get-set-local-bad-slot \
+ art/test/2025-ChangedArrayValue \
+ art/test/437-inline \
+ art/test/645-checker-abs-simd \
+ bionic/libc/include/bits/mbstate_t.h \
+ bionic/libc/kernel/uapi/linux/hsi/cs-protocol.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv6/ip6t_opts.h \
+ bionic/libc/kernel/uapi/linux/shm.h \
+ development/samples/ReceiveContentDemo/res \
+ development/samples/ReceiveContentDemo/res/drawable \
+ development/samples/ReceiveContentDemo/res/layout \
+ development/samples/ReceiveContentDemo/res/menu \
+ development/samples/ReceiveContentDemo/res/values \
+ development/samples/ReceiveContentDemo/res/xml \
+ external/llvm/lib/CodeGen/AsmPrinter \
+ external/zstd \
+ frameworks/av/media/extractors \
+ frameworks/av/services/audiopolicy/tests/resources \
+ frameworks/base/core/tests/GameManagerTests \
+ frameworks/base/packages/SettingsLib/UsageProgressBarPreference \
+ frameworks/native/opengl/tests/testFramerate/res \
+ frameworks/native/opengl/tests/testFramerate/res/values \
+ hardware/interfaces/camera/provider/2.5 \
+ hardware/interfaces/radio/deprecated/1.0 \
+ packages/modules/Permission/framework/java \
+ packages/modules/Permission/framework/java/android \
+ packages/modules/Permission/framework/java/android/permission \
+ packages/modules/StatsD/apex \
+ prebuilts/sdk/21 \
+ system/apex/apexd/apexd_testdata/com.android.apex.test_package.preinstall.pem \
+ system/logging/liblog

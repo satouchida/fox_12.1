@@ -1,0 +1,21 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/71: \
+ art/test/1936-thread-end-events \
+ art/test/902-hello-transformation \
+ bionic/libc/kernel/uapi/linux/libc-compat.h \
+ development/samples/DataWiper \
+ development/samples/Home \
+ development/samples/MultiResolution \
+ external/icu/icu4c/source/i18n/unicode/uregex.h \
+ external/llvm/lib/Target/ARM \
+ frameworks/av/media/libstagefright/mpeg2ts/test \
+ frameworks/av/services/tuner \
+ frameworks/base/startop/view_compiler/dex_builder_test/res \
+ frameworks/base/startop/view_compiler/dex_builder_test/res/layout \
+ frameworks/base/tests/HierarchyViewerTest \
+ frameworks/native/libs/nativewindow/include/android \
+ hardware/interfaces/biometrics/face/aidl/vts \
+ hardware/interfaces/health/2.0 \
+ prebuilts/sdk/8 \
+ system/core/trusty/fuzz \
+ system/sepolicy/public/mediaswcodec.te \
+ system/timezone/distro/installer

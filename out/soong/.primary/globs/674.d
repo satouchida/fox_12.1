@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/674: \
+ art/test/062-character-encodings \
+ art/test/1970-force-early-return-long/src \
+ development/apps/GestureBuilder \
+ development/samples/BackupRestore \
+ frameworks/av/media/codecs/amrwb/enc/SampleCode \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2/src \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2/src/com/android \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2/src/com/android/framework \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2/src/com/android/framework/nolocversionedtestapp \
+ frameworks/base/core/tests/mockingcoretests \
+ frameworks/base/keystore/java \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin \
+ frameworks/base/tools/powerstats \
+ hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd \
+ hardware/interfaces/gnss/aidl/default \
+ hardware/interfaces/graphics/mapper/2.1/utils/hal \
+ system/libvintf/xsd/compatibilityMatrix/vts

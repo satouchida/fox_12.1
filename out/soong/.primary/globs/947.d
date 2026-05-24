@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/947: \
+ art/test/422-type-conversion/src \
+ art/test/521-regression-integer-field-set \
+ art/test/928-jni-table \
+ art/tools/jvmti-agents/breakpoint-logger \
+ bionic/libc/kernel/uapi/asm-arm/asm/ipcbuf.h \
+ bionic/libc/kernel/uapi/asm-arm/asm/perf_regs.h \
+ bionic/libc/kernel/uapi/linux/if_team.h \
+ bionic/libc/kernel/uapi/linux/ip.h \
+ development/samples/VoicemailProviderDemo/src \
+ external/clang/lib/Sema \
+ external/golang-protobuf \
+ frameworks/av/media/codec2/components/aac \
+ frameworks/av/media/extractors/mp4 \
+ frameworks/base/core/tests/BroadcastRadioTests \
+ frameworks/base/media/tests/MediaFrameworkTest \
+ frameworks/base/tests/LocalizationTest \
+ frameworks/base/tests/MirrorSurfaceTest/res \
+ frameworks/base/tests/MirrorSurfaceTest/res/layout \
+ frameworks/native/cmds/installd/binder \
+ frameworks/native/cmds/installd/binder/android \
+ frameworks/native/cmds/installd/binder/android/os \
+ frameworks/native/cmds/installd/binder/android/os/storage \
+ hardware/interfaces/automotive/can/1.0/default \
+ hardware/interfaces/graphics/composer/2.2 \
+ hardware/interfaces/tv/input/1.0 \
+ hardware/interfaces/usb/1.0/default \
+ packages/modules/SdkExtensions/tests/e2e/Extensions \
+ prebuilts/sdk/26/system/api \
+ prebuilts/sdk/current \
+ system/extras/latencytop/NOTICE \
+ system/sepolicy/public/keystore.te \
+ system/sepolicy/public/system_suspend_server.te

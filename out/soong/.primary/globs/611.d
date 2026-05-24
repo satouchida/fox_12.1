@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/611: \
+ art/test/149-suspend-all-stress \
+ art/test/2022-Invariantloops/src \
+ art/test/491-current-method/src \
+ art/test/524-boolean-simplifier-regression \
+ bionic/libc/kernel/uapi/linux/string.h \
+ external/e2fsprogs/contrib/android \
+ external/icu/android_icu4j/libcore_bridge/src/native \
+ frameworks/av/media/bufferpool/1.0/vts \
+ frameworks/av/services/mediatranscoding/tests \
+ frameworks/base/libs/usb/tests/accessorytest \
+ frameworks/base/tests/NativeProcessesMemoryTest \
+ frameworks/base/tools/streaming_proto \
+ libcore/test-rules/src/test/java \
+ libcore/test-rules/src/test/java/android \
+ libcore/test-rules/src/test/java/android/compat \
+ libcore/test-rules/src/test/java/android/compat/testing \
+ libcore/test-rules/src/test/java/libcore \
+ libcore/test-rules/src/test/java/libcore/junit \
+ libcore/test-rules/src/test/java/libcore/junit/util \
+ libcore/test-rules/src/test/java/libcore/junit/util/compat \
+ tools/platform-compat/javatest/com/android/class2nonsdklist

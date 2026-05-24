@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/314: \
+ art/build/sdk \
+ art/test/123-inline-execute2 \
+ external/grpc-grpc-java/context \
+ external/icu/icu4c/source/common/ubidi_props.h \
+ frameworks/av/media/codec2/components/flac \
+ frameworks/base/media/tests/SoundPoolTest/res \
+ frameworks/base/tools/incident_report \
+ frameworks/native/opengl/tests/testPauseResume/res \
+ frameworks/native/opengl/tests/testPauseResume/res/values \
+ frameworks/native/opengl/tests/testViewport \
+ frameworks/native/services/utils \
+ hardware/interfaces/audio/effect/2.0 \
+ hardware/interfaces/bluetooth/1.0 \
+ hardware/interfaces/gnss/common/utils/vts \
+ hardware/interfaces/usb/1.1 \
+ packages/modules/DnsResolver/tests/dns_metrics_listener \
+ prebuilts/sdk/18 \
+ vendor

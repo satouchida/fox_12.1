@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/892: \
+ art/libdexfile/dex/code_item_accessors-inl.h \
+ art/test/2003-double-virtual-structural \
+ art/test/661-oat-writer-layout \
+ art/test/676-proxy-jit-at-first-use/src \
+ bionic/libc/kernel/uapi/asm-arm64/asm/ucontext.h \
+ bionic/libc/kernel/uapi/linux/inotify.h \
+ bionic/libc/kernel/uapi/linux/times.h \
+ build/make/tools/releasetools \
+ development/samples/SimpleJNI \
+ external/conscrypt/api/platform/removed.txt \
+ external/libdrm/tests/proptest \
+ external/starlark-go \
+ external/zlib/zlib.h \
+ frameworks/av/media/libstagefright/bqhelper \
+ frameworks/av/media/libstagefright/codecs/on2/dec \
+ frameworks/base/apct-tests/perftests/contentcapture \
+ frameworks/base/core/tests/coretests/jni \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsDiffKey \
+ frameworks/base/packages/SettingsLib/SearchProvider \
+ frameworks/base/packages/WallpaperBackup \
+ frameworks/base/services/uwb \
+ frameworks/base/tests/BackgroundDexOptServiceIntegrationTests \
+ frameworks/base/tests/NetworkSecurityConfigTest \
+ frameworks/native/libs/vr/libdvr \
+ frameworks/native/libs/vr/libpdx \
+ frameworks/native/services/schedulerservice \
+ hardware/interfaces/memtrack/1.0/vts/functional \
+ hardware/interfaces/neuralnetworks/aidl/utils \
+ packages/providers/MediaProvider/apex \
+ prebuilts/sdk/10 \
+ prebuilts/sdk/current/extras/constraint-layout \
+ sdk/hierarchyviewer/src \
+ system/sepolicy/public/hal_confirmationui.te \
+ vendor/qcom/opensource/interfaces/wifi/1.0

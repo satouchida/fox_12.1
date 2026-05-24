@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/148: \
+ art/test/067-preemptive-unpark \
+ art/test/1971-multi-force-early-return \
+ art/test/429-ssa-builder \
+ art/test/508-checker-disassembly \
+ art/test/656-loop-deopt \
+ art/test/667-jit-jni-stub \
+ art/test/814-large-field-offsets/src \
+ art/test/988-method-trace \
+ bionic/libc/kernel/uapi/asm-generic/swab.h \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink_osf.h \
+ bionic/libm \
+ external/perfetto/test/cts/test_apps/jni \
+ frameworks/base/location/lib/api/removed.txt \
+ frameworks/base/nfc-extras/api/test-current.txt \
+ frameworks/base/packages/SettingsProvider/src \
+ hardware/interfaces/neuralnetworks/1.3/vts/functional \
+ hardware/interfaces/radio/config/1.2 \
+ hardware/interfaces/rebootescrow/aidl/aidl_api/android.hardware.rebootescrow/current \
+ prebuilts/sdk/tools \
+ system/tools/hidl/test/host_test \
+ vendor/qcom/opensource/interfaces/perf/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.3

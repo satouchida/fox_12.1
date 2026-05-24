@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/107: \
+ art/test/176-app-image-string/src \
+ art/test/579-inline-infinite \
+ art/test/672-checker-throw-method \
+ development/samples/KeyChainDemo \
+ external/clang/lib/Basic \
+ external/icu/android_icu4j \
+ external/llvm/lib/MC/MCParser \
+ frameworks/av/services/mediaresourcemanager/test \
+ frameworks/base/core/tests/coretests/BinderProxyCountingTestApp \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationHoleOverlay \
+ frameworks/base/tests/utils/StubIME/src \
+ frameworks/base/tools/sdkparcelables \
+ hardware/interfaces/graphics/composer/2.4/utils/hal \
+ prebuilts \
+ prebuilts/misc/common/commons-cli/NOTICE \
+ prebuilts/sdk/current/support \
+ system/memory/libmeminfo/libdmabufinfo \
+ system/sepolicy/public/sensor_service_server.te \
+ system/tools/xsdc/utils \
+ tools/platform-compat/java/android/processor/compat \
+ vendor/qcom/opensource/interfaces/camera/aon/1.0

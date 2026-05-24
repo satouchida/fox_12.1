@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/123: \
+ art/odrefresh/CacheInfo.xsd \
+ art/odrefresh \
+ art/test/455-checker-gvn/src \
+ art/test/526-checker-caller-callee-regs \
+ art/test/542-bitfield-rotates \
+ art/test/945-obsolete-native \
+ bionic/libc/kernel/uapi/mtd/mtd-abi.h \
+ external/icu/icu4j/main/classes/charset/src \
+ external/icu/icu4j/main/classes/charset/src/META-INF \
+ external/icu/icu4j/main/classes/charset/src/META-INF/services \
+ external/icu/icu4j/main/classes/charset/src/com \
+ external/icu/icu4j/main/classes/charset/src/com/ibm \
+ external/icu/icu4j/main/classes/charset/src/com/ibm/icu \
+ external/icu/icu4j/main/classes/charset/src/com/ibm/icu/charset \
+ external/icu/libicu/ndk_headers/unicode/udisplaycontext.h \
+ frameworks/av/media/bufferpool/2.0/tests \
+ frameworks/base/config \
+ frameworks/base/lowpan/tests/src \
+ frameworks/base/services/tests/servicestests/test-apps/SimpleServiceTestApp/src \
+ frameworks/base/tests/AmSlam \
+ frameworks/base/tests/DozeTest/res \
+ frameworks/base/tests/DozeTest/res/drawable-hdpi \
+ frameworks/base/tests/DozeTest/res/drawable-mdpi \
+ frameworks/base/tests/DozeTest/res/layout \
+ frameworks/base/tests/DozeTest/res/values \
+ hardware/interfaces/graphics/composer/2.4/utils/command-buffer \
+ packages/modules/Wifi/service/tests/mts \
+ system/sepolicy/apex/com.android.tethering-file_contexts \
+ system/sepolicy/private/performanced.te

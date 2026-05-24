@@ -1,0 +1,2 @@
+/home/sato/fox_14.1/out/soong/.intermediates/packages/modules/adb/libadbd/android_arm64_armv8-a_shared/libadbd.so:   /home/sato/fox_14.1/out/soong/.intermediates/packages/modules/adb/libadbd/android_arm64_armv8-a_shared/unstripped/libadbd.so   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-nm   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-objcopy   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-readelf   prebuilts/clang/host/linux-x86/clang-r416183b1/bin/llvm-strip
+

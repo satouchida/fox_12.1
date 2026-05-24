@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/336: \
+ art/test/004-SignalTest \
+ art/test/1920-suspend-native-monitor \
+ art/test/526-checker-caller-callee-regs \
+ art/test/542-bitfield-rotates \
+ bionic/libc/kernel/uapi/asm-generic/bpf_perf_event.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/signal.h \
+ external/e2fsprogs/debugfs \
+ external/libnl/LICENSE \
+ frameworks/av/drm/libmediadrm/fuzzer \
+ frameworks/av/media/tests/benchmark/src/native/extractor \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/tests/AmSlam \
+ frameworks/native/services/gpuservice/gpustats \
+ hardware/interfaces/soundtrigger/2.0/vts/functional \
+ hardware/interfaces/thermal/2.0/default \
+ hardware/interfaces/vibrator/bench \
+ hardware/interfaces/weaver/aidl/default \
+ hardware/interfaces/wifi/1.5 \
+ kernel/configs/q/android-4.14 \
+ packages/providers/MediaProvider/apex/framework \
+ system/extras/tests/directiotest \
+ system/nfc/utils \
+ system/sepolicy/private/dhcp.te

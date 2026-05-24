@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/244: \
+ art/libdexfile/dex/class_accessor-inl.h \
+ art/test/014-math3 \
+ art/test/1977-hello-structural-obsolescence \
+ art/test/609-checker-inline-interface/src \
+ art/test/614-checker-dump-constant-location \
+ art/test/720-thread-priority/src \
+ art/test/MyClass \
+ bionic/libc/kernel/uapi/linux/pr.h \
+ development/vndk/tools/elfcheck \
+ external/llvm/lib/DebugInfo/CodeView \
+ external/magisk-prebuilt/utils/include \
+ frameworks/base \
+ frameworks/base/cmds/incident_helper \
+ frameworks/base/core/tests/coretests/DisabledTestApp \
+ frameworks/base/tests/SystemMemoryTest/device \
+ frameworks/hardware/interfaces/stats/1.0 \
+ hardware/interfaces/biometrics/common/aidl \
+ hardware/interfaces/drm/1.1/vts/functional/AndroidTest.xml \
+ hardware/interfaces/health/2.0/default \
+ hardware/interfaces/neuralnetworks/1.3 \
+ packages/modules/Connectivity/framework/src \
+ packages/modules/Connectivity/framework/src/android \
+ packages/modules/Connectivity/framework/src/android/net \
+ packages/modules/Connectivity/framework/src/android/net/apf \
+ packages/modules/Connectivity/framework/src/android/net/util \
+ packages/providers/MediaProvider/apex/framework/api \
+ system/core/libgrallocusage/NOTICE \
+ system/sepolicy/public/scheduler_service_server.te \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java/com \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java/com/android \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java/com/android/libcore \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java/com/android/libcore/timezone \
+ system/timezone/input_tools/android/telephonylookup_generator/src/main/java/com/android/libcore/timezone/telephonylookup \
+ test/vts/testcases/host/fastboot_getvar/AndroidTest.xml

@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/789: \
+ art/libartbase/arch/instruction_set.h \
+ art/test/647-jni-get-field-id \
+ art/test/721-osr \
+ art/test/821-madvise-willneed/src \
+ bionic/libc/kernel/uapi/asm-arm/asm/poll.h \
+ bionic/libc/kernel/uapi/drm/i810_drm.h \
+ dalvik/tools/dexdeps \
+ development/samples/BackupRestore/res \
+ development/samples/BackupRestore/res/layout \
+ development/samples/BackupRestore/res/values \
+ development/samples/HelloActivity/tests \
+ external/clang/tools/libclang \
+ external/e2fsprogs/lib/blkid \
+ frameworks/av/media/libmediametrics \
+ frameworks/base/apex/blobstore/framework \
+ frameworks/base/core/tests/hdmitests/src \
+ frameworks/base/core/tests/privacytests \
+ frameworks/base/sax/java \
+ frameworks/base/tests/benchmarks/internal \
+ frameworks/native/libs/binder/rust/tests \
+ frameworks/native/services/gpuservice \
+ hardware/interfaces/cas/native/1.0 \
+ hardware/interfaces/security/keymint/support \
+ libcore/luni/src/main/native \
+ packages/modules/Connectivity/Tethering/tests/unit \
+ packages/modules/StatsD/service/java \
+ packages/modules/StatsD/service/java/com \
+ packages/modules/StatsD/service/java/com/android \
+ packages/modules/StatsD/service/java/com/android/server \
+ packages/modules/StatsD/service/java/com/android/server/stats \
+ packages/modules/Wifi/OsuLogin \
+ packages/modules/adb/apex \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.pony/com.android.apex.test.pony.pem \
+ system/tools/aidl/build/aidl_api/test-piece-2/1

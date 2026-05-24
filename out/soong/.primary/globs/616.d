@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/616: \
+ art/test/1970-force-early-return-long/src \
+ art/test/1970-force-early-return-long/src/art \
+ art/test/490-checker-inline \
+ art/test/564-checker-bitcount \
+ art/test/930-hello-retransform \
+ bionic/libc/kernel/uapi/asm-arm/asm/auxvec.h \
+ bionic/libc/kernel/uapi/linux/virtio_ring.h \
+ external/clang/lib/ASTMatchers \
+ external/clang/lib/Frontend/Rewrite \
+ frameworks/av/media/libmedia/tests/codeclist \
+ frameworks/base/core/tests/PlatformCompatFramework \
+ frameworks/base/media/mca/samples/CameraEffectsRecordingSample \
+ frameworks/base/services/tests/rescueparty \
+ frameworks/native/opengl/tests/fillrate \
+ hardware/interfaces/automotive/evs/1.0 \
+ hardware/interfaces/memtrack/1.0/default \
+ hardware/interfaces/neuralnetworks/utils/common \
+ packages/modules/Connectivity/tests/cts/hostside/AndroidTest.xml \
+ packages/modules/Connectivity/tests/cts/net/api23Test \
+ packages/providers/MediaProvider/tests/client/src \
+ prebuilts/sdk/31/test \
+ prebuilts/sdk/6 \
+ system/netd/server/aidl_api/netd_aidl_interface/2 \
+ system/netd/server/aidl_api/netd_aidl_interface/2/android \
+ system/netd/server/aidl_api/netd_aidl_interface/2/android/net \
+ system/timezone/output_data/icu_overlay/LICENSE

@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/318: \
+ art/test/152-dead-large-object \
+ art/test/454-get-vreg/src \
+ art/test/609-checker-inline-interface \
+ art/test/677-fsi2/src \
+ art/test/700-LoadArgRegs/src \
+ art/test/720-thread-priority \
+ art/test/910-methods \
+ bionic/libc/async_safe/include/async_safe/log.h \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv4/ipt_ECN.h \
+ development/samples/BasicGLSurfaceView \
+ external/clang/lib/Frontend/Rewrite \
+ external/elfutils/lib \
+ external/nos/host/generic/libnos/generator/test \
+ external/python/six/LICENSE \
+ frameworks/base/packages/overlays/OneHandedModeGesturalOverlay/res \
+ frameworks/base/tests/RenderThreadTest/src \
+ frameworks/native/cmds/dumpsys \
+ hardware/interfaces/automotive/audiocontrol/2.0 \
+ hardware/interfaces/camera/common/1.0 \
+ hardware/interfaces/camera/provider/2.6 \
+ hardware/interfaces/usb/1.2/vts/functional \
+ system/extras/tests/cpueater \
+ system/libvintf/libaidlvintf_test_helper \
+ system/sepolicy/public/incident_helper.te \
+ system/tools/sysprop/tests

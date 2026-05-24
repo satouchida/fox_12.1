@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/607: \
+ art/test/1992-retransform-no-such-field/src \
+ art/test/526-checker-caller-callee-regs \
+ art/test/542-bitfield-rotates \
+ art/test/577-checker-fp2int \
+ art/test/821-many-args \
+ bionic/libc/kernel/uapi/drm/armada_drm.h \
+ bionic/libc/kernel/uapi/linux/can/gw.h \
+ external/llvm/lib/Bitcode/Writer \
+ frameworks/base/core/tests/mockingcoretests \
+ frameworks/base/core/tests/overlaytests/device \
+ frameworks/base/tests/AmSlam \
+ frameworks/base/tests/SurfaceComposition \
+ frameworks/base/tests/SystemUIDemoModeController \
+ frameworks/base/tests/utils/hostutils/src \
+ frameworks/base/tests/utils/hostutils/src/com \
+ frameworks/base/tests/utils/hostutils/src/com/android \
+ frameworks/base/tests/utils/hostutils/src/com/android/fsverity \
+ frameworks/base/tests/utils/hostutils/src/com/android/internal \
+ frameworks/base/tests/utils/hostutils/src/com/android/internal/util \
+ frameworks/base/tests/utils/hostutils/src/com/android/internal/util/test \
+ frameworks/base/tests/utils/hostutils/src/com/android/tests \
+ frameworks/base/tests/utils/hostutils/src/com/android/tests/rollback \
+ frameworks/base/tests/utils/hostutils/src/com/android/tests/rollback/host \
+ frameworks/native/libs/vr/libvrsensor \
+ hardware/interfaces/broadcastradio/common/utils2x \
+ hardware/interfaces/soundtrigger/2.2 \
+ hardware/libhardware/modules/consumerir \
+ packages/providers/MediaProvider/apex/com.android.mediaprovider.avbpubkey \
+ prebuilts/sdk/2 \
+ system/timezone/output_data/android \
+ system/tools/aidl/build/aidl_api \
+ system/tools/hidl/test/export_test

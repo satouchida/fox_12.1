@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/282: \
+ art/test/1904-double-suspend \
+ art/test/666-dex-cache-itf/src \
+ bionic/libc/kernel/uapi/sound/sof/abi.h \
+ development/samples/AccelerometerPlay \
+ external/icing/java/tests/instrumentation \
+ frameworks/av/services/audiopolicy/engineconfigurable/wrapper \
+ frameworks/base/media/lib/tvremote/api/removed.txt \
+ frameworks/base/packages/SettingsLib/BarChartPreference \
+ frameworks/base/packages/WallpaperBackup/src \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationCornerOverlay \
+ frameworks/base/tests/BackgroundDexOptServiceIntegrationTests/src \
+ frameworks/base/tests/SilkFX/res \
+ frameworks/base/tests/SilkFX/res/drawable-hdpi \
+ frameworks/base/tests/SilkFX/res/drawable-nodpi \
+ frameworks/base/tests/SilkFX/res/layout \
+ frameworks/base/tests/SilkFX/res/layout-television \
+ frameworks/opt/telephony/tests/telephonytests \
+ hardware/interfaces/fastboot/1.1/default \
+ hardware/interfaces/gnss/visibility_control/1.0 \
+ prebuilts \
+ prebuilts/sdk/current/extras/constraint-layout \
+ system/extras/ANRdaemon \
+ system/keymaster \
+ system/sepolicy/private/compat/26.0/26.0.compat.cil \
+ system/tools/hidl/test/format_test/1.0

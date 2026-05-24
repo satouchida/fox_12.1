@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/115: \
+ art/test/717-integer-value-of \
+ bionic/libc/include/unistd.h \
+ bionic/libc/kernel/uapi/asm-generic/errno.h \
+ frameworks/av/media/libeffects/lvm/benchmarks \
+ frameworks/base/apct-tests/perftests/multiuser/apps/dummyapp \
+ frameworks/base/core/tests/coretests/certs \
+ frameworks/base/packages/FakeOemFeatures/src \
+ frameworks/base/packages/FakeOemFeatures/src/com \
+ frameworks/base/packages/FakeOemFeatures/src/com/android \
+ frameworks/base/packages/FakeOemFeatures/src/com/android/fakeoemfeatures \
+ frameworks/base/services/devicepolicy \
+ frameworks/base/tests/SmokeTestApps \
+ hardware/interfaces/dumpstate/1.0 \
+ hardware/interfaces/radio/config/1.0 \
+ hardware/interfaces/tv/cec/1.0/default \
+ hardware/interfaces/weaver/1.0/vts/functional \
+ packages/modules/Permission/service/api \
+ prebuilts \
+ system/extras/libjsonpb/parse

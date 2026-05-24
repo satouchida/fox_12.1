@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/863: \
+ art/test/414-static-fields \
+ art/test/638-checker-inline-cache-intrinsic \
+ art/test/921-hello-failure \
+ bionic/libc/kernel/uapi/linux/if_vlan.h \
+ build/soong/bloaty \
+ development/samples/ThemedNavBarKeyboard \
+ external/gptfdisk \
+ external \
+ external/python/cpython3/Android-bionic.bp \
+ frameworks/av/media/extractors \
+ frameworks/av/services/audiopolicy/engineconfigurable/parameter-framework/plugin \
+ frameworks/base/core/tests/GameManagerTests \
+ frameworks/base/packages/overlays/FontNotoSerifSourceOverlay \
+ frameworks/native/libs/renderengine \
+ hardware/interfaces/power/stats/1.0/vts/functional \
+ packages/modules/Connectivity/service/ServiceConnectivityResources \
+ packages/modules/StatsD/apex \
+ packages/modules/adb/apex/com.android.adbd.pem \
+ prebuilts/sdk/21 \
+ system/extras/cppreopts \
+ vendor/qcom/opensource/interfaces/display/composer/3.1

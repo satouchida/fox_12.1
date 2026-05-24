@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/990: \
+ art/test/013-math2 \
+ art/test/016-intern \
+ art/test/643-checker-bogus-ic/src \
+ art/test/647-jni-get-field-id/src \
+ art/test/721-osr/src \
+ art/test/924-threads \
+ art/test/986-native-method-bind \
+ external/llvm/lib/Target/AArch64/Utils \
+ frameworks/av/media/libstagefright/tests/metadatautils \
+ frameworks/av/services/audiopolicy/engineconfigurable/config/example/caremu \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32 \
+ frameworks/base/packages/SettingsLib/Utils \
+ frameworks/base/tests/benchmarks/internal/src \
+ frameworks/base/tests/benchmarks/internal/src/com \
+ frameworks/base/tests/benchmarks/internal/src/com/android \
+ frameworks/base/tests/benchmarks/internal/src/com/android/internal \
+ frameworks/native/libs/vr/libperformance \
+ frameworks/native/opengl/tests/EGLTest \
+ hardware/interfaces/gnss/measurement_corrections/1.0 \
+ hardware/interfaces/security/sharedsecret/aidl/vts/functional \
+ hardware/interfaces/soundtrigger/2.2/vts/functional \
+ packages/modules/Wifi/OsuLogin/src \
+ packages/modules/Wifi/OsuLogin/src/com \
+ packages/modules/Wifi/OsuLogin/src/com/android \
+ packages/modules/Wifi/OsuLogin/src/com/android/hotspot2 \
+ packages/modules/Wifi/OsuLogin/src/com/android/hotspot2/osulogin \
+ system/security/keystore2/aidl \
+ system/sepolicy/public/sgdisk.te \
+ system/timezone/distro/core/src/test \
+ system/timezone/distro/core/src/test/com \
+ system/timezone/distro/core/src/test/com/android \
+ system/timezone/distro/core/src/test/com/android/timezone \
+ system/timezone/distro/core/src/test/com/android/timezone/distro \
+ system/tools/hidl/hidl2aidl/test \
+ system/tools/hidl/hidl2aidl/test/extension/1.2 \
+ tools/metalava

@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/716: \
+ art/test/101-fibonacci/src \
+ art/test/1972-jni-id-swap-indices \
+ art/test/525-checker-arrays-fields1 \
+ art/test/527-checker-array-access-simd/src \
+ art/test/530-checker-lse \
+ art/test/593-checker-long-2-float-regression \
+ bionic/libc/kernel/uapi/linux/virtio_mmio.h \
+ development/apps/SdkSetup/src \
+ external/llvm/lib/ProfileData/Coverage \
+ frameworks/base/packages/Shell/res \
+ frameworks/base/packages/overlays/NavigationBarModeGesturalOverlayExtraWideBack \
+ frameworks/base/services/people \
+ frameworks/base/tests/AmSlam \
+ frameworks/native/services/surfaceflinger/CompositionEngine \
+ hardware/interfaces/automotive/evs/1.1/vts/fuzzing \
+ hardware/interfaces/radio/1.0 \
+ hardware/interfaces/wifi/1.0/vts/functional \
+ libcore/luni/src/test/annotations/src \
+ packages/modules/Wifi/service/tests/wifitests/assets \
+ system/core/llkd \
+ system/tools/sysprop

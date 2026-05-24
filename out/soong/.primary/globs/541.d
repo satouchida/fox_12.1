@@ -1,0 +1,35 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/541: \
+ art/test/050-sync-test \
+ art/test/439-swap-double \
+ art/test/530-checker-loops4 \
+ art/test/530-checker-lse-ctor-fences \
+ bionic/libc/include/android/legacy_signal_inlines.h \
+ bionic/libc/kernel/uapi/linux/nfs_mount.h \
+ bootable/recovery/tests/testdata \
+ external/icu/icu4c/source/common/rbbisetb.h \
+ external/icu/icu4c/source/test/testdata \
+ external/icu/icu4c/source/test/testdata/break_rules \
+ external/icu/icu4c/source/test/testdata/cldr \
+ external/icu/icu4c/source/test/testdata/cldr/units \
+ external/icu/icu4c/source/test/testdata/filters \
+ external/icu/icu4c/source/test/testdata/out \
+ external/icu/icu4c/source/test/testdata/out/build \
+ external/icu/icu4c/source/test/testdata/out/testdata \
+ external/libchrome/NOTICE \
+ frameworks/av/media/libstagefright/webm/tests \
+ frameworks/av/media/mtp/tests/PosixAsyncIOTest \
+ frameworks/base/core/tests/bluetoothtests/AndroidTest.xml \
+ frameworks/base/core/tests/featureflagtests \
+ frameworks/base/services/core/xsd/vts \
+ frameworks/base/services/robotests \
+ frameworks/base/tests/BlobStoreTestUtils \
+ frameworks/base/tests/testables/tests \
+ frameworks/native/opengl/tests/angeles \
+ hardware/interfaces/graphics/allocator/4.0 \
+ prebuilts/misc/common/robolectric/4.4 \
+ system/apex/apexd \
+ system/core/trusty/utils/rpmb_dev \
+ system/extras/memory_replay/traces \
+ system/incremental_delivery/sysprop/api/com.android.sysprop.incremental-current.txt \
+ system/keymaster/tests \
+ system/sepolicy/public/hal_input_classifier.te

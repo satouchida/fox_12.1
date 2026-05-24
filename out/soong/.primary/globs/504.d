@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/504: \
+ art/test/1941-dispose-stress \
+ art/test/1954-pop-frame-jit \
+ art/test/447-checker-inliner3 \
+ art/test/582-checker-bce-length/src \
+ art/test/920-objects \
+ bionic/libc/include/bits/sysconf.h \
+ bionic/libc/kernel/uapi/linux/arm_sdei.h \
+ bionic/libc/kernel/uapi/linux/nfs3.h \
+ bionic/libc/kernel/uapi/linux/selinux_netlink.h \
+ frameworks/av/media/libeffects/lvm/benchmarks \
+ frameworks/base/services/contentcapture \
+ frameworks/base/services/core/java/com/android/server/speech \
+ frameworks/base/services/core/xsd \
+ frameworks/base/tests/BackgroundDexOptServiceIntegrationTests/AndroidTest.xml \
+ frameworks/base/tests/SmokeTestApps \
+ frameworks/base/tests/testables \
+ frameworks/native/libs/android_runtime_lazy \
+ hardware/interfaces/ir/1.0/default \
+ hardware/interfaces/neuralnetworks/1.0/vts/functional \
+ hardware/interfaces/power/1.0/default \
+ hardware/interfaces/sensors/2.0/vts/functional/AndroidTest.xml \
+ prebuilts/sdk/32/system/api \
+ prebuilts/sdk/5 \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.foo/com.android.apex.test.foo.avbpubkey \
+ system/core/libsysutils \
+ system/hardware/interfaces/suspend/aidl \
+ system/sepolicy/private/dex2oat.te \
+ system/sepolicy/public/hal_audiocontrol.te

@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/950: \
+ art/libdexfile/dex/dex_file_tracking_registrar.h \
+ art/test/018-stack-overflow \
+ art/test/409-materialized-condition/src \
+ art/test/542-unresolved-access-check \
+ art/test/554-checker-rtp-checkcast \
+ bionic/libc/kernel/uapi/linux/am437x-vpfe.h \
+ development/samples/AndroidBeamDemo \
+ external/llvm/lib/Target/Mips/MCTargetDesc \
+ external/nos/host/generic/nugget/proto/nugget/app/keymaster \
+ frameworks/av/media/libmediaplayerservice/nuplayer \
+ frameworks/base/packages/EncryptedLocalTransport \
+ frameworks/base/packages/PackageInstaller/NOTICE \
+ frameworks/base/packages/overlays/DisplayCutoutEmulationDoubleOverlay \
+ frameworks/base/startop/iorap/tests \
+ frameworks/base/telecomm/java \
+ frameworks/base/tests/AccessoryDisplay/source \
+ frameworks/native/libs/cputimeinstate \
+ hardware/interfaces/camera/provider/2.5/default \
+ hardware/interfaces/drm/1.0/vts/functional \
+ hardware/interfaces/tests/extension/light/2.0 \
+ packages/modules/Connectivity/tests/cts/hostside/app2/res \
+ prebuilts/sdk/28/public/android.jar \
+ system/libhidl/transport/safe_union/1.0 \
+ system/timezone/input_tools/android/common/src/test/java \
+ system/timezone/input_tools/android/common/src/test/java/com \
+ system/timezone/input_tools/android/common/src/test/java/com/android \
+ system/timezone/input_tools/android/common/src/test/java/com/android/libcore \
+ system/timezone/input_tools/android/common/src/test/java/com/android/libcore/timezone \
+ system/timezone/input_tools/android/common/src/test/java/com/android/libcore/timezone/util

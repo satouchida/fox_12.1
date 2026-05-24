@@ -1,0 +1,23 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/862: \
+ art/test/083-compiler-regressions \
+ art/test/421-large-frame/src \
+ art/test/496-checker-inlining-class-loader \
+ art/test/616-cha-native \
+ bionic/libc/kernel/uapi/asm-generic/sockios.h \
+ external/icu/icu4c/source/i18n/standardplural.h \
+ external/llvm/lib/ExecutionEngine/Orc \
+ external/nos/host/generic/libnos \
+ frameworks/av/media/extractors/mkv \
+ frameworks/base/cmds/locksettings/src \
+ frameworks/base/packages/SettingsProvider/NOTICE \
+ frameworks/base/services/tests/shortcutmanagerutils \
+ frameworks/base/startop/iorap/tests \
+ frameworks/base/tests/ActivityManagerPerfTests/stub-app/app2/res \
+ frameworks/base/tests/ActivityManagerPerfTests/stub-app/app2/res/values \
+ frameworks/hardware/interfaces/bufferhub/1.0/vts/functional \
+ frameworks/hardware/interfaces/cameraservice/device/2.0 \
+ hardware/interfaces/audio/4.0 \
+ hardware/interfaces/keymaster/4.0 \
+ hardware/interfaces/radio/config/1.2 \
+ hardware/interfaces/wifi/1.3 \
+ prebuilts/sdk/9

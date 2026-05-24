@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/627: \
+ art/test/004-checker-UnsafeTest18/src \
+ art/test/090-loop-formation \
+ art/test/405-optimizing-long-allocator \
+ art/test/429-ssa-builder \
+ art/test/487-checker-inline-calls \
+ art/test/610-arraycopy \
+ bionic/libc/include/ar.h \
+ bionic/libc/include/sys/ifunc.h \
+ bionic/libc/include/tar.h \
+ bionic/libc/kernel/uapi/linux/tc_act/tc_sample.h \
+ development/apps/launchperf \
+ external/icu/libandroidicu/include/unicode/ptypes.h \
+ frameworks/av/media/libaudioclient \
+ frameworks/base/core/tests/bluetoothtests \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1 \
+ frameworks/base/core/tests/hosttests/test-apps/MultiDexLegacyTestServicesTests \
+ frameworks/base/media/jni/soundpool/tests \
+ frameworks/base/media/tests/MediaFrameworkTest/assets \
+ frameworks/base/packages/SettingsLib/AdaptiveIcon/res \
+ frameworks/base/packages/SettingsLib/AdaptiveIcon/res/values \
+ frameworks/base/packages/SettingsLib/AdaptiveIcon/res/values-night \
+ frameworks/base/tests/TransitionTests \
+ hardware/interfaces/audio/effect/all-versions/default/util \
+ hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/1/.hash \
+ hardware/interfaces/automotive/evs/1.1 \
+ hardware/interfaces/radio/1.5 \
+ system/core/fs_mgr/libvbmeta \
+ system/sepolicy/private/odrefresh.te \
+ system/sepolicy/private/otapreopt_chroot.te \
+ system/tools/hidl/test/host_test \
+ system/tools/hidl/test/java_partial_test

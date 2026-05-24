@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/704: \
+ art/test/1920-suspend-native-monitor \
+ art/test/526-checker-caller-callee-regs \
+ art/test/542-bitfield-rotates \
+ art/test/582-checker-bce-length \
+ bionic/libc/kernel/uapi/asm-arm64/asm/stat.h \
+ bionic/libc/kernel/uapi/drm/mga_drm.h \
+ bionic/libc/kernel/uapi/drm/savage_drm.h \
+ bionic/libc/kernel/uapi/linux/tee.h \
+ development/samples/LunarLander \
+ external/libnl \
+ external/llvm/lib/Transforms/IPO \
+ frameworks/av/drm/libmediadrm/fuzzer \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good/res \
+ frameworks/base/core/tests/coretests/apks/install_verifier_good/res/values \
+ frameworks/base/media \
+ frameworks/base/packages/SettingsLib/SchedulesProvider \
+ frameworks/base/tests/AmSlam \
+ hardware/interfaces/weaver/aidl/default \
+ kernel/configs/q/android-4.14 \
+ packages/modules/Permission/framework \
+ packages/modules/Wifi/framework \
+ prebuilts/sdk/21/public/api \
+ system/extras/tests/directiotest \
+ system/nfc/utils \
+ system/sepolicy/public/flags_health_check.te

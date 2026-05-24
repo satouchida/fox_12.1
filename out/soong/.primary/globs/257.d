@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/257: \
+ art/test/080-oom-fragmentation/src \
+ art/test/174-escaping-instance-of-bad-class \
+ art/test/2028-MultiBackward \
+ art/test/473-checker-inliner-constants \
+ art/test/704-multiply-accumulate \
+ art/test/HiddenApiSignatures \
+ development/python-packages \
+ external/icu/icu4c/source/i18n/unesctrn.h \
+ external/perfetto \
+ frameworks/av/media/libeffects/factory \
+ frameworks/av/media/libeffects/lvm/lib/Common/lib \
+ frameworks/base/cmds/settings \
+ frameworks/base/core/tests/coretests/aidl \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/64/jni \
+ frameworks/base/tests/ProtoInputStreamTests \
+ frameworks/base/tests/WindowAnimationJank \
+ frameworks/native/cmds/bugreportz \
+ hardware/interfaces/automotive/audiocontrol/1.0 \
+ hardware/interfaces/oemlock/aidl/aidl_api/android.hardware.oemlock/1/.hash \
+ hardware/interfaces/power/1.2 \
+ hardware/interfaces/radio/1.1/vts/functional \
+ hardware/interfaces/tests/inheritance/1.0 \
+ hardware/libhardware/modules/soundtrigger \
+ hardware/libhardware/modules/usbcamera \
+ packages/modules/Connectivity/tests/cts/net/util \
+ packages/modules/Wifi/framework/api \
+ packages/providers/MediaProvider/errorprone/src \
+ system/core/trusty/keymaster/fuzz \
+ system/libhidl/transport/base/1.0 \
+ system/timezone/debug_tools/host \
+ test/vts/testcases/target/hal_lights \
+ vendor/qcom/opensource/interfaces/bluetooth_audio/2.1

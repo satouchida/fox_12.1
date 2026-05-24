@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/401: \
+ art/libartbase/base/bounded_fifo.h \
+ art/test/1989-transform-bad-monitor \
+ art/test/403-optimizing-long \
+ art/test/616-cha/src \
+ art/test/640-checker-integer-valueof \
+ bionic/libc/kernel/uapi/linux/netfilter_ipv4/ipt_ah.h \
+ development/vndk/tools/elfcheck \
+ external/icu/libandroidicu/include/unicode/umisc.h \
+ frameworks/base/cmds/incident_helper \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocVersionedTestApp_v2 \
+ frameworks/base/media/lib/signer \
+ frameworks/base/packages/SettingsLib/SettingsTransition/src \
+ frameworks/base/packages/SettingsLib/SettingsTransition/src/com \
+ frameworks/base/packages/SettingsLib/SettingsTransition/src/com/android \
+ frameworks/base/packages/SettingsLib/SettingsTransition/src/com/android/settingslib \
+ frameworks/base/packages/SettingsLib/SettingsTransition/src/com/android/settingslib/transition \
+ frameworks/base/test-runner/api/system-current.txt \
+ frameworks/base/tests/BootImageProfileTest \
+ frameworks/base/tests/SerialChat \
+ frameworks/base/tests/ShowWhenLockedApp \
+ frameworks/base/tests/UsbHostExternalManagmentTest/AoapTestHost/src \
+ frameworks/hardware/interfaces/stats/1.0 \
+ hardware/interfaces/dumpstate/1.1/vts/functional \
+ system/gatekeeper/tests \
+ system/libziparchive/include/ziparchive/zip_archive.h \
+ system/netd/server/aidl_api/netd_aidl_interface/5 \
+ system/netd/server/aidl_api/netd_aidl_interface/5/android \
+ system/netd/server/aidl_api/netd_aidl_interface/5/android/net \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current

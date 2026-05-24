@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/57: \
+ art/test/499-bce-phi-array-length/src \
+ art/test/616-cha-interface/src \
+ art/test/ManyMethods \
+ art/tools/jvmti-agents/list-extensions \
+ build/soong \
+ development/apps/SettingInjectorSample/src \
+ development/apps/SettingInjectorSample/src/com \
+ development/apps/SettingInjectorSample/src/com/example \
+ development/apps/SettingInjectorSample/src/com/example/android \
+ development/apps/SettingInjectorSample/src/com/example/android/injector \
+ external/apache-harmony/jdwp \
+ external/clang/lib/Edit \
+ frameworks/av/media/codecs/amrnb/dec \
+ frameworks/av/services/mediametrics \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocVersionedTestApp_v2 \
+ frameworks/base/packages/PrintSpooler/tests/outofprocess \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne/src \
+ frameworks/hardware/interfaces/displayservice/1.0 \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current/android \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current/android/hardware \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current/android/hardware/power \
+ hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current/android/hardware/power/stats \
+ hardware/interfaces/sensors/2.1 \
+ hardware/interfaces/wifi/supplicant/1.4/vts/functional \
+ packages/modules/Connectivity/tests/smoketest \
+ packages/modules/StatsD/tests \
+ system/sepolicy/vendor \
+ system/tools/hidl/build \
+ test/vts-testcase/hal/treble/vintf

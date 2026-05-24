@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/945: \
+ art/test/475-simplify-mul-zero/src \
+ art/test/555-UnsafeGetLong-regression \
+ art/test/610-arraycopy \
+ art/tools/signal_dumper \
+ build/soong/python/tests \
+ development/apps/launchperf/res \
+ external/icu/icu4c/source/common/unicode/char16ptr.h \
+ external/icu/icu4c/source/i18n/unicode/ugender.h \
+ external/rust/crates/lazy_static \
+ external/zlib/cpu_features.h \
+ frameworks/base/cmds/uiautomator/instrumentation \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1 \
+ frameworks/base/core/tests/utiltests/src \
+ frameworks/base/core/tests/utiltests/src/android \
+ frameworks/base/core/tests/utiltests/src/android/util \
+ frameworks/base/core/tests/utiltests/src/com \
+ frameworks/base/core/tests/utiltests/src/com/android \
+ frameworks/base/core/tests/utiltests/src/com/android/internal \
+ frameworks/base/core/tests/utiltests/src/com/android/internal/util \
+ frameworks/base/core/tests/utiltests/src/com/android/internal/util/test \
+ frameworks/base/services/tests/servicestests/apks/install_intent_filters \
+ frameworks/base/test-runner/api/test-removed.txt \
+ frameworks/native/opengl/tests/gl2_cameraeye \
+ frameworks/native/services/surfaceflinger \
+ hardware/interfaces/automotive/vehicle/2.0/utils \
+ hardware/interfaces/graphics/composer/2.3/utils/vts \
+ hardware/interfaces/tests/extension/vibrator/aidl/aidl_api/android.hardware.tests.extension.vibrator/current \
+ packages/modules/SdkExtensions/framework \
+ prebuilts/misc/common/ninepatch \
+ prebuilts/sdk/11/public/api \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current/android \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current/android/aidl \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current/android/aidl/tests \
+ system/tools/aidl/tests/stability_test/aidl_api/aidl_test_nonvintf_parcelable/current/android/aidl/tests/nonvintf

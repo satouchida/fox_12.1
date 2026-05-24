@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/18: \
+ art/libnativeloader \
+ art/test/050-sync-test \
+ art/test/435-try-finally-without-catch/src \
+ art/test/549-checker-types-merge/src \
+ art/test/609-checker-inline-interface \
+ art/test/720-thread-priority \
+ art/test/911-get-stack-trace/src \
+ art/test/911-get-stack-trace/src/art \
+ bionic/libc/kernel/uapi/linux/btf.h \
+ development/apps/CustomLocale/NOTICE \
+ external/llvm/lib \
+ frameworks/base/apct-tests/perftests/core/apps/overlay/res \
+ frameworks/base/apct-tests/perftests/core/apps/overlay/res/values \
+ frameworks/base/apct-tests/perftests/utils \
+ frameworks/base/core/tests/bluetoothtests \
+ frameworks/base/core/tests/coretests/apks/keyset \
+ frameworks/base/media/tests/MediaRouter/src \
+ frameworks/base/packages/overlays/NoCutoutOverlay \
+ frameworks/base/tests/SharedLibrary/client \
+ frameworks/base/tests/testables/tests \
+ frameworks \
+ hardware/interfaces/camera/provider/2.6 \
+ hardware/interfaces/fastboot/1.0/default \
+ hardware/interfaces/tv/tuner/assets \
+ hardware/interfaces/usb/1.2/vts/functional \
+ prebuilts/sdk/10 \
+ prebuilts/sdk/current/extras/material-design \
+ system/sepolicy/public \
+ system/vold \
+ test/vts/testcases/host/firmware_test/src

@@ -1,0 +1,28 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/916: \
+ bionic/libc/kernel/uapi/linux/mqueue.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_AUDIT.h \
+ external/conscrypt/apex/testing \
+ external/fsverity-utils \
+ frameworks/base/core/tests/overlaytests/host/AndroidTest.xml \
+ frameworks/base/libs/WindowManager/Shell/tests/unittest/res \
+ frameworks/base/packages/DynamicSystemInstallationService/tests \
+ frameworks/base/packages/SharedStorageBackup/src \
+ frameworks/base/packages/SharedStorageBackup/src/com \
+ frameworks/base/packages/SharedStorageBackup/src/com/android \
+ frameworks/base/packages/SharedStorageBackup/src/com/android/sharedstoragebackup \
+ frameworks/base/tests/ManagedProfileLifecycleStressTest \
+ hardware/interfaces/bluetooth/1.0/default \
+ hardware/interfaces/gnss/aidl/vts \
+ packages/modules/Connectivity/Tethering/apex \
+ packages/providers/MediaProvider/tests/res \
+ system/extras/mmap-perf \
+ system/sepolicy/reqd_mask \
+ system/timezone/distro/installer/src/main \
+ system/timezone/distro/installer/src/main/com \
+ system/timezone/distro/installer/src/main/com/android \
+ system/timezone/distro/installer/src/main/com/android/timezone \
+ system/timezone/distro/installer/src/main/com/android/timezone/distro \
+ system/timezone/distro/installer/src/main/com/android/timezone/distro/installer \
+ system/tools/aidl/build/aidl_api/test-piece-1/2/.hash \
+ system/tools/mkbootimg \
+ test/vts/tools/vts-core-tradefed/tests/res

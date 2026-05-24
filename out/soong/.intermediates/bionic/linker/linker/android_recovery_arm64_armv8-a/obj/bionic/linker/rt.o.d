@@ -1,0 +1,2 @@
+/home/sato/fox_14.1/out/soong/.intermediates/bionic/linker/linker/android_recovery_arm64_armv8-a/obj/bionic/linker/rt.o: \
+  bionic/linker/rt.cpp

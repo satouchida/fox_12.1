@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/132: \
+ art/test/2232-write-metrics-to-log \
+ art/test/414-static-fields \
+ art/test/418-const-string \
+ art/test/689-zygote-jit-deopt/src \
+ art/test/921-hello-failure \
+ bionic/libc/kernel/uapi/rdma/mlx4-abi.h \
+ build/soong/bloaty \
+ development/samples/AliasActivity \
+ development/samples/AutofillKeyboard \
+ development/samples/FixedGridLayout/src \
+ development/samples/SkeletonApp/tests \
+ development/samples/training/NsdChat/src \
+ external/icu/libandroidicu \
+ external/pcre/NOTICE \
+ frameworks/av/media/libshmem \
+ frameworks/base/core/tests/coretests/apks/version \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_Internal \
+ frameworks/base/media/lib/remotedisplay \
+ frameworks/base/packages/overlays/NavigationBarMode3ButtonOverlay \
+ hardware/interfaces/graphics/composer/2.3 \
+ hardware/interfaces/graphics/composer/2.4/utils/vts \
+ libcore/mmodules/intracoreapi/api/intra/current.txt \
+ packages/modules/StatsD/framework/jni \
+ prebuilts/sdk/25/public/api \
+ system/extras/boottime_tools/bootanalyze/stressfs \
+ system/libvintf/xsd/halManifest/vts \
+ system/unwinding/libbacktrace \
+ vendor/qcom/opensource/interfaces/display/composer/3.1

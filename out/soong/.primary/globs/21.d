@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/21: \
+ art/test/020-string \
+ art/test/1979-threaded-structural-transformation/src \
+ art/test/1979-threaded-structural-transformation/src/art \
+ art/test/481-regression-phi-cond/src \
+ art/test/483-dce-block/src \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_RATEEST.h \
+ build/make/tools/product_config \
+ external/grpc-grpc-java/auth/src \
+ external/icu/icu4c/source/i18n/collunsafe.h \
+ external/icu/icu4c/source/i18n/unicode/plurfmt.h \
+ external/icu/icu4c/source/i18n/unicode/udat.h \
+ external/libcppbor \
+ external/rust/crates/proc-macro2 \
+ external/rust/crates/shlex \
+ frameworks/av/media/libeffects/preprocessing/tests \
+ frameworks/base/apex/appsearch/testing \
+ frameworks/base/media/mca/tests \
+ frameworks/hardware/interfaces/automotive/powerpolicy/aidl \
+ hardware/interfaces/biometrics/fingerprint/2.1/default \
+ hardware/interfaces/keymaster/3.0/vts/functional \
+ hardware/interfaces/secure_element/1.1/vts/functional \
+ hardware/interfaces/security/secureclock/aidl/vts/functional \
+ hardware/interfaces/tests/foo/1.0 \
+ system/tools/hidl/hashing \
+ system/tools/xsdc/tests/resources/enum_type

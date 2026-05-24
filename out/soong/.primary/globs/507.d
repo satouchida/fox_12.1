@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/507: \
+ art/test/401-optimizing-compiler \
+ art/test/421-large-frame \
+ bionic/libc/kernel/uapi/asm-x86/asm/fcntl.h \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink.h \
+ external/icu/icu4c/source/common/rbbidata.h \
+ frameworks/base/cmds/locksettings \
+ frameworks/base/media/lib/tvremote/tests/src \
+ frameworks/base/packages/BackupEncryption/test/robolectric \
+ frameworks/base/tests/PlatformCompatGating \
+ hardware/interfaces/audio/common/4.0 \
+ hardware/interfaces/broadcastradio/1.0 \
+ hardware/interfaces/contexthub/common/default/1.X \
+ prebuilts/sdk/17 \
+ prebuilts/sdk/current/extras/constraint-layout-x \
+ sdk/annotations/src \
+ sdk/annotations/src/android \
+ sdk/annotations/src/android/annotation \
+ system/core/libkeyutils \
+ system/extras/partition_tools/aidl \
+ system/libufdt/sysdeps \
+ system/logging/liblog/include/log/log_safetynet.h

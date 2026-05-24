@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/6: \
+ art/test/070-nio-buffer \
+ art/test/074-gc-thrash \
+ art/test/1902-suspend/src \
+ art/test/1902-suspend/src/art \
+ art/test/404-optimizing-allocator/src \
+ art/test/427-bitwise \
+ art/test/451-regression-add-float \
+ art/test/530-checker-loops3 \
+ art/test/595-profile-saving \
+ art/test/903-hello-tagging \
+ build/soong/cc/libbuildversion/tests \
+ development/samples/LceDemo \
+ development/samples/WiktionarySimple \
+ external/llvm/lib/ExecutionEngine/Interpreter \
+ external/llvm/lib/Transforms/Hello \
+ external/nos/host/generic/nugget/proto/nugget/app/identity \
+ frameworks/av/media/codecs/amrwb/enc/test \
+ frameworks/base/core/tests/coretests/apks/install \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocTestApp/src \
+ frameworks/base/services \
+ frameworks/base/tests/AppResourcesLoaders \
+ frameworks/base/tests/Input \
+ frameworks/native/opengl/tests/gldual \
+ hardware/interfaces/bluetooth/audio/2.1/vts/functional \
+ hardware/interfaces/health/storage/aidl/vts/functional \
+ hardware/interfaces/keymaster/aidl \
+ hardware/interfaces/vibrator/1.2/vts/functional \
+ packages/modules/Connectivity/tests/cts/net/native/dns/AndroidTest.xml \
+ system/core/libnetutils \
+ system/extras/simpleperf/simpleperf_app_runner \
+ system/hardware/interfaces/wifi/keystore/1.0 \
+ system/nfc/src/nfc/tags \
+ system/sepolicy/public/rss_hwm_reset.te \
+ vendor/qcom/opensource/interfaces/display/config/1.0 \
+ vendor/qcom/opensource/interfaces/display/config/1.8

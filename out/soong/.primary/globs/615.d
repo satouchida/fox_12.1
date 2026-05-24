@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/615: \
+ art/test/144-static-field-sigquit/src \
+ art/test/1937-transform-soft-fail \
+ art/test/465-checker-clinit-gvn \
+ art/test/507-boolean-test/src \
+ art/test/551-checker-clinit \
+ art/test/812-recursive-default/src \
+ art/test/993-breakpoints \
+ art/test/996-breakpoint-obsolete \
+ bionic/libc/include/bits/sys_statvfs_inlines.h \
+ bionic/libc/kernel/uapi/linux/ip_vs.h \
+ bionic/libc/kernel/uapi/misc \
+ bionic/libc/kernel/uapi/misc/uacce \
+ external/icu/icu4c/source/common/unicode/symtable.h \
+ external/icu/icu4c/source/i18n/double-conversion-bignum-dtoa.h \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/Target \
+ frameworks/base/libs/protoutil/AndroidTest.xml \
+ frameworks/base/services/coverage \
+ frameworks/base/tests/BrowserPowerTest/src \
+ frameworks/base/tests/UiBench \
+ hardware/interfaces/automotive/audiocontrol/aidl/aidl_api/android.hardware.automotive.audiocontrol/current \
+ hardware/interfaces/automotive/vehicle/2.0 \
+ hardware/interfaces/radio/1.6/vts/functional \
+ hardware/interfaces/rebootescrow/aidl/default

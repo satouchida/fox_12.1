@@ -1,0 +1,19 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/626: \
+ art/libdexfile/external/dex_file_test_data.h \
+ art/test/152-dead-large-object/src \
+ art/test/496-checker-inlining-class-loader \
+ art/test/910-methods/src \
+ art/test/910-methods/src/art \
+ bionic/libc/kernel/uapi/linux/netfilter/nfnetlink_cttimeout.h \
+ external/conscrypt/test-support \
+ external/elfutils/libcpu \
+ external/icu/icu4c/source/i18n/number_compact.h \
+ frameworks/av/media/libmediahelper/tests \
+ frameworks/av/media/libstagefright/codecs/vorbis/dec \
+ frameworks/base/core/tests/GameManagerTests \
+ frameworks/base/media/tests/MtpTests \
+ frameworks/hardware/interfaces/cameraservice/device/2.0 \
+ hardware/interfaces/wifi/1.3 \
+ system/netd/server/aidl_api/netd_aidl_interface/4 \
+ system/netd/server/aidl_api/netd_aidl_interface/4/android \
+ system/netd/server/aidl_api/netd_aidl_interface/4/android/net

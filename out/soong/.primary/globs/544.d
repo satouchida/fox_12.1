@@ -1,0 +1,22 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/544: \
+ art/test/107-int-math2 \
+ art/test/122-npe \
+ art/test/1903-suspend-self \
+ art/test/427-bounds \
+ art/test/469-condition-materialization/src \
+ art/test/922-properties \
+ bionic/libc/kernel/uapi/linux/atmsvc.h \
+ external/arm-optimized-routines \
+ external/avb/test \
+ external/grpc-grpc-java/core/src/main/java/io/grpc/internal \
+ external/icu/libicu/ndk_headers/unicode/urename.h \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalSharedPermsBT \
+ frameworks/native/libs/binder \
+ hardware/interfaces/authsecret/aidl/aidl_api/android.hardware.authsecret/current \
+ hardware/interfaces/gnss/2.1 \
+ hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/current \
+ hardware/interfaces/tests/memory/1.0 \
+ system/libhidl/transport/manager/1.1 \
+ system/libvintf/test \
+ system/sepolicy/private/bpfloader.te \
+ tools/platform-compat/java/android/compat/testing

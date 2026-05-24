@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/62: \
+ art/libartbase/base/arena_allocator-inl.h \
+ art/libdexfile/dex/dex_file.h \
+ art/test/121-simple-suspend-check/src \
+ art/tools/signal_dumper \
+ bionic/libc/kernel/uapi/linux/taskstats.h \
+ development/samples/AndroidBeamDemo \
+ external/grpc-grpc-java/testing \
+ external/icu/icu4c/source/i18n/number_decimfmtprops.h \
+ external/icu/libandroidicu/include/unicode/putil.h \
+ external/python/cpython3/Lib/sqlite3 \
+ external/python/cpython3/Lib/sqlite3/test \
+ frameworks/av/media/tests/SampleVideoEncoder/app/src \
+ frameworks/base/core/tests/overlaytests/remount/test-apps/SharedLibraryOverlay \
+ frameworks/base/packages/SettingsLib/TopIntroPreference \
+ frameworks/base/services/texttospeech \
+ frameworks/base/tests/BandwidthTests \
+ frameworks/hardware/interfaces/vr/composer/2.0 \
+ frameworks/native/libs/vr/libbufferhubqueue/tests \
+ frameworks/native/opengl/tests/gl2_cameraeye \
+ hardware/interfaces/drm/1.0 \
+ hardware/interfaces/graphics/common/1.1 \
+ packages/modules/common/tools \
+ prebuilts/sdk/2 \
+ system/extras/crypto-perf \
+ system/sepolicy/public/ephemeral_app.te \
+ system/tools/aidl/build/aidl_api/test-piece-1/4/.hash \
+ system/tools/aidl/build/aidl_api/test-root-package/current \
+ system/unwinding/libunwindstack/tests/files/offline/bad_eh_frame_hdr_arm64 \
+ vendor/qcom/opensource/interfaces/wifi/1.0 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/1.0

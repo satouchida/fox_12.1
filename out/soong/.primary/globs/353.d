@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/353: \
+ art/test/176-app-image-string/src \
+ art/test/1933-monitor-current-contended \
+ art/test/1968-force-early-return \
+ art/test/422-type-conversion \
+ art/test/508-referrer-method \
+ art/test/532-checker-nonnull-arrayset \
+ art/test/603-checker-instanceof \
+ art/test/605-new-string-from-bytes \
+ bionic/libc/kernel/uapi/asm-arm/asm/swab.h \
+ bionic/libc/kernel/uapi/asm-x86/asm/statfs.h \
+ development/samples/NotePad/src \
+ external/icu/icu4c/source/test/cintltst \
+ frameworks/base/test-runner/tests/src \
+ frameworks/base/tests/RenderThreadTest \
+ frameworks/base/tests/utils/StubIME/src \
+ frameworks/base/tests/utils/StubIME/src/com \
+ frameworks/base/tests/utils/StubIME/src/com/android \
+ frameworks/base/tests/utils/StubIME/src/com/android/testing \
+ frameworks/base/tests/utils/StubIME/src/com/android/testing/stubime \
+ frameworks/native/libs/vr/libbufferhub \
+ hardware/interfaces/biometrics/face/aidl/default \
+ hardware/interfaces/thermal/2.0 \
+ hardware/interfaces/weaver/1.0 \
+ hardware/libhardware_legacy \
+ hardware/qcom-caf/bootctrl/1.1/impl \
+ packages/modules/adb/pairing_connection \
+ prebuilts/sdk/21/public \
+ system/sepolicy/public/hal_neverallows.te \
+ system/sepolicy/vendor/hal_gnss_default.te \
+ system/timezone/apex/tests

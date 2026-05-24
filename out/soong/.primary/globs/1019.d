@@ -1,0 +1,31 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/1019: \
+ art/test/037-inherit \
+ art/test/1925-self-frame-pop \
+ art/test/2033-shutdown-mechanics \
+ art/test/495-checker-checkcast-tests \
+ art/test/696-loop/src \
+ bionic/libc/kernel/uapi/linux/if_cablemodem.h \
+ development/tools/apkcheck \
+ development/tools/apkcheck/etc \
+ development/tools/apkcheck/src \
+ development/tools/apkcheck/src/com \
+ development/tools/apkcheck/src/com/android \
+ development/tools/apkcheck/src/com/android/apkcheck \
+ frameworks/av/media/tests/benchmark/src/native/muxer \
+ frameworks/base/core/tests/coretests/apks/install_bad_dex \
+ frameworks/base/core/tests/coretests/apks/install_uses_feature \
+ frameworks/base/services/searchui \
+ frameworks/base/tests/TaskOrganizerTest \
+ frameworks/base/tests/notification \
+ frameworks/native/services/surfaceflinger/sysprop \
+ frameworks/native/services/surfaceflinger/tests/fakehwc \
+ hardware/interfaces/automotive/can/1.0/vts/utils \
+ hardware/interfaces/automotive/evs/common/utils/default \
+ hardware/interfaces/contexthub/1.2/vts/functional \
+ hardware/interfaces/tests/libhwbinder/1.0 \
+ hardware/interfaces/wifi/1.4 \
+ packages/modules/SdkExtensions/tests/cts/Classpaths \
+ system/extras/squashfs_utils \
+ system/sepolicy/private/halserverdomain.te \
+ system/sepolicy/private \
+ vendor/qcom/opensource/interfaces/perf/2.0

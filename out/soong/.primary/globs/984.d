@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/984: \
+ art/test/100-reflect2 \
+ art/test/159-app-image-fields \
+ art/test/1963-add-to-dex-classloader-in-memory/src \
+ art/test/984-obsolete-invoke \
+ bionic/libc/include/stdlib.h \
+ development/samples/VoicemailProviderDemo/res \
+ development/samples/VoicemailProviderDemo/res/drawable-hdpi \
+ development/samples/VoicemailProviderDemo/res/drawable-ldpi \
+ development/samples/VoicemailProviderDemo/res/drawable-mdpi \
+ development/samples/VoicemailProviderDemo/res/layout \
+ development/samples/VoicemailProviderDemo/res/values \
+ external/icu/icu4c/source/common \
+ external/icu/icu4c/source/common/ubrkimpl.h \
+ external/icu/icu4c/source/common/uinvchar.h \
+ external/sqlite/android/NOTICE \
+ external/zlib/google/zip_reader.h \
+ frameworks/base/core/tests/hosttests/test-apps/ExternalLocTestApp \
+ frameworks/base/packages/PackageInstaller/res \
+ frameworks/base/services/systemcaptions \
+ frameworks/native/services/automotive/display \
+ frameworks/native/vulkan/libvulkan \
+ hardware/interfaces/automotive/evs/1.1/vts/functional \
+ packages/modules/adb/apex/com.android.adbd.avbpubkey \
+ prebuilts/sdk/20 \
+ system/hardware/interfaces/wifi/keystore/1.0/default

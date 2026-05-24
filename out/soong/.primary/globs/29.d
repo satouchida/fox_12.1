@@ -1,0 +1,20 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/29: \
+ art/test/1985-structural-redefine-stack-scope \
+ art/test/2019-constantcalculationsinking \
+ development/apps/BluetoothDebug \
+ development/samples/MultiWindow/src \
+ external/icu/icu4c/source/common/ulist.h \
+ frameworks/av/media/libeffects/preprocessing/benchmarks \
+ frameworks/base/core/tests/BroadcastRadioTests/src \
+ frameworks/base/identity/java \
+ frameworks/base/services/texttospeech/java \
+ frameworks/base/services/texttospeech/java/com \
+ frameworks/base/services/texttospeech/java/com/android \
+ frameworks/base/services/texttospeech/java/com/android/server \
+ frameworks/base/services/texttospeech/java/com/android/server/texttospeech \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp \
+ frameworks/native/services/inputflinger \
+ hardware/interfaces/audio/6.0/config/audio_policy_configuration.xsd \
+ hardware/interfaces/sensors/2.1/multihal \
+ packages/modules/Connectivity/tests/integration \
+ system/sepolicy/private/mediaswcodec.te

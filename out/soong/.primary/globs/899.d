@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/899: \
+ art/libdexfile/dex/primitive.h \
+ art/test/103-string-append \
+ art/test/404-optimizing-allocator \
+ art/test/626-set-resolved-string \
+ art/tools/tracefast-plugin \
+ bionic/libc/kernel/uapi/asm-arm/asm/kvm_para.h \
+ bionic/libc/kernel/uapi/linux/cciss_ioctl.h \
+ bionic/libc/kernel/uapi/linux/ipmi_msgdefs.h \
+ bionic/libc/tools \
+ development/samples/SipDemo \
+ external/icing/proto/icing/proto \
+ external/icu/libandroidicuinit/include/androidicuinit/android_icu_init.h \
+ external/llvm/lib/IRReader \
+ external/zlib/contrib/optimizations/inffast_chunk.h \
+ frameworks/base/core/tests/coretests/apks/install \
+ frameworks/base/core/tests/hosttests/test-apps/NoLocTestApp \
+ frameworks/base/tools/locked_region_code_injection/src \
+ hardware/interfaces/audio/common/all-versions/util \
+ hardware/interfaces/dumpstate/1.0/default \
+ hardware/interfaces/gnss/measurement_corrections/1.1 \
+ hardware/interfaces/neuralnetworks/1.1/vts/functional \
+ hardware/interfaces/thermal/2.0/vts/functional \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2 \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator \
+ packages/modules/StatsD/tests/apps/statsdapp \
+ system/extras/pagecache/NOTICE \
+ system/sepolicy/private/virtmanager.te

@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/734: \
+ art/test/053-wait-some \
+ art/test/081-hot-exceptions \
+ art/test/128-reg-spill-on-implicit-nullcheck \
+ art/test/572-checker-array-get-regression/src \
+ art/test/679-locks/src \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_recent.h \
+ bionic/libc/system_properties \
+ dalvik/tools/hprof-conv \
+ external/clang/utils/TableGen \
+ external/icu/icu4c/source/common/unicode/ucnv.h \
+ external/llvm/lib/CodeGen \
+ external/rust/crates/cfg-if \
+ frameworks/base/services/smartspace/java \
+ frameworks/base/services/smartspace/java/com \
+ frameworks/base/services/smartspace/java/com/android \
+ frameworks/base/services/smartspace/java/com/android/server \
+ frameworks/base/services/smartspace/java/com/android/server/smartspace \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android/server \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android/server/pm \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android/server/pm/test \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android/server/pm/test/overlay \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor/src/com/android/server/pm/test/overlay/actor \
+ hardware/interfaces/tv/tuner/1.1 \
+ packages/modules/adb/pairing_connection/tests \
+ packages/providers/MediaProvider/apex/framework/api \
+ system/hardware/interfaces \
+ system/sepolicy/reqd_mask \
+ vendor/qcom/opensource/interfaces/display/config/1.15

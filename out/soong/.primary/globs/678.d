@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/678: \
+ art/test/444-checker-nce \
+ art/test/524-boolean-simplifier-regression/src \
+ art/test/570-checker-select/src \
+ art/test/609-checker-inline-interface \
+ art/test/720-thread-priority \
+ art/test/942-private-recursive \
+ art/test/944-transform-classloaders/src \
+ art/test/944-transform-classloaders/src/art \
+ bionic/libc/kernel/uapi/rdma/rdma_user_ioctl_cmds.h \
+ build/make/tools \
+ external/grpc-grpc-java \
+ external/perfetto/test/cts/producer \
+ frameworks/av/services/audiopolicy/engineconfigurable \
+ frameworks/av/services/medialog/fuzzer \
+ frameworks/base/core/tests/hosttests/test-apps/VersatileTestApp_External \
+ frameworks/base/packages/DynamicSystemInstallationService \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/drawable \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/font \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/layout \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/layout-v21 \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/navigation \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/raw \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/transition \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/values \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/App/res/values-v4 \
+ hardware/interfaces/audio/core/all-versions/default \
+ hardware/interfaces/gnss/1.1 \
+ system/core/libsparse \
+ system/memory/lmkd/tests \
+ vendor/qcom/opensource/interfaces/display/composer/1.0

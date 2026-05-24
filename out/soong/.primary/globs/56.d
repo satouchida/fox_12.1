@@ -1,0 +1,33 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/56: \
+ art/libartbase/base/fast_exit.h \
+ art/test/1957-error-ext/src \
+ art/test/1957-error-ext/src/art \
+ art/test/421-large-frame \
+ art/test/557-checker-instruct-simplifier-ror \
+ art/test/983-source-transform-verify/src \
+ bionic/libc/include/netpacket/packet.h \
+ bionic/libc/include/sys/vt.h \
+ build/soong/scripts/jar-wrapper.sh \
+ external/e2fsprogs/lib/support \
+ external/icu/icu4c/source/i18n/csmatch.h \
+ external/icu/icu4c/source/i18n/unicode/sortkey.h \
+ frameworks/base/cmds/locksettings \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32 \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/jni \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src/com \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src/com/framework \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src/com/framework/shareduid \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/32/src/com/framework/shareduid/bit32 \
+ frameworks/base/packages/PrintSpooler/jni \
+ frameworks/base/services/core \
+ frameworks/base/services/tests/inprocesstests/src \
+ hardware/interfaces/audio/5.0/config/audio_policy_configuration.xsd \
+ hardware/interfaces/broadcastradio/1.1/vts/functional \
+ hardware/interfaces/gnss/1.1/vts/functional \
+ hardware/interfaces/health/storage/test_common \
+ hardware/interfaces/input/classifier/1.0 \
+ packages/modules/adb/libs/libadbd_fs \
+ prebuilts \
+ prebuilts/sdk/29/public/api \
+ vendor/qcom/opensource/interfaces/display/composer/3.0

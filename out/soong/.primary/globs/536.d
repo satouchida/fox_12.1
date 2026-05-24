@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/536: \
+ art/test/100-reflect2 \
+ art/test/530-checker-lse-simd/src \
+ art/test/550-checker-multiply-accumulate \
+ bionic/libc/kernel/uapi/linux/can.h \
+ development/samples/VoiceRecognitionService/res \
+ external/apache-harmony/luni/src/test/api/common \
+ external/apache-harmony/luni/src/test/api/common/org \
+ external/apache-harmony/luni/src/test/api/common/org/apache \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/internal \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/internal/net \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/internal/net/www \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/internal/net/www/protocol \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/internal/net/www/protocol/file \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/java \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/java/net \
+ external/apache-harmony/luni/src/test/api/common/org/apache/harmony/luni/tests/support \
+ external/boringssl \
+ external/ntfs-3g \
+ external/sqlite/android \
+ frameworks/av/media/libstagefright/tests/fuzzers \
+ frameworks/av/services/oboeservice \
+ frameworks/base/core/tests/coretests/apks/install_jni_lib \
+ frameworks/base/core/tests/coretests/apks/version \
+ frameworks/base/nfc-extras/tests \
+ frameworks/base/packages/services/CameraExtensionsProxy/res \
+ hardware/interfaces/bluetooth/a2dp/1.0/vts/functional \
+ packages/modules/Connectivity/tests/cts/net/appForApi23 \
+ packages/modules/Scheduling/framework/api/removed.txt \
+ system/core/trusty/apploader/fuzz \
+ system/sepolicy/private/bufferhubd.te \
+ system/sepolicy/public/hal_camera.te \
+ vendor/qcom/opensource/commonsys-intf/display/aidl/config/aidl_api/vendor.qti.hardware.display.config/1/.hash

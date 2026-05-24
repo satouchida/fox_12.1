@@ -1,0 +1,37 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/901: \
+ art/test/030-bad-finalizer/src \
+ art/test/149-suspend-all-stress \
+ art/test/1911-get-local-var-table/src \
+ art/test/1911-get-local-var-table/src/art \
+ art/test/1967-get-set-local-bad-slot/src \
+ art/test/2025-ChangedArrayValue/src \
+ art/test/437-inline \
+ art/test/645-checker-abs-simd/src \
+ bionic/libc/include/sys/system_properties.h \
+ bionic/libc/kernel/uapi/linux/netfilter/xt_u32.h \
+ external/icu/libandroidicu/include/unicode/ures.h \
+ external/llvm/lib/Transforms/ObjCARC \
+ external/zstd \
+ frameworks/av/media/utils/tests \
+ frameworks/av/services/audiopolicy/tests/resources \
+ frameworks/av/services/mediatranscoding/tests \
+ frameworks/base/media/mca/filterfw/native \
+ frameworks/base/packages/ExternalStorageProvider/src \
+ frameworks/base/packages/ExternalStorageProvider/src/com \
+ frameworks/base/packages/ExternalStorageProvider/src/com/android \
+ frameworks/base/packages/ExternalStorageProvider/src/com/android/externalstorage \
+ frameworks/base/packages/SettingsLib/UsageProgressBarPreference \
+ frameworks/base/tests/NativeProcessesMemoryTest/AndroidTest.xml \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src/com \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src/com/android \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src/com/android/tests \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src/com/android/tests/rollback \
+ frameworks/base/tests/RollbackTest/StagedRollbackTest/src/com/android/tests/rollback/host \
+ frameworks/base/tests/UsbHostExternalManagmentTest/UsbHostExternalManagmentTestApp/res \
+ frameworks/base/tests/UsbHostExternalManagmentTest/UsbHostExternalManagmentTestApp/res/layout \
+ frameworks/base/tests/UsbHostExternalManagmentTest/UsbHostExternalManagmentTestApp/res/values \
+ hardware/interfaces/drm/1.3/vts/functional \
+ hardware/interfaces/radio/deprecated/1.0 \
+ prebuilts/vndk/v30/common \
+ system/logging/liblog/NOTICE

@@ -1,0 +1,25 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/828: \
+ art/test/001-Main \
+ art/test/047-returns \
+ art/test/090-loop-formation \
+ art/test/521-regression-integer-field-set/src \
+ art/test/524-boolean-simplifier-regression \
+ art/test/640-checker-boolean-simd/src \
+ bionic/libc/include/sys/ipc.h \
+ development/apps/launchperf \
+ frameworks/base/core/java \
+ frameworks/base/core/tests/hosttests/test-apps/AutoLocVersionedTestApp_v1 \
+ frameworks/base/media/tests/AudioPolicyTest/res \
+ frameworks/base/media/tests/AudioPolicyTest/res/layout \
+ frameworks/base/media/tests/AudioPolicyTest/res/values \
+ frameworks/base/packages/SettingsLib/EmergencyNumber \
+ frameworks/base/tests/CameraPrewarmTest \
+ frameworks/base/tests/OdmApps/AndroidTest.xml \
+ frameworks/base/tests/privapp-permissions \
+ frameworks/hardware/interfaces/displayservice/1.0/vts/functional \
+ hardware/interfaces/security/keymint/aidl/vts/functional \
+ prebuilts/sdk/15 \
+ prebuilts/sdk/20/public \
+ prebuilts/sdk/29/system/api \
+ system/core/trusty/storage/interface \
+ system/sepolicy/private/radio.te

@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/957: \
+ art/test/153-reference-stress/src \
+ art/test/1995-final-virtual-structural-multithread \
+ art/test/477-long-2-float-convers-precision \
+ external/clang/lib/ARCMigrate \
+ external/clang/lib/Rewrite \
+ frameworks/av/drm/libdrmframework/plugins/forward-lock/internal-format/converter \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res/drawable \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res/layout \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res/mipmap-anydpi \
+ frameworks/base/core/tests/batterystatstests/BatteryStatsViewer/res/values \
+ frameworks/base/core/tests/hosttests/test-apps/SharedUid/dual/jni \
+ frameworks/base/core/tests/privacytests/src \
+ frameworks/base/libs \
+ frameworks/base/tests/BatteryWaster/res \
+ frameworks/base/tests/LotsOfApps \
+ hardware/interfaces/audio/policy/1.0/vts/functional \
+ hardware/interfaces/automotive/evs/common/utils/default/test/fuzz \
+ hardware/interfaces/automotive/occupant_awareness/aidl \
+ hardware/interfaces/graphics/common/1.0 \
+ hardware/interfaces/graphics/composer/2.1/utils/hal \
+ hardware/interfaces/graphics/composer/2.3/vts/functional \
+ hardware/interfaces/graphics/composer/2.4/default \
+ hardware/interfaces/neuralnetworks/1.1 \
+ kernel/configs/android-5.10 \
+ packages/modules/Wifi/framework \
+ packages/providers/MediaProvider \
+ system/core/fs_mgr/liblp \
+ system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1 \
+ system/sepolicy/vendor \
+ test/vts/proto

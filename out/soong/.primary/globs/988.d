@@ -1,0 +1,27 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/988: \
+ art/adbconnection \
+ art/libartbase/base/bit_struct.h \
+ art/oatdump \
+ art/test/116-nodex2oat \
+ art/test/1913-get-set-local-objects/src \
+ art/test/1915-get-set-local-current-thread/src \
+ art/test/536-checker-intrinsic-optimization \
+ art/test/654-checker-periodic/src \
+ art/test/669-checker-break/src \
+ bionic/libc/kernel/uapi/linux/ipc.h \
+ bionic/tests \
+ external/golang-protobuf \
+ external/grpc-grpc-java/okhttp \
+ external/grpc-grpc-java/protobuf-lite \
+ external/icu/icu4c/source/i18n/shareddateformatsymbols.h \
+ external/llvm/lib/Transforms/Utils \
+ frameworks/base/core/tests/packagemanagertests/src \
+ frameworks/base/core/tests/packagemanagertests/src/android \
+ frameworks/base/core/tests/packagemanagertests/src/android/content \
+ frameworks/base/core/tests/packagemanagertests/src/android/content/pm \
+ frameworks/base/tests/TtsTests \
+ hardware/interfaces/automotive/can/1.0/default \
+ packages/modules/SdkExtensions/tests/e2e/Extensions \
+ prebuilts/sdk/23/system \
+ prebuilts/sdk/4 \
+ vendor/qcom/opensource/interfaces/wifi/supplicant/2.2

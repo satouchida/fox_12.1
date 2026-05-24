@@ -1,0 +1,36 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/796: \
+ art/test/300-package-override/src \
+ art/test/300-package-override/src/p1 \
+ art/test/300-package-override/src/p2 \
+ art/test/620-checker-bce-intrinsics \
+ bionic/libc/kernel/uapi/linux/capability.h \
+ bionic/libc/kernel/uapi/linux/cramfs_fs.h \
+ bionic/libc/kernel/uapi/linux/if_slip.h \
+ bootable/recovery/twrpinstall \
+ development/apps/GestureBuilder/res \
+ development/apps/GestureBuilder/res/drawable-hdpi \
+ development/apps/GestureBuilder/res/drawable-mdpi \
+ development/apps/GestureBuilder/res/layout \
+ development/apps/GestureBuilder/res/values \
+ external/clang/lib/Parse \
+ external/icu/icu4c/source/i18n/unicode/ucal.h \
+ external/icu/icu4j \
+ external/magisk-prebuilt/utils \
+ frameworks/av/media/codec2/components/hevc \
+ frameworks/base/cmds/bmgr/src \
+ frameworks/base/core/tests/batterystatstests/BatteryUsageStatsProtoTests/src \
+ frameworks/base/core/tests/coretests/BinderDeathRecipientHelperApp \
+ frameworks/base/core/tests/coretests/apks/install_decl_perm \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/res \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/res/layout \
+ frameworks/base/packages/SystemUI/plugin/ExamplePlugin/res/values \
+ frameworks/base/test-runner/api/system-removed.txt \
+ frameworks/base/tests/ActivityTests \
+ frameworks/base/tests/LocationTracker \
+ frameworks/native/opengl/tests/gralloc \
+ hardware/interfaces/drm/1.0/default \
+ hardware/interfaces/graphics/composer/2.1/vts/functional \
+ hardware/interfaces/wifi/1.5 \
+ system/extras/tests \
+ system/tools/hidl/utils \
+ system/unwinding/libunwindstack/tests/files/offline/load_bias_ro_rx_x86_64

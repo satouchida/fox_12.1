@@ -1,0 +1,26 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/267: \
+ art/test/067-preemptive-unpark \
+ art/test/1971-multi-force-early-return \
+ art/test/1973-jni-id-swap-pointer \
+ art/test/436-shift-constant \
+ art/test/652-deopt-intrinsic \
+ art/test/656-loop-deopt \
+ art/test/946-obsolete-throw \
+ art/test/988-method-trace \
+ bionic/libc/include/time64.h \
+ bionic/libc/kernel/uapi/linux/hpet.h \
+ build/make/tools/zipalign \
+ external/icu/icu4c/source/common/ucnv_imp.h \
+ external/icu/icu4c/source/common/unicode/edits.h \
+ external/libdrm/etnaviv/Android.sources.bp \
+ frameworks/av/media/libstagefright/id3 \
+ frameworks/base/packages/BackupEncryption/src \
+ hardware/interfaces/neuralnetworks/1.0/utils/src \
+ hardware/interfaces/neuralnetworks/aidl \
+ hardware/interfaces/power/1.0 \
+ hardware/interfaces/wifi/supplicant/1.0/vts/functional \
+ packages/providers/MediaProvider/apex/framework/api \
+ prebuilts/misc/common/json \
+ system/apex/tests/testdata/sharedlibs/build/com.android.apex.test.sharedlibs/com.android.apex.test.sharedlibs.pem \
+ system/netd/client \
+ system/tools/xsdc/tests/resources/reference

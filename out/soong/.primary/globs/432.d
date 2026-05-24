@@ -1,0 +1,32 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/432: \
+ art/test/100-reflect2/src \
+ art/test/100-reflect2/src/sub \
+ art/test/2019-constantcalculationsinking/src \
+ art/test/667-out-of-bounds \
+ bionic/libc/include/sys/eventfd.h \
+ bionic/libc/kernel/uapi/linux/affs_hardblocks.h \
+ bootable/recovery/tests \
+ dalvik/dexgen \
+ development/apps/BluetoothDebug/src \
+ development/samples/HelloActivity \
+ development/samples/SearchableDictionary \
+ development/samples/SkeletonApp \
+ development/vndk/tools/definition-tool/datasets \
+ external/googletest/googletest/test \
+ external/llvm/utils/TableGen \
+ external/llvm/utils/count \
+ external/mksh \
+ frameworks/av/media/libaaudio/tests \
+ frameworks/base/services/tests/servicestests/apks/install_uses_sdk/res \
+ frameworks/base/tests/ApkVerityTest/ApkVerityTestApp/src \
+ hardware/interfaces/keymaster/3.0 \
+ hardware/interfaces/secure_element/1.1 \
+ hardware/interfaces/usb/1.0/vts/functional \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current/android \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current/android/hardware \
+ hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current/android/hardware/vibrator \
+ kernel/configs \
+ system/apex/shim/build \
+ system/security/provisioner \
+ system/sepolicy/reqd_mask/mls_macros

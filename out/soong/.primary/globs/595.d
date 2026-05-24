@@ -1,0 +1,30 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/595: \
+ art/test/174-escaping-instance-of-bad-class/src \
+ art/test/413-regalloc-regression \
+ art/test/535-deopt-and-inlining \
+ art/test/901-hello-ti-agent \
+ bionic/libc/kernel/uapi/linux/nilfs2_api.h \
+ bionic/libc/kernel/uapi/linux/serial_reg.h \
+ bootable/recovery/tools/recovery_l10n \
+ external/apache-http/api/system-current.txt \
+ external/libdrm/tests/util \
+ frameworks/av/cmds/screenrecord \
+ frameworks/av/media/libaudioclient \
+ frameworks/base/cmds/uiautomator \
+ frameworks/base/core/tests/ConnectivityManagerTest \
+ frameworks/base/core/tests/coretests/aidl \
+ frameworks/base/packages/overlays/OneHandedModeGesturalOverlay \
+ frameworks/base/services/musicrecognition \
+ frameworks/base/services/tests/PackageManager/packageinstaller \
+ frameworks/base/tests/UsageReportingTest \
+ frameworks/base/tools/sdkparcelables/src \
+ frameworks/base/tools/sdkparcelables/src/com \
+ frameworks/base/tools/sdkparcelables/src/com/android \
+ frameworks/base/tools/sdkparcelables/src/com/android/sdkparcelables \
+ hardware/interfaces/automotive/can/1.0/tools/configurator \
+ hardware/interfaces/graphics/composer/2.1/utils/vts \
+ hardware/interfaces/power/stats/aidl \
+ hardware/interfaces/wifi/supplicant/1.1 \
+ packages/modules/Wifi/service/coex-table-parser \
+ packages/modules/Wifi/service \
+ system/gsid

@@ -1,0 +1,11 @@
+license_package_name: "file_contexts.bin"
+license_kind: "SPDX-license-identifier-Apache-2.0"
+license_kind: "legacy_unencumbered"
+license_condition: "notice"
+license_condition: "unencumbered"
+license_text: "system/sepolicy/NOTICE"
+is_container: false
+target: "/home/sato/fox_14.1/out/target/product/miro/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin"
+target: "/home/sato/fox_14.1/out/target/product/miro/root/file_contexts.bin"
+effective_condition: "notice"
+effective_condition: "unencumbered"

@@ -1,0 +1,34 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/832: \
+ art/test/010-instance/src \
+ art/test/2037-thread-name-inherit/src \
+ art/test/405-optimizing-long-allocator \
+ art/test/487-checker-inline-calls \
+ bionic/libc/kernel/uapi/asm-arm64/asm/byteorder.h \
+ external/icu/android_icu4c/include/uconfig_local.h \
+ frameworks/base/libs/WindowManager/Jetpack \
+ frameworks/base/tests/FrameworkPerf \
+ frameworks/base/tests/FrameworkPerf/res \
+ frameworks/base/tests/FrameworkPerf/res/drawable-161dpi \
+ frameworks/base/tests/FrameworkPerf/res/drawable-hdpi \
+ frameworks/base/tests/FrameworkPerf/res/drawable-mdpi \
+ frameworks/base/tests/FrameworkPerf/res/drawable-nodpi \
+ frameworks/base/tests/FrameworkPerf/res/layout \
+ frameworks/base/tests/FrameworkPerf/res/values \
+ frameworks/base/tests/FrameworkPerf/res/xml \
+ frameworks/base/tests/FrameworkPerf/src \
+ frameworks/base/tests/FrameworkPerf/src/com \
+ frameworks/base/tests/FrameworkPerf/src/com/android \
+ frameworks/base/tests/FrameworkPerf/src/com/android/frameworkperf \
+ hardware/interfaces/audio/5.0 \
+ hardware/interfaces/audio/effect/6.0/xml \
+ hardware/interfaces/media/omx/1.0/vts/functional/common \
+ hardware/interfaces/radio/1.5 \
+ hardware/interfaces/tv/cec/1.1/default \
+ packages/modules/Permission/PermissionController/tests/inprocess/AppThatDefinesAdditionalPermission \
+ packages/modules/Wifi/apex/com.android.wifi.avbpubkey \
+ system/hardware/interfaces/net/netd/1.0 \
+ system/sepolicy/apex/com.android.wifi-file_contexts \
+ system/sepolicy/public/ioctl_defines \
+ system/sepolicy/public/vendor_init.te \
+ system/tools/hidl/hidl2aidl/test \
+ vendor/qcom/opensource/interfaces/display/config/1.4

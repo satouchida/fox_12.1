@@ -1,0 +1,24 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/878: \
+ art/test/001-HelloWorld \
+ art/test/177-visibly-initialized-deadlock \
+ art/test/530-instanceof-checkcast/src \
+ art/test/694-clinit-jit \
+ external/grpc-grpc/LICENSE \
+ external/llvm/lib/MC/MCDisassembler \
+ external/python/cpython3/LICENSE \
+ frameworks/av/media/codec2/hidl/plugin \
+ frameworks/av/media/codec2/hidl/plugin/samples \
+ frameworks/av/media/libmediatranscoding/transcoder/tests/fuzzer \
+ frameworks/base/core/tests/hosttests/test-apps/MultiDexLegacyTestServicesTests \
+ frameworks/base/media/lib/tvremote/api/system-removed.txt \
+ frameworks/base/packages/WallpaperCropper \
+ frameworks/base/services/tests/PackageManagerServiceTests/host/test-apps/OverlayActor \
+ frameworks/base/tests/TransitionTests \
+ frameworks/base/tools/fonts \
+ frameworks/native/libs/ui \
+ hardware/interfaces/identity/aidl/default \
+ hardware/interfaces/tetheroffload/control/1.1/vts/functional \
+ prebuilts/sdk/current/public \
+ system/core/init/sysprop \
+ system/core/init/test_service \
+ system/extras/puncture_fs/NOTICE

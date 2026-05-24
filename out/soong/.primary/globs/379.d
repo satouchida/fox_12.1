@@ -1,0 +1,29 @@
+/home/sato/fox_14.1/out/soong/.primary/globs/379: \
+ art/test/616-cha-interface \
+ art/test/640-checker-simd/src \
+ art/test/679-locks \
+ art/test/689-zygote-jit-deopt \
+ bionic/libc/include/net/ethernet.h \
+ bionic/libc/kernel/uapi/linux/atalk.h \
+ external/googletest/googletest/include/gtest/gtest.h \
+ external/icu/icu4c/source/common/unicode/utf.h \
+ frameworks/av/media/libstagefright/codecs/vorbis/dec/NOTICE \
+ frameworks/base/cmds/interrupter \
+ frameworks/base/services/tests/PackageManagerServiceTests/appenumeration/src \
+ frameworks/base/startop/apps/test/res \
+ frameworks/base/tests/HwAccelerationTest/res \
+ frameworks/base/tests/ShowWhenLockedApp \
+ frameworks/base/tests/SmokeTestApps/src \
+ frameworks/base/tests/SmokeTestApps/src/com \
+ frameworks/base/tests/SmokeTestApps/src/com/android \
+ frameworks/base/tests/SmokeTestApps/src/com/android/smoketest \
+ frameworks/base/tests/SmokeTestApps/src/com/android/smoketest/triggers \
+ frameworks/base/tests/testables/src \
+ frameworks/base/tests/testables/src/android \
+ frameworks/base/tests/testables/src/android/testing \
+ frameworks/base/tools/aapt2/integration-tests/StaticLibTest/LibOne \
+ hardware/interfaces/health/2.1/vts/functional \
+ hardware/interfaces/nfc/1.1/vts/functional \
+ hardware/interfaces/tv/tuner/1.1 \
+ packages/modules/Permission/framework/api \
+ system/sepolicy/private/odsign.te
